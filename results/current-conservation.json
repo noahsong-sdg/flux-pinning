@@ -1,0 +1,98 @@
+[
+  {
+    "point": 3,
+    "x_um": -0.4,
+    "path_samples": 401,
+    "expected_uA": 30.240939268932372,
+    "measured_uA": 30.052605799173207,
+    "relative_error": 0.006227765218676487
+  },
+  {
+    "point": 3,
+    "x_um": -0.4,
+    "path_samples": 4001,
+    "expected_uA": 30.240939268932372,
+    "measured_uA": 30.118511365734093,
+    "relative_error": 0.00404841602668253
+  },
+  {
+    "point": 3,
+    "x_um": 0,
+    "path_samples": 401,
+    "expected_uA": 30.240939268932372,
+    "measured_uA": 30.19983423855873,
+    "relative_error": 0.0013592511134689462
+  },
+  {
+    "point": 3,
+    "x_um": 0,
+    "path_samples": 4001,
+    "expected_uA": 30.240939268932372,
+    "measured_uA": 30.23411937630557,
+    "relative_error": 0.00022551854511368883
+  },
+  {
+    "point": 3,
+    "x_um": 0.4,
+    "path_samples": 401,
+    "expected_uA": 30.240939268932372,
+    "measured_uA": 30.788743670647374,
+    "relative_error": 0.01811466227432233
+  },
+  {
+    "point": 3,
+    "x_um": 0.4,
+    "path_samples": 4001,
+    "expected_uA": 30.240939268932372,
+    "measured_uA": 30.861545056518775,
+    "relative_error": 0.020522040736478505
+  },
+  {
+    "point": 7,
+    "x_um": -0.4,
+    "path_samples": 401,
+    "expected_uA": 80.642504717153,
+    "measured_uA": 82.02112588673754,
+    "relative_error": 0.01709546565325488
+  },
+  {
+    "point": 7,
+    "x_um": -0.4,
+    "path_samples": 4001,
+    "expected_uA": 80.642504717153,
+    "measured_uA": 82.29263931126044,
+    "relative_error": 0.020462343027354547
+  },
+  {
+    "point": 7,
+    "x_um": 0,
+    "path_samples": 401,
+    "expected_uA": 80.642504717153,
+    "measured_uA": 78.12389617458099,
+    "relative_error": 0.03123177474962893
+  },
+  {
+    "point": 7,
+    "x_um": 0,
+    "path_samples": 4001,
+    "expected_uA": 80.642504717153,
+    "measured_uA": 78.38593691970851,
+    "relative_error": 0.02798236246950931
+  },
+  {
+    "point": 7,
+    "x_um": 0.4,
+    "path_samples": 401,
+    "expected_uA": 80.642504717153,
+    "measured_uA": 80.66633959865258,
+    "relative_error": 0.0002955622668613851
+  },
+  {
+    "point": 7,
+    "x_um": 0.4,
+    "path_samples": 4001,
+    "expected_uA": 80.642504717153,
+    "measured_uA": 80.92628671496027,
+    "relative_error": 0.0035190126943924855
+  }
+]

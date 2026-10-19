@@ -101,6 +101,11 @@ surrogate-training data. Use multiple seeds and full-TDGL finalist re-evaluation
 Committed compressed NPZ traces retain every recorded voltage timestep, final ψ,
 and the mesh. JSON retains configuration, means, thresholds, runtime and peak RSS.
 Full HDF5 snapshots remain local and are ignored by Git; rerun to regenerate them.
+To rebuild the teaching figure, run `.venv/bin/python scripts/plot_results.py`.
+The local HDF5 current diagnostic is `.venv/bin/python scripts/check_current.py`.
+The one-action integration check is `.venv/bin/python scripts/environment_smoke.py
+--out results/my-environment`.
+
 Dependency versions are frozen in `requirements.lock`; the small package uses no
 external service. See [MODEL.md](MODEL.md) for assumptions and source checks, and
 [THIRD_PARTY.md](THIRD_PARTY.md) for the upstream example's attribution.

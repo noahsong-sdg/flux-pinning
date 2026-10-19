@@ -15,4 +15,6 @@ env = FluxPinningEnv(c, args.out, horizon=1)
 env.reset(seed=0)
 obs, reward, terminated, truncated, info = env.step(0)
 assert obs['occupied'][0] == 1 and truncated and not terminated
-print(json.dumps(dict(reward=reward, **info), indent=2))
+report = json.dumps(dict(reward=reward, **info), indent=2)
+(args.out / 'smoke.json').write_text(report + '\n')
+print(report)

@@ -1,0 +1,27 @@
+{
+  "pytest": {
+    "command": ".venv/bin/python -m pytest -q",
+    "passed": 20
+  },
+  "mypy": {
+    "command": ".venv/bin/python -m mypy src",
+    "result": "success, 5 source files"
+  },
+  "build": {
+    "command": ".venv/bin/python -m build --no-isolation",
+    "result": "sdist and wheel built"
+  },
+  "dependencies": {
+    "command": "uv pip check --python .venv/bin/python",
+    "result": "136 compatible packages"
+  },
+  "real_environment_action": {
+    "physics_calls": 4,
+    "reward": 0.3,
+    "bracket": [
+      0.3,
+      0.5
+    ]
+  },
+  "review_scope": "Physics pipeline only; no optimizer comparison or training"
+}

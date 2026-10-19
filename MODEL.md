@@ -57,3 +57,9 @@ current conversion and time-weighted voltage. The
 provides the independent weak-link validation. Agreement with its integrated
 current is a solver/workflow sanity check, not a full validation of vortex dynamics
 or reproduction of the MIT study.
+
+For these illustrative scales, 0.02 V0 is about 131 µV across a nominal 1.6 µm
+probe separation (about 82 V/m). This is not a 1 µV/cm transport criterion.
+Screening is an explicit approximation here; a Pearl-length comparison alone
+does not verify its quantitative error. The paper does not specify enough
+contact/probe/initialization detail to claim an exact numerical reproduction.

@@ -1,0 +1,12 @@
+{
+  "reward": 0.3,
+  "critical_bracket_Jdp": {
+    "status": "bracketed",
+    "lower": 0.3,
+    "upper": 0.5,
+    "midpoint": 0.4,
+    "half_width": 0.1
+  },
+  "output": "results/environment-smoke/evaluation-jyo4o4xw/sweep",
+  "physics_evaluations": 4
+}

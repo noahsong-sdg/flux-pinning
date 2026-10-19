@@ -1,0 +1,48 @@
+{
+  "status": "complete",
+  "protocol": "paper-jdp-v1-independent-start",
+  "units": {
+    "Jdp_A_per_m2": 6300195681.027576,
+    "Idp_uA": 100.80313089644125,
+    "B_mT": 3.291059784754534,
+    "V0_uV": 6547.355410299463,
+    "tau0_ps": 0.2010619298031361
+  },
+  "thresholds": {
+    "0.01": {
+      "status": "bracketed",
+      "lower": 0.35,
+      "upper": 0.4,
+      "midpoint": 0.375,
+      "half_width": 0.025000000000000022
+    },
+    "0.02": {
+      "status": "bracketed",
+      "lower": 0.35,
+      "upper": 0.4,
+      "midpoint": 0.375,
+      "half_width": 0.025000000000000022
+    },
+    "0.04": {
+      "status": "bracketed",
+      "lower": 0.35,
+      "upper": 0.4,
+      "midpoint": 0.375,
+      "half_width": 0.025000000000000022
+    }
+  },
+  "crossing_block_consistent": true,
+  "runtime_s": 432.4674855839985,
+  "peak_rss_bytes": 252018688,
+  "rss_units": "bytes on macOS; KiB on Linux",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "processor": "Apple M5",
+  "cpu_count": 10,
+  "tdgl": "0.9.0",
+  "python": "3.11.11",
+  "system_memory_bytes": 34359738368,
+  "mesh_sites": 7168,
+  "mesh_elements": 13934,
+  "mesh_max_edge_um": 0.0497865193365845,
+  "timing_note": "Sensitivity cases ran concurrently on this laptop; not isolated benchmarks."
+}
