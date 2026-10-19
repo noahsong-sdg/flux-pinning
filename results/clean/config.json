@@ -1,0 +1,27 @@
+{
+  "xi_um": 0.1,
+  "lambda_over_xi": 4.0,
+  "thickness_over_xi": 0.1,
+  "conductivity_S_per_um": 1.0,
+  "length_xi": 32.0,
+  "width_xi": 16.0,
+  "field_Bc2": 0.1,
+  "gamma": 1.0,
+  "mesh_edge_xi": 0.5,
+  "skip_time": 200.0,
+  "solve_time": 200.0,
+  "dt_max": 0.1,
+  "threshold_V0": 0.02,
+  "currents_Jdp": [
+    0.0,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.8
+  ],
+  "max_wall_seconds": 600,
+  "defects_xi": []
+}

@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flux-pinning"
+version = "0.1.0"
+description = "A pedagogical pyTDGL current-voltage experiment and initial design environment"
+requires-python = ">=3.11,<3.12"
+dependencies = ["tdgl==0.9.0", "numpy==2.4.6", "matplotlib==3.11.2", "gymnasium==1.4.0"]
+
+[project.optional-dependencies]
+dev = ["pytest==9.1.1", "mypy==2.4.0", "build==1.6.1"]
+
+[project.scripts]
+flux-sweep = "flux_pinning.sweep:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.mypy]
+ignore_missing_imports = true
+check_untyped_defs = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

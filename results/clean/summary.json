@@ -1,0 +1,51 @@
+{
+  "status": "complete",
+  "protocol": "paper-jdp-v1-independent-start",
+  "units": {
+    "Jdp_A_per_m2": 6300195681.027576,
+    "Idp_uA": 100.80313089644125,
+    "B_mT": 3.291059784754534,
+    "V0_uV": 6547.355410299463,
+    "tau0_ps": 0.2010619298031361
+  },
+  "thresholds": {
+    "0.01": {
+      "status": "bracketed",
+      "lower": 0.3,
+      "upper": 0.4,
+      "midpoint": 0.35,
+      "half_width": 0.05000000000000002
+    },
+    "0.02": {
+      "status": "bracketed",
+      "lower": 0.3,
+      "upper": 0.4,
+      "midpoint": 0.35,
+      "half_width": 0.05000000000000002
+    },
+    "0.04": {
+      "status": "bracketed",
+      "lower": 0.3,
+      "upper": 0.4,
+      "midpoint": 0.35,
+      "half_width": 0.05000000000000002
+    }
+  },
+  "crossing_block_consistent": false,
+  "runtime_s": 238.3000095000025,
+  "peak_rss_bytes": 226426880,
+  "rss_units": "bytes on macOS; KiB on Linux",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "processor": "Apple M5",
+  "cpu_count": 10,
+  "tdgl": "0.9.0",
+  "python": "3.11.11",
+  "mesh_sites": 7168,
+  "mesh_elements": 13934,
+  "mesh_max_edge_um": 0.0497865193365845,
+  "system_memory_bytes": 34359738368,
+  "metadata_corrections": [
+    "Corrected mesh-edge units from xi to um; renamed raw mesh sites to sites_xi. Physics outputs unchanged."
+  ],
+  "timing_note": "Includes about 11 seconds overlapping an aborted sensitivity run; approximate laptop timing, not an isolated benchmark."
+}
