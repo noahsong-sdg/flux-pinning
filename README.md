@@ -1,5 +1,7 @@
 # Flux pinning, one physics experiment at a time
 
+Start learning with [the Kramer-scaling notebook](lessons/01-kramer-scaling.ipynb): vortices, pinning, and critical current, using saved data and analytical experiments. [Running the lesson](lessons/README.md).
+
 A small pyTDGL experiment and initial Gymnasium environment. **Review the physics
 and convergence results before generating datasets or training anything.** No
 surrogate, PPO training, or optimization comparison is included.
