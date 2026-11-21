@@ -1,0 +1,71 @@
+{
+  "commit": "9a203166ac1f65973545c58b10f42a86d5cd46ad",
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0b45702224f522f6c9ff26012575c9cac6bd7f7b",
+      "size": 2856,
+      "url": "https://api.github.com/repos/cheil/IsoME.jl/git/blobs/0b45702224f522f6c9ff26012575c9cac6bd7f7b"
+    },
+    {
+      "path": "LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8c73b43d4dd0ac073c848a2ca102e840523a3d2e",
+      "size": 1125,
+      "url": "https://api.github.com/repos/cheil/IsoME.jl/git/blobs/8c73b43d4dd0ac073c848a2ca102e840523a3d2e"
+    },
+    {
+      "path": "Project.toml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "21614d2d540db2948cc03cdaf270a0d42f85acc7",
+      "size": 1052,
+      "url": "https://api.github.com/repos/cheil/IsoME.jl/git/blobs/21614d2d540db2948cc03cdaf270a0d42f85acc7"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aaa228bc2b3b1dec2afb542489795e33f1fe45da",
+      "size": 2972,
+      "url": "https://api.github.com/repos/cheil/IsoME.jl/git/blobs/aaa228bc2b3b1dec2afb542489795e33f1fe45da"
+    },
+    {
+      "path": "src/EliashbergEq.jl",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fdbeac4da9f63a1877ba8f292de8b0634115b3e4",
+      "size": 12304,
+      "url": "https://api.github.com/repos/cheil/IsoME.jl/git/blobs/fdbeac4da9f63a1877ba8f292de8b0634115b3e4"
+    },
+    {
+      "path": "src/IsoME.jl",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "69296c64a7be752fe84186cfee52279d0d922307",
+      "size": 9035,
+      "url": "https://api.github.com/repos/cheil/IsoME.jl/git/blobs/69296c64a7be752fe84186cfee52279d0d922307"
+    },
+    {
+      "path": "src/ReadIn.jl",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9cb6408e8ab236f9cb72890775f412f5dd1b4729",
+      "size": 40246,
+      "url": "https://api.github.com/repos/cheil/IsoME.jl/git/blobs/9cb6408e8ab236f9cb72890775f412f5dd1b4729"
+    },
+    {
+      "path": "src/TcSearch.jl",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d623114f317775c8896627d59450b1b4e10ed4b8",
+      "size": 27314,
+      "url": "https://api.github.com/repos/cheil/IsoME.jl/git/blobs/d623114f317775c8896627d59450b1b4e10ed4b8"
+    }
+  ],
+  "requested_tree_ref": "9a203166ac1f65973545c58b10f42a86d5cd46ad",
+  "root_tree_sha_from_commit": "a962bd5e7d158e91839f0dd346789af8fcecaa03"
+}

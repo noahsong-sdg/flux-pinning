@@ -1,0 +1,57 @@
+{
+  "repository": "https://github.com/cheil/IsoME.jl",
+  "ref": "main",
+  "commit": "9a203166ac1f65973545c58b10f42a86d5cd46ad",
+  "checked_date": "2026-11-21",
+  "method": "GitHub connector immutable blob URLs",
+  "files": [
+    {
+      "file": "Project.toml",
+      "url": "https://github.com/cheil/IsoME.jl/blob/9a203166ac1f65973545c58b10f42a86d5cd46ad/Project.toml",
+      "sha256": "fb52b181e34cc50d663d175671b7f2304765614c91dc4d861317e6d3e190c319",
+      "bytes": 1052
+    },
+    {
+      "file": "CHANGELOG.md",
+      "url": "https://github.com/cheil/IsoME.jl/blob/9a203166ac1f65973545c58b10f42a86d5cd46ad/CHANGELOG.md",
+      "sha256": "d193f3f564bad039652608e59e6eb0dcbb4c0d17b2f44c1a4b6a3f2e95f0b09b",
+      "bytes": 2856
+    },
+    {
+      "file": "README.md",
+      "url": "https://github.com/cheil/IsoME.jl/blob/9a203166ac1f65973545c58b10f42a86d5cd46ad/README.md",
+      "sha256": "194feffe98b8e943336eadb6e02c3314e52143852e55ac923315d66e6e94cdac",
+      "bytes": 2972
+    },
+    {
+      "file": "LICENSE",
+      "url": "https://github.com/cheil/IsoME.jl/blob/9a203166ac1f65973545c58b10f42a86d5cd46ad/LICENSE",
+      "sha256": "cb95bd3e2e7db6320b5c0493ebe4da21b2783d040ab0ceb56340050a2f11fa16",
+      "bytes": 1125
+    },
+    {
+      "file": "src/TcSearch.jl",
+      "url": "https://github.com/cheil/IsoME.jl/blob/9a203166ac1f65973545c58b10f42a86d5cd46ad/src/TcSearch.jl",
+      "sha256": "0289c2a8ae392455eb7e3a759773acc3e7bc79fc72be98954b3601dfc4e371d7",
+      "bytes": 27314
+    },
+    {
+      "file": "src/EliashbergEq.jl",
+      "url": "https://github.com/cheil/IsoME.jl/blob/9a203166ac1f65973545c58b10f42a86d5cd46ad/src/EliashbergEq.jl",
+      "sha256": "d0c7c7ff94b2e946f6e141d8273b5b7a714d99dcd81430c37604439d21a80f5a",
+      "bytes": 12304
+    },
+    {
+      "file": "src/ReadIn.jl",
+      "url": "https://github.com/cheil/IsoME.jl/blob/9a203166ac1f65973545c58b10f42a86d5cd46ad/src/ReadIn.jl",
+      "sha256": "9690944047007384a708d477b5dd53217a8715661e6f799f92719e5aeddef74f",
+      "bytes": 40246
+    },
+    {
+      "file": "src/IsoME.jl",
+      "url": "https://github.com/cheil/IsoME.jl/blob/9a203166ac1f65973545c58b10f42a86d5cd46ad/src/IsoME.jl",
+      "sha256": "1b8e787fa686b382607a7935bdb6dd5b284b2da31708f32fc8b1071b40bbb38f",
+      "bytes": 9035
+    }
+  ]
+}

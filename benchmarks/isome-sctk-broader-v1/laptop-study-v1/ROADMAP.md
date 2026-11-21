@@ -75,3 +75,12 @@ Independent review accepted matching outputs and fresh state at every temperatur
 See [the persistent worker result](persistent-v1/RESULTS.md).
 Do not combine ratios from separate pairs into a matched three-way claim.
 The next gate is clean installation and a current-upstream audit before further micro-optimization.
+
+A fresh-depot installation and load check now passed on the same Mac.
+It took 91.68 seconds and excluded runtime installation and a second host.
+The pinned current upstream source declares version 2.0.0.
+Its scalar path retains the repeated work targeted by the cache.
+Its changed interfaces require a separate adapter and numerical qualification.
+The earlier measured speedups do not establish a speedup over this current source.
+See [the installation and source audit](installation-audit-v1/RESULTS.md).
+Next, qualify the scalar cache against current source before a current-version performance claim.

@@ -1,0 +1,10 @@
+load_path = ["@", "@stdlib"]
+julia = "1.10.10"
+module_path = "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/installation-audit-v1/install-001/reference/vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/src/IsoME.jl"
+depot_path = ["/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/installation-audit-v1/install-001/depot"]
+install_seconds = 24.484519667
+julia_threads = 1
+accepted = true
+load_seconds = 65.381204291
+package_count = 251
+blas_threads = 1

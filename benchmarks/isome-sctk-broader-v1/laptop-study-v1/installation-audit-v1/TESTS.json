@@ -1,0 +1,77 @@
+[
+  {
+    "directory": "portable-kernel",
+    "command": [
+      "python3",
+      "-m",
+      "unittest",
+      "discover",
+      "-p",
+      "test_run.py",
+      "-v"
+    ],
+    "returncode": 0,
+    "seconds": 0.8302321671508253,
+    "log": "portable-kernel-tests.log"
+  },
+  {
+    "directory": "isome-reference",
+    "command": [
+      "python3",
+      "-m",
+      "unittest",
+      "discover",
+      "-p",
+      "test_reference.py",
+      "-v"
+    ],
+    "returncode": 0,
+    "seconds": 0.1739654578268528,
+    "log": "isome-reference-tests.log"
+  },
+  {
+    "directory": "matched-reuse-v1",
+    "command": [
+      "python3",
+      "-m",
+      "unittest",
+      "discover",
+      "-p",
+      "test_*.py",
+      "-v"
+    ],
+    "returncode": 0,
+    "seconds": 1.3103943327441812,
+    "log": "matched-reuse-v1-tests.log"
+  },
+  {
+    "directory": "persistent-v1",
+    "command": [
+      "python3",
+      "-m",
+      "unittest",
+      "discover",
+      "-p",
+      "test_*.py",
+      "-v"
+    ],
+    "returncode": 0,
+    "seconds": 0.8850736669264734,
+    "log": "persistent-v1-tests.log"
+  },
+  {
+    "directory": "installation-audit-v1",
+    "command": [
+      "python3",
+      "-m",
+      "unittest",
+      "discover",
+      "-p",
+      "test_*.py",
+      "-v"
+    ],
+    "returncode": 0,
+    "seconds": 0.06270870799198747,
+    "log": "installation-audit-v1-tests.log"
+  }
+]

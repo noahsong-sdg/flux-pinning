@@ -1,0 +1,30 @@
+[
+  {
+    "check": "build",
+    "command": [
+      "/Users/noahs/Developer/flux-pinning/scratch/laptop-final-check-env/bin/python",
+      "-m",
+      "build",
+      "--no-isolation",
+      "--outdir",
+      "/Users/noahs/Developer/flux-pinning/scratch/installation-audit-final-11ugy7wb/dist"
+    ],
+    "returncode": 0,
+    "source_commit": "2145688f584507bacfd30acdabdf5ef0aa30c281",
+    "scope": "tracked package source; separate audit scripts tested by unittest",
+    "log": "build.log"
+  },
+  {
+    "check": "typecheck",
+    "command": [
+      "/Users/noahs/Developer/flux-pinning/scratch/laptop-final-check-env/bin/python",
+      "-m",
+      "mypy",
+      "src"
+    ],
+    "returncode": 1,
+    "source_commit": "2145688f584507bacfd30acdabdf5ef0aa30c281",
+    "scope": "tracked package source; separate audit scripts tested by unittest",
+    "log": "typecheck.log"
+  }
+]
