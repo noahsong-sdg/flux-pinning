@@ -1,0 +1,17 @@
+{
+  "focused_tests": {
+    "portable": 13,
+    "reference": 9,
+    "paired_and_shared_output": 9,
+    "all_passed": true
+  },
+  "full_vector_kernel_cases": 192,
+  "all_bitwise_equal": true,
+  "paired_saved_data_reader_passed": true,
+  "isolated_archive_restore_reader_passed": true,
+  "source_hashes_passed": true,
+  "markdown_links_passed": true,
+  "build": "PASS on executed commit e935067",
+  "typecheck": "FAIL: one pre-existing metadata annotation error; same file on main",
+  "generated_source_whitespace": "Retained verbatim upstream whitespace; not a clean whole-evidence whitespace diff."
+}

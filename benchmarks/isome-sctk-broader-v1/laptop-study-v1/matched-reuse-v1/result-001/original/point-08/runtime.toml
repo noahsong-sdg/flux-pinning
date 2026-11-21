@@ -1,0 +1,6 @@
+julia_threads = 1
+julia = "1.10.10"
+isome_path = "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/matched-reuse-v1/result-001/study/original/vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/src/IsoME.jl"
+isome_module_sha256 = "23fa6454bd7fd1727c4dfb9799170e5c317c29d0e1a5360eb646e11467792463"
+blas_threads = 1
+blas_configuration = "LBTConfig([ILP64] libopenblas64_.dylib)"

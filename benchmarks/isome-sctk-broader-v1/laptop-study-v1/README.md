@@ -25,8 +25,12 @@ The real-input scalar Nb reference passed its independent reader.
 It reproduced the operational bracket 15.53125–15.625 K in 293.7 seconds.
 Peak individual-child RSS was 1.16 GiB.
 See [the measured results](isome-reference/RESULTS.md).
-A bounded kernel profile is complete. No speed improvement has been demonstrated.
-See [the profile results](kernel-profile-v1/RESULTS.md).
+The exact scalar reuse candidate passed 192 full-vector bitwise comparisons.
+A matched pair reduced complete runner time from 272.15 to 104.36 seconds on this Mac.
+Peak sampled memory increased from 1.15 to 1.56 GiB.
+See [the matched results](matched-reuse-v1/RESULTS.md) and [engineering notes](matched-reuse-v1/ENGINEERING_NOTES.md).
+This is one paired observation, with unchanged physical and convergence criteria.
+Clean-machine installation and independent-host performance remain untested.
 No new resolved SCTK or Al material solve ran in this phase.
 The six-material native expansion is paused while this smaller direction is assessed.
 All existing registrations, results, failed attempts, and checkpoints remain preserved.

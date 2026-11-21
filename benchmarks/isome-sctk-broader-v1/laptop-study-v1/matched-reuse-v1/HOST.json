@@ -1,0 +1,10 @@
+{
+  "recorded_after_run": true,
+  "client_date": "2026-11-21",
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "processor": "Apple M5",
+  "physical_memory_bytes": 34359738368,
+  "power_state_after_run": "Now drawing from 'AC Power'\n -InternalBattery-0 (id=22282339)\t100%; charged; 0:00 remaining present: true\n",
+  "memory_enforced": false,
+  "other_user_applications_not_closed": true
+}

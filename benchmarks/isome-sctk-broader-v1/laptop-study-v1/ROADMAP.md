@@ -55,3 +55,16 @@ A portable reproduction supports a software contribution.
 A verified cost reduction supports a methods contribution.
 A decision-relevant model comparison could support a scientific benchmark paper.
 No novelty claim follows from scope or implementation effort alone.
+
+## Local progress on 21 November 2026
+
+The scalar real-input reference passed relocation on this Mac.
+The original and exact-reuse paths passed one matched full-bracket comparison.
+Complete runner time fell from 272.15 to 104.36 seconds.
+Peak sampled memory rose from 1.15 to 1.56 GiB.
+See [the result and limits](matched-reuse-v1/RESULTS.md).
+
+This passes a local cost-reduction test for the specified scalar model.
+It does not complete the clean-machine gate or the resolved Nb interaction study.
+Next, check installation on a second host and qualify process-startup amortization.
+Keep independent physical starts and the original numerical acceptance criteria.
