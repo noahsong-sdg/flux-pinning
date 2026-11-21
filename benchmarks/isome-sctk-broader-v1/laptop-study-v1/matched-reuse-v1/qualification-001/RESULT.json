@@ -1,0 +1,28 @@
+{
+  "status": "failed",
+  "phase": "qualify",
+  "sources": {
+    "PLAN.md": "848ce38ab9a5b4f8b8181504e727e7daeb8903e2a35bf5f06be138b5f347aba5",
+    "load_solver.jl": "6ec5f845448f4bf984a64fb9220f6bf479aabf469a2d3bf67f2104293a4a40a8",
+    "qualify_integration.jl": "fbc75ae36d4f5ed910a8e18920ef766c420e6ba686017bb8e94b0449805bf7eb",
+    "run.py": "61952a77c0f7d2f27e4804f3df01f5990fdeec9530ceadd1b0d65e1167e2594e",
+    "compare.py": "5fd4d9e9e35485260d94332d734827d6e810cb3108fdf2cef9e6259db8ac2316",
+    "test_pair.py": "379823facb8a2d8471263ca3bcc45599fb6914168d0581821a5fb0565c65a1da",
+    "../exact-reuse-v1/cached_kernel.jl": "41a068880ecc588948ded629990eff901769d6c44684b9428c1696af090a014d",
+    "../exact-reuse-v1/SOURCES.json": "178f0efce356574e0073279fd60b409818f5e3c36ae5d2dbdb77771b5ef6843b",
+    "../isome-reference/run_reference.py": "668124657e1e1a02bc0ecf615cce93838df18fa73a2457e555df9503c518f47e",
+    "../isome-reference/read_results.py": "b0fc9784b58d6ed55990352eda8c5a7061cef0ee8ec12f085ae67bffb0eeb00f"
+  },
+  "input_manifest_sha256": "a264018b000473ff51fa773e259254d06565d956b0dccd5ef14ec545904e5eff",
+  "limits": {
+    "checked_seconds": 180,
+    "memory_enforced": false,
+    "polled_output_threshold_bytes": 67043328
+  },
+  "arms": [],
+  "preparation_seconds": 0.014675041660666466,
+  "failure": "CalledProcessError(1, ['/Users/noahs/.local/share/flux-pinning/native-runtime-v1/runtime/julia-1.10.10/bin/julia', '--startup-file=no', '--history-file=no', '--project=/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/matched-reuse-v1/qualification-001/study/cached/env', '/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/matched-reuse-v1/qualify_integration.jl', '/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/matched-reuse-v1/qualification-001/study/cached', '/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/matched-reuse-v1/qualification-001/qualification'])",
+  "wall_seconds": 6.856541375163943,
+  "max_individual_child_rss_bytes": 834846720,
+  "output_bytes_before_receipt": 15521063
+}

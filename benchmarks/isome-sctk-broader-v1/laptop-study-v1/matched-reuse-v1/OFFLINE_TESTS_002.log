@@ -1,0 +1,13 @@
+test_inprocess_cancellation_cleans_owned_workers (test_pair.PairTests.test_inprocess_cancellation_cleans_owned_workers) ... ok
+test_iteration_trajectory_reject (test_pair.PairTests.test_iteration_trajectory_reject) ... ok
+test_preparation_preserves_original (test_pair.PairTests.test_preparation_preserves_original) ... ok
+test_saved_pair_and_corrupt_scalar_reject (test_pair.PairTests.test_saved_pair_and_corrupt_scalar_reject) ... ok
+test_scalar_comparison (test_pair.PairTests.test_scalar_comparison) ... ok
+test_stale_variant_reject (test_pair.PairTests.test_stale_variant_reject) ... ok
+test_wrong_actual_input_reject (test_pair.PairTests.test_wrong_actual_input_reject) ... ok
+test_wrong_input_path_reject (test_pair.PairTests.test_wrong_input_path_reject) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 1.003s
+
+OK

@@ -1,0 +1,3 @@
+# Preserve generated package copies locally; retain checked source archives in Git.
+*/study/
+__pycache__/

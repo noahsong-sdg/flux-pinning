@@ -1,0 +1,26 @@
+ERROR: LoadError: ArgumentError: Package IsoME does not have SHA in its dependencies:
+- You may have a partially installed environment. Try `Pkg.instantiate()`
+  to ensure all packages in the environment are installed.
+- Or, if you have IsoME checked out for development and have
+  added SHA as a dependency but haven't updated your primary
+  environment's manifest file, try `Pkg.resolve()`.
+- Otherwise you may need to report an issue with IsoME
+Stacktrace:
+ [1] macro expansion
+   @ ./loading.jl:1846 [inlined]
+ [2] macro expansion
+   @ ./lock.jl:267 [inlined]
+ [3] __require(into::Module, mod::Symbol)
+   @ Base ./loading.jl:1823
+ [4] #invoke_in_world#3
+   @ ./essentials.jl:926 [inlined]
+ [5] invoke_in_world
+   @ ./essentials.jl:923 [inlined]
+ [6] require(into::Module, mod::Symbol)
+   @ Base ./loading.jl:1816
+ [7] include(mod::Module, _path::String)
+   @ Base ./Base.jl:495
+ [8] top-level scope
+   @ ~/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/matched-reuse-v1/qualify_integration.jl:4
+in expression starting at /Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/matched-reuse-v1/qualification-001/study/cached/variant/load_solver.jl:2
+in expression starting at /Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/matched-reuse-v1/qualify_integration.jl:4

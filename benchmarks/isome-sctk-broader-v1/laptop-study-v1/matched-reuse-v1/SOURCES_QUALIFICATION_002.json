@@ -1,0 +1,12 @@
+{
+  "PLAN.md": "0dda3ac9d3c1d617fcec793c6603a12174c7ada1e93712b80cf84eee0356eabd",
+  "load_solver.jl": "c27ca524f5c6ed35d7e203ed8b961c97653a9ad4076bd859e18b3844f7a315cf",
+  "qualify_integration.jl": "fbc75ae36d4f5ed910a8e18920ef766c420e6ba686017bb8e94b0449805bf7eb",
+  "run.py": "5522f720277626121c6826eadafb1239846d092c6e27a078f0c66b1f09534dd9",
+  "compare.py": "5fd4d9e9e35485260d94332d734827d6e810cb3108fdf2cef9e6259db8ac2316",
+  "test_pair.py": "1e0c4b327871c839afed82defb4361f26e2d2eb0db66c8ec52fdee2bf43d809d",
+  "../exact-reuse-v1/cached_kernel.jl": "41a068880ecc588948ded629990eff901769d6c44684b9428c1696af090a014d",
+  "../exact-reuse-v1/SOURCES.json": "178f0efce356574e0073279fd60b409818f5e3c36ae5d2dbdb77771b5ef6843b",
+  "../isome-reference/run_reference.py": "668124657e1e1a02bc0ecf615cce93838df18fa73a2457e555df9503c518f47e",
+  "../isome-reference/read_results.py": "b0fc9784b58d6ed55990352eda8c5a7061cef0ee8ec12f085ae67bffb0eeb00f"
+}
