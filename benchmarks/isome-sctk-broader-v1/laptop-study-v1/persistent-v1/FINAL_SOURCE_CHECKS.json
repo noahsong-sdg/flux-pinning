@@ -1,0 +1,29 @@
+[
+  {
+    "check": "build",
+    "command": [
+      "/Users/noahs/Developer/flux-pinning/scratch/laptop-final-check-env/bin/python",
+      "-m",
+      "build",
+      "--no-isolation",
+      "--outdir",
+      "/Users/noahs/Developer/flux-pinning/scratch/persistent-final-gates-5wzx5ujf/dist"
+    ],
+    "source_commit": "78960d7af237e56bdc41ef8ea499d97f8604d45a",
+    "returncode": 0,
+    "log": "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/persistent-v1/FINAL_BUILD.log"
+  },
+  {
+    "check": "typecheck",
+    "command": [
+      "/Users/noahs/Developer/flux-pinning/scratch/laptop-final-check-env/bin/python",
+      "-m",
+      "mypy",
+      "src"
+    ],
+    "source_commit": "78960d7af237e56bdc41ef8ea499d97f8604d45a",
+    "returncode": 1,
+    "log": "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/persistent-v1/FINAL_TYPECHECK.log",
+    "metadata_annotation_error_pre_existing_on_main": true
+  }
+]

@@ -1,0 +1,5 @@
+temperature_K = 14.5
+destination = "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/persistent-v1/result-001/persistent/point-04"
+worker_pid = 96398
+sequence = 5
+request_sha256 = "088e468bf1109777c8368b38b2f8d279f091697838eae0bd8b61cce94d01492e"

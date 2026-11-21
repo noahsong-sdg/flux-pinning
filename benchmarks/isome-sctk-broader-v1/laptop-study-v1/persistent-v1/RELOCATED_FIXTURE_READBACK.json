@@ -1,0 +1,12 @@
+{
+  "accepted": true,
+  "scope": "isolated relocated saved-data audit; no Julia or VM",
+  "archived_files_checked": 51,
+  "audit": {
+    "accepted": true,
+    "scope": "kernel-free reset fixture only",
+    "points": 3,
+    "one_pid": true,
+    "fresh_state": true
+  }
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "command": [
+      "python3",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/portable-kernel",
+      "-p",
+      "test_run.py",
+      "-v"
+    ],
+    "returncode": 0,
+    "expected_tests": 13
+  },
+  {
+    "command": [
+      "python3",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/isome-reference",
+      "-p",
+      "test_reference.py",
+      "-v"
+    ],
+    "returncode": 0,
+    "expected_tests": 9
+  },
+  {
+    "command": [
+      "python3",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/matched-reuse-v1",
+      "-p",
+      "test_*.py",
+      "-v"
+    ],
+    "returncode": 0,
+    "expected_tests": 9
+  },
+  {
+    "command": [
+      "python3",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/persistent-v1",
+      "-p",
+      "test_*.py",
+      "-v"
+    ],
+    "returncode": 0,
+    "expected_tests": 13
+  }
+]

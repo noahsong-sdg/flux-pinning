@@ -30,6 +30,9 @@ A matched pair reduced complete runner time from 272.15 to 104.36 seconds on thi
 Peak sampled memory increased from 1.15 to 1.56 GiB.
 See [the matched results](matched-reuse-v1/RESULTS.md) and [engineering notes](matched-reuse-v1/ENGINEERING_NOTES.md).
 This is one paired observation, with unchanged physical and convergence criteria.
+A new persistent-worker pair reduced cached arm time from 105.91 to 47.98 seconds.
+Both paths retained independent physical starts and matching numerical outputs.
+See [the persistent-worker result](persistent-v1/RESULTS.md).
 Clean-machine installation and independent-host performance remain untested.
 No new resolved SCTK or Al material solve ran in this phase.
 The six-material native expansion is paused while this smaller direction is assessed.

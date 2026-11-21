@@ -1,0 +1,10 @@
+julia_threads = 1
+julia = "1.10.10"
+isome_path = "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/persistent-v1/result-001/study/cached/vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/src/IsoME.jl"
+isome_module_sha256 = "23fa6454bd7fd1727c4dfb9799170e5c317c29d0e1a5360eb646e11467792463"
+blas_threads = 1
+blas_configuration = "LBTConfig([ILP64] libopenblas64_.dylib)"
+cache_sha256 = "41a068880ecc588948ded629990eff901769d6c44684b9428c1696af090a014d"
+generated_solver_sha256 = "e3ca0ed1e029df87d779a38bbb02237044ece9e4bdee655a0e94c3aad332cace"
+loader_sha256 = "c27ca524f5c6ed35d7e203ed8b961c97653a9ad4076bd859e18b3844f7a315cf"
+algorithm_variant = "exact-scalar-reuse-v1"

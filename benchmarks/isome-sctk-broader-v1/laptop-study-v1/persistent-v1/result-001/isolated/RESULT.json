@@ -1,0 +1,230 @@
+{
+  "status": "specified_scalar_Nb_bracket_reproduced",
+  "model": "IsoME scalar cDOS Nb, assumed bare mu=.30",
+  "input_manifest_sha256": "a741bed710eb1559e8842df6ef2f1d8388ec2b24d061c1a860ecf88a49506178",
+  "runner_sha256": "d0fd3866a780bf65ce88856d9e0d6cdcff4284eca75a07a4282d4f4560cf24fe",
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "python": "3.13.11",
+  "points": [
+    {
+      "temperature_K": 4.0,
+      "status": "cold",
+      "iterations": 49,
+      "gap_meV": 2.760382990327853,
+      "z": 2.204294693328828,
+      "receipt": {
+        "command": [
+          "/Users/noahs/.local/share/flux-pinning/native-runtime-v1/runtime/julia-1.10.10/bin/julia",
+          "--startup-file=no",
+          "--history-file=no",
+          "--project=/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/persistent-v1/result-001/study/cached/env",
+          "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/persistent-v1/result-001/study/cached/entry.jl",
+          "4.0",
+          "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/persistent-v1/result-001/isolated/point-00",
+          "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/persistent-v1/result-001/study/cached/inputs/nb-a2f-mev.dat"
+        ],
+        "cleanup": "permission_denied_but_no_live_group_members",
+        "wall_seconds": 11.524766125250608,
+        "child_cpu_seconds": 11.244267
+      }
+    },
+    {
+      "temperature_K": 16.0,
+      "status": "hot",
+      "iterations": 746,
+      "gap_meV": null,
+      "z": 2.3110623169119124,
+      "receipt": {
+        "command": [
+          "/Users/noahs/.local/share/flux-pinning/native-runtime-v1/runtime/julia-1.10.10/bin/julia",
+          "--startup-file=no",
+          "--history-file=no",
+          "--project=/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/persistent-v1/result-001/study/cached/env",
+          "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/persistent-v1/result-001/study/cached/entry.jl",
+          "16.0",
+          "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/persistent-v1/result-001/isolated/point-01",
+          "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/persistent-v1/result-001/study/cached/inputs/nb-a2f-mev.dat"
+        ],
+        "cleanup": "permission_denied_but_no_live_group_members",
+        "wall_seconds": 7.258844791911542,
+        "child_cpu_seconds": 7.577674000000002
+      }
+    },
+    {
+      "temperature_K": 10.0,
+      "status": "cold",
+      "iterations": 66,
+      "gap_meV": 2.448825082480769,
+      "z": 2.2277654069234547,
+      "receipt": {
+        "command": [
+          "/Users/noahs/.local/share/flux-pinning/native-runtime-v1/runtime/julia-1.10.10/bin/julia",
+          "--startup-file=no",
+          "--history-file=no",
+          "--project=/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/persistent-v1/result-001/study/cached/env",
+          "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/persistent-v1/result-001/study/cached/entry.jl",
+          "10.0",
+          "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/persistent-v1/result-001/isolated/point-02",
+          "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/persistent-v1/result-001/study/cached/inputs/nb-a2f-mev.dat"
+        ],
+        "cleanup": "permission_denied_but_no_live_group_members",
+        "wall_seconds": 6.931288958527148,
+        "child_cpu_seconds": 7.201099
+      }
+    },
+    {
+      "temperature_K": 13.0,
+      "status": "cold",
+      "iterations": 124,
+      "gap_meV": 1.8453268517558319,
+      "z": 2.264958747359941,
+      "receipt": {
+        "command": [
+          "/Users/noahs/.local/share/flux-pinning/native-runtime-v1/runtime/julia-1.10.10/bin/julia",
+          "--startup-file=no",
+          "--history-file=no",
+          "--project=/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/persistent-v1/result-001/study/cached/env",
+          "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/persistent-v1/result-001/study/cached/entry.jl",
+          "13.0",
+          "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/persistent-v1/result-001/isolated/point-03",
+          "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/persistent-v1/result-001/study/cached/inputs/nb-a2f-mev.dat"
+        ],
+        "cleanup": "permission_denied_but_no_live_group_members",
+        "wall_seconds": 7.008448875043541,
+        "child_cpu_seconds": 7.254628999999999
+      }
+    },
+    {
+      "temperature_K": 14.5,
+      "status": "cold",
+      "iterations": 268,
+      "gap_meV": 1.2370524580410072,
+      "z": 2.2906026781678506,
+      "receipt": {
+        "command": [
+          "/Users/noahs/.local/share/flux-pinning/native-runtime-v1/runtime/julia-1.10.10/bin/julia",
+          "--startup-file=no",
+          "--history-file=no",
+          "--project=/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/persistent-v1/result-001/study/cached/env",
+          "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/persistent-v1/result-001/study/cached/entry.jl",
+          "14.5",
+          "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/persistent-v1/result-001/isolated/point-04",
+          "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/persistent-v1/result-001/study/cached/inputs/nb-a2f-mev.dat"
+        ],
+        "cleanup": "permission_denied_but_no_live_group_members",
+        "wall_seconds": 7.246013833209872,
+        "child_cpu_seconds": 7.504544000000003
+      }
+    },
+    {
+      "temperature_K": 15.25,
+      "status": "cold",
+      "iterations": 809,
+      "gap_meV": 0.6623199563906326,
+      "z": 2.3052330252581683,
+      "receipt": {
+        "command": [
+          "/Users/noahs/.local/share/flux-pinning/native-runtime-v1/runtime/julia-1.10.10/bin/julia",
+          "--startup-file=no",
+          "--history-file=no",
+          "--project=/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/persistent-v1/result-001/study/cached/env",
+          "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/persistent-v1/result-001/study/cached/entry.jl",
+          "15.25",
+          "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/persistent-v1/result-001/isolated/point-05",
+          "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/persistent-v1/result-001/study/cached/inputs/nb-a2f-mev.dat"
+        ],
+        "cleanup": "permission_denied_but_no_live_group_members",
+        "wall_seconds": 7.665937458630651,
+        "child_cpu_seconds": 7.9310919999999925
+      }
+    },
+    {
+      "temperature_K": 15.625,
+      "status": "hot",
+      "iterations": 3035,
+      "gap_meV": null,
+      "z": 2.3110622999583867,
+      "receipt": {
+        "command": [
+          "/Users/noahs/.local/share/flux-pinning/native-runtime-v1/runtime/julia-1.10.10/bin/julia",
+          "--startup-file=no",
+          "--history-file=no",
+          "--project=/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/persistent-v1/result-001/study/cached/env",
+          "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/persistent-v1/result-001/study/cached/entry.jl",
+          "15.625",
+          "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/persistent-v1/result-001/isolated/point-06",
+          "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/persistent-v1/result-001/study/cached/inputs/nb-a2f-mev.dat"
+        ],
+        "cleanup": "permission_denied_but_no_live_group_members",
+        "wall_seconds": 9.079479291569442,
+        "child_cpu_seconds": 9.479175000000001
+      }
+    },
+    {
+      "temperature_K": 15.4375,
+      "status": "cold",
+      "iterations": 1972,
+      "gap_meV": 0.3865179216755682,
+      "z": 2.309080761324372,
+      "receipt": {
+        "command": [
+          "/Users/noahs/.local/share/flux-pinning/native-runtime-v1/runtime/julia-1.10.10/bin/julia",
+          "--startup-file=no",
+          "--history-file=no",
+          "--project=/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/persistent-v1/result-001/study/cached/env",
+          "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/persistent-v1/result-001/study/cached/entry.jl",
+          "15.4375",
+          "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/persistent-v1/result-001/isolated/point-07",
+          "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/persistent-v1/result-001/study/cached/inputs/nb-a2f-mev.dat"
+        ],
+        "cleanup": "permission_denied_but_no_live_group_members",
+        "wall_seconds": 8.547763249836862,
+        "child_cpu_seconds": 8.883576999999995
+      }
+    },
+    {
+      "temperature_K": 15.53125,
+      "status": "cold",
+      "iterations": 44156,
+      "gap_meV": 0.03947341352415667,
+      "z": 2.3110429530691428,
+      "receipt": {
+        "command": [
+          "/Users/noahs/.local/share/flux-pinning/native-runtime-v1/runtime/julia-1.10.10/bin/julia",
+          "--startup-file=no",
+          "--history-file=no",
+          "--project=/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/persistent-v1/result-001/study/cached/env",
+          "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/persistent-v1/result-001/study/cached/entry.jl",
+          "15.53125",
+          "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/persistent-v1/result-001/isolated/point-08",
+          "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/persistent-v1/result-001/study/cached/inputs/nb-a2f-mev.dat"
+        ],
+        "cleanup": "permission_denied_but_no_live_group_members",
+        "wall_seconds": 40.600377374794334,
+        "child_cpu_seconds": 42.37994
+      }
+    }
+  ],
+  "dependency_installation_included": false,
+  "limits": {
+    "checked_batch_seconds": 1200,
+    "point_seconds": 420,
+    "maximum_points": 9,
+    "memory_enforced": false,
+    "polled_output_threshold_bytes": 67043328
+  },
+  "depot": "/Users/noahs/.local/share/flux-pinning/isome-native-runtime-v1/depot",
+  "bracket_K": [
+    15.53125,
+    15.625
+  ],
+  "wall_seconds": 105.90529712475836,
+  "child_cpu_seconds": 109.455997,
+  "max_individual_child_rss_bytes": 1772322816,
+  "advisory_memory": {
+    "samples": 391,
+    "peak_sampled_descendant_rss_bytes": 1775108096,
+    "errors": []
+  },
+  "output_bytes_before_receipt": 5910328
+}

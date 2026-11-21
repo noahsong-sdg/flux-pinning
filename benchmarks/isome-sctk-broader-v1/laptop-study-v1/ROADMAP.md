@@ -68,3 +68,10 @@ This passes a local cost-reduction test for the specified scalar model.
 It does not complete the clean-machine gate or the resolved Nb interaction study.
 Next, check installation on a second host and qualify process-startup amortization.
 Keep independent physical starts and the original numerical acceptance criteria.
+
+A second, separate local pair tested reuse of one Julia process.
+It reduced cached arm time from 105.91 to 47.98 seconds.
+Independent review accepted matching outputs and fresh state at every temperature.
+See [the persistent worker result](persistent-v1/RESULTS.md).
+Do not combine ratios from separate pairs into a matched three-way claim.
+The next gate is clean installation and a current-upstream audit before further micro-optimization.

@@ -1,0 +1,18 @@
+{
+  "focused_tests_passed": 44,
+  "group_counts": [
+    13,
+    9,
+    9,
+    13
+  ],
+  "source_hashes_passed": true,
+  "report_links_passed": true,
+  "saved_physics_reader_passed": true,
+  "isolated_archived_material_reader_passed": true,
+  "isolated_archived_reset_reader_passed": true,
+  "independent_result_review": "PASS; RESULT_REVIEW.md",
+  "build": "PASS; FINAL_SOURCE_CHECKS.json",
+  "typecheck": "One pre-existing metadata annotation error on main",
+  "generated_whitespace": "Upstream source preserved verbatim; exclude generated evidence from handwritten whitespace checks"
+}
