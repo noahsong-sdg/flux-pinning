@@ -1,0 +1,19 @@
+{
+  "status_date": "2026-11-21",
+  "local_evidence": {
+    "native-macos-v1/continuation-v1/NB_COMPARISON_CLOSEOUT.md": "05fcc638e1c5261dc294c2bad8d65491b60319a2ed525b2e184cfd5155f20456",
+    "benchmarks/isome-sctk-broader-v1/NB_INTERACTION_AUDIT.md": "e10fc823d6b202d1c23101053369065b90f10b835ead5107ee2fe7526cd35146",
+    "benchmarks/paper-reproduction/UPSTREAM_FOLLOWUPS.md": "67856c05dbf3d3c6110db0064456634f7afa243127f471175d238208a9adc217"
+  },
+  "primary_sources": [
+    "https://arxiv.org/html/2503.03559v2",
+    "https://arxiv.org/html/2010.06796",
+    "https://arxiv.org/html/2007.12886",
+    "https://arxiv.org/html/2004.08591",
+    "https://doi.org/10.1103/PhysRevB.110.064505",
+    "https://github.com/ElsevierSoftwareX/SOFTX-D-22-00160",
+    "https://docs.epw-code.org/Theory.html#intermediate-representation-and-sparse-sampling",
+    "https://cheil.github.io/blog/2026/new-release-isome-v2/",
+    "https://arxiv.org/html/2603.05123v2"
+  ]
+}

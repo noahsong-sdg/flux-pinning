@@ -1,0 +1,15 @@
+{
+  "local_links_checked": 25,
+  "missing_links": [],
+  "python_syntax": "passed",
+  "regression_tests": 13,
+  "production_simulations_started": 0,
+  "frozen_physics_changed": false,
+  "cursor_opened_reports": [
+    "LAPTOP_COMPUTE_REPORT.md",
+    "NB_INTERACTION_REPORT.md",
+    "NUMERICAL_RELIABILITY_REPORT.md"
+  ],
+  "cursor_verification": "Native AX state showed all three editor tabs; laptop report selected.",
+  "independent_final_review_sha256": "3cc1aecd187d53b302599b88f6b8473f35eb19878f136871d5ffd0309c128568"
+}

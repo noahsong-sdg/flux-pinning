@@ -1,0 +1,57 @@
+# Public contribution roadmap
+
+Accepted for execution on 21 November 2026.
+
+## Objective
+
+Help a researcher decide when an inexpensive superconductivity calculation is sufficient.
+Measure when additional interaction information changes that decision.
+
+## Milestones and gates
+
+1. Define the first public deliverable.
+   Return a model-labelled transition bracket, numerical status, cost, memory, and input provenance.
+   Gate: a new user can distinguish calculation scope from physical prediction.
+2. Package a real Nb reference calculation.
+   Remove private paths. Pin inputs, code, and dependencies. Add independent saved-output checks.
+   Gate: reproduce the specified accepted result after relocation, then on a separate machine.
+   A synthetic kernel test alone does not pass this gate.
+3. Measure and improve the dominant cost.
+   Separate preparation, Z, operator actions, action count, verification, and temperature search.
+   Gate: reduce complete verified-result cost with physical inputs and numerical criteria unchanged.
+   Charge failures and warm-start preparation. Report regressions.
+4. Complete focused Nb attribution.
+   Restore exact retired inputs and resume saved D work before adding new material cases.
+   Complete the frozen A/B/C/D brackets and controls with finite budgets.
+   Gate: conditional interval contrasts pass their original checks.
+5. Test an explicit user decision.
+   Choose a temperature threshold before examining extension results.
+   Compare cheap and detailed model decisions with interval bounds.
+   Gate: identify where extra information changes a decision and where it does not.
+6. Prepare a public release.
+   Supply source, public inputs, outputs, tests, licenses, and a short tutorial.
+   Gate: an independent user can reproduce the supported result without the retained workspace.
+   Publishing and external communication require a separate explicit instruction.
+
+## Execution order
+
+Start with milestones 1–3.
+Use a portable scalar IsoME Nb reference as the first physical entry point.
+Label its assumed interaction model explicitly.
+Then package the resolved SCTK calculation without claiming these models are identical.
+Continue Nb attribution only within its own finite reviewed allowances.
+Do not transfer the Al compute allowance to Nb.
+The six-material native expansion remains paused.
+
+## Claims and limits
+
+Keep all original physics acceptance criteria unchanged.
+Keep memory monitoring advisory under the currently approved policy.
+Preserve unique results, frozen inputs, failed attempts, and checkpoints.
+Use supervised batches shorter than 55 minutes.
+No paid compute is authorized.
+
+A portable reproduction supports a software contribution.
+A verified cost reduction supports a methods contribution.
+A decision-relevant model comparison could support a scientific benchmark paper.
+No novelty claim follows from scope or implementation effort alone.

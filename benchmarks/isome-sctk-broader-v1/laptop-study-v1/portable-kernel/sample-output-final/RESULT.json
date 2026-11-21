@@ -1,0 +1,194 @@
+{
+  "status": "bitwise_synthetic_equivalence_passed",
+  "scope": "synthetic kernel only",
+  "material_Tc": null,
+  "source_manifest_sha256": "37b6d8ed2de24dec153e55e50f01b9ddf944bf001a1a873d9977802b5a5cd30d",
+  "runner_sha256": "c8e03d4b756cfee3fe148450ab9cb3d0ecbde3f71e9cc6794956184ce1fe356d",
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "commands": [
+    {
+      "command": [
+        "/opt/homebrew/bin/gfortran",
+        "--version"
+      ],
+      "cleanup": "permission_denied_but_no_live_group_members",
+      "wall_seconds": 0.0710485833697021,
+      "child_cpu_seconds": 0.017936
+    },
+    {
+      "command": [
+        "/opt/homebrew/bin/gfortran",
+        "-O2",
+        "-ffp-contract=off",
+        "-ffree-line-length-none",
+        "-fcheck=all",
+        "-ffpe-trap=invalid,zero,overflow",
+        "-fbacktrace",
+        "-fopenmp",
+        "-c",
+        "/private/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/scdft-portable-final-qv2hch37/portable-kernel/src/fixture_state.f90"
+      ],
+      "cleanup": "permission_denied_but_no_live_group_members",
+      "wall_seconds": 0.11677612503990531,
+      "child_cpu_seconds": 0.08826599999999998
+    },
+    {
+      "command": [
+        "/opt/homebrew/bin/gfortran",
+        "-O2",
+        "-ffp-contract=off",
+        "-ffree-line-length-none",
+        "-fcheck=all",
+        "-ffpe-trap=invalid,zero,overflow",
+        "-fbacktrace",
+        "-c",
+        "/private/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/scdft-portable-final-qv2hch37/portable-kernel/src/serial/weight.f90"
+      ],
+      "cleanup": "permission_denied_but_no_live_group_members",
+      "wall_seconds": 0.17574149975553155,
+      "child_cpu_seconds": 0.13304500000000002
+    },
+    {
+      "command": [
+        "/opt/homebrew/bin/gfortran",
+        "-O2",
+        "-ffp-contract=off",
+        "-ffree-line-length-none",
+        "-fcheck=all",
+        "-ffpe-trap=invalid,zero,overflow",
+        "-fbacktrace",
+        "-fopenmp",
+        "fixture_state.o",
+        "weight.o",
+        "/private/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/scdft-portable-final-qv2hch37/portable-kernel/src/serial/cached_kel.f90",
+        "/private/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/scdft-portable-final-qv2hch37/portable-kernel/src/serial/cached_phonon.f90",
+        "/private/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/scdft-portable-final-qv2hch37/portable-kernel/src/serial/tiled_operator.f90",
+        "/private/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/scdft-portable-final-qv2hch37/portable-kernel/src/block_linear_operator.f90",
+        "/private/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/scdft-portable-final-qv2hch37/portable-kernel/src/fixture.f90",
+        "-framework",
+        "Accelerate",
+        "-o",
+        "/private/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/scdft-portable-final-qv2hch37/result/serial/fixture.x"
+      ],
+      "cleanup": "permission_denied_but_no_live_group_members",
+      "wall_seconds": 0.61691516591236,
+      "child_cpu_seconds": 0.6107919999999999
+    },
+    {
+      "command": [
+        "/opt/homebrew/bin/gfortran",
+        "-O2",
+        "-ffp-contract=off",
+        "-ffree-line-length-none",
+        "-fcheck=all",
+        "-ffpe-trap=invalid,zero,overflow",
+        "-fbacktrace",
+        "-fopenmp",
+        "-c",
+        "/private/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/scdft-portable-final-qv2hch37/portable-kernel/src/fixture_state.f90"
+      ],
+      "cleanup": "permission_denied_but_no_live_group_members",
+      "wall_seconds": 0.12112791603431106,
+      "child_cpu_seconds": 0.09084300000000001
+    },
+    {
+      "command": [
+        "/opt/homebrew/bin/gfortran",
+        "-O2",
+        "-ffp-contract=off",
+        "-ffree-line-length-none",
+        "-fcheck=all",
+        "-ffpe-trap=invalid,zero,overflow",
+        "-fbacktrace",
+        "-frecursive",
+        "-c",
+        "/private/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/scdft-portable-final-qv2hch37/portable-kernel/src/parallel/weight.f90"
+      ],
+      "cleanup": "permission_denied_but_no_live_group_members",
+      "wall_seconds": 0.17887420812621713,
+      "child_cpu_seconds": 0.13314699999999996
+    },
+    {
+      "command": [
+        "/opt/homebrew/bin/gfortran",
+        "-O2",
+        "-ffp-contract=off",
+        "-ffree-line-length-none",
+        "-fcheck=all",
+        "-ffpe-trap=invalid,zero,overflow",
+        "-fbacktrace",
+        "-fopenmp",
+        "fixture_state.o",
+        "weight.o",
+        "/private/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/scdft-portable-final-qv2hch37/portable-kernel/src/parallel/cached_kel.f90",
+        "/private/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/scdft-portable-final-qv2hch37/portable-kernel/src/parallel/cached_phonon.f90",
+        "/private/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/scdft-portable-final-qv2hch37/portable-kernel/src/parallel/tiled_operator.f90",
+        "/private/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/scdft-portable-final-qv2hch37/portable-kernel/src/block_linear_operator.f90",
+        "/private/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/scdft-portable-final-qv2hch37/portable-kernel/src/fixture.f90",
+        "-framework",
+        "Accelerate",
+        "-o",
+        "/private/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/scdft-portable-final-qv2hch37/result/parallel/fixture.x"
+      ],
+      "cleanup": "permission_denied_but_no_live_group_members",
+      "wall_seconds": 0.6121105421334505,
+      "child_cpu_seconds": 0.6208539999999999
+    }
+  ],
+  "runs": [
+    {
+      "branch": "serial",
+      "workers": 1,
+      "command": [
+        "/private/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/scdft-portable-final-qv2hch37/result/serial/fixture.x",
+        "1"
+      ],
+      "cleanup": "permission_denied_but_no_live_group_members",
+      "wall_seconds": 0.3408457497134805,
+      "child_cpu_seconds": 0.08336099999999996
+    },
+    {
+      "branch": "parallel",
+      "workers": 1,
+      "command": [
+        "/private/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/scdft-portable-final-qv2hch37/result/parallel/fixture.x",
+        "1"
+      ],
+      "cleanup": "permission_denied_but_no_live_group_members",
+      "wall_seconds": 0.2907007918693125,
+      "child_cpu_seconds": 0.08682800000000007
+    },
+    {
+      "branch": "parallel",
+      "workers": 2,
+      "command": [
+        "/private/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/scdft-portable-final-qv2hch37/result/parallel/fixture.x",
+        "2"
+      ],
+      "cleanup": "permission_denied_but_no_live_group_members",
+      "wall_seconds": 0.12674245797097683,
+      "child_cpu_seconds": 0.11519400000000013
+    },
+    {
+      "branch": "parallel",
+      "workers": 4,
+      "command": [
+        "/private/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/scdft-portable-final-qv2hch37/result/parallel/fixture.x",
+        "4"
+      ],
+      "cleanup": "permission_denied_but_no_live_group_members",
+      "wall_seconds": 0.12446175003424287,
+      "child_cpu_seconds": 0.15683099999999978
+    }
+  ],
+  "limits": {
+    "wall_seconds": 180,
+    "output_bytes": 67108864,
+    "rss_target_bytes": 536870912,
+    "rss_enforced": false
+  },
+  "payload_sha256": "389b2bc8c9e55e1d071813f06fe1ab9a2e0baf051545525255f18e70940a7339",
+  "wall_seconds": 2.787840333301574,
+  "max_individual_child_rss_bytes": 71499776,
+  "output_bytes_before_receipt": 7558174
+}

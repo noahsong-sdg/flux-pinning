@@ -1,0 +1,50 @@
+{
+  "scope": "Synthetic qualification. No material prediction.",
+  "sources": {
+    "src/serial/weight.f90": {
+      "sha256": "58ddf5d79efa3ab94464eef175ca2961dd4437cbf3f68af79321f355191fc6c4",
+      "retained_origin": "/Users/noahs/omega/sctk-panel-reader-v1/cohort-parallel-kernel-v1/attempt-002/serial/weight.f90"
+    },
+    "src/serial/cached_kel.f90": {
+      "sha256": "d430878241d595fcdb824e3733d15f1272e4d5d4e335103ac94a2a1081286456",
+      "retained_origin": "/Users/noahs/omega/sctk-panel-reader-v1/cohort-parallel-kernel-v1/attempt-002/serial/cached_kel.f90"
+    },
+    "src/serial/cached_phonon.f90": {
+      "sha256": "6a6303ef53ccc0012cec27a72ddaf7a5d1869993d1b0890f0ad857a18196e200",
+      "retained_origin": "/Users/noahs/omega/sctk-panel-reader-v1/cohort-parallel-kernel-v1/attempt-002/serial/cached_phonon.f90"
+    },
+    "src/serial/tiled_operator.f90": {
+      "sha256": "221fac522c6b74e397fc321eb6fedfd8b734b0e05986e3d7e808505187219539",
+      "retained_origin": "/Users/noahs/omega/sctk-panel-reader-v1/cohort-parallel-kernel-v1/attempt-002/serial/tiled_operator.f90"
+    },
+    "src/parallel/weight.f90": {
+      "sha256": "58ddf5d79efa3ab94464eef175ca2961dd4437cbf3f68af79321f355191fc6c4",
+      "retained_origin": "/Users/noahs/omega/sctk-panel-reader-v1/cohort-parallel-kernel-v1/attempt-002/parallel/weight.f90"
+    },
+    "src/parallel/cached_kel.f90": {
+      "sha256": "81d1f5ff8d46c47877c49a548121878023a3f7d146c767a0c86218b433da1e61",
+      "retained_origin": "/Users/noahs/omega/sctk-panel-reader-v1/cohort-parallel-kernel-v1/attempt-002/parallel/cached_kel.f90"
+    },
+    "src/parallel/cached_phonon.f90": {
+      "sha256": "8050d625cb9571d577f8146d8776a505933b7e133e0fed3d4ea94ec081b7c4ab",
+      "retained_origin": "/Users/noahs/omega/sctk-panel-reader-v1/cohort-parallel-kernel-v1/attempt-002/parallel/cached_phonon.f90"
+    },
+    "src/parallel/tiled_operator.f90": {
+      "sha256": "f484f4d2a461afc18b98873c13276722bb0eb657614000735534cc07a6622832",
+      "retained_origin": "/Users/noahs/omega/sctk-panel-reader-v1/cohort-parallel-kernel-v1/attempt-002/parallel/tiled_operator.f90"
+    },
+    "src/fixture.f90": {
+      "sha256": "3debc7ee404ebd9c66c9258dce388d425c9c108d409475c350939757d08ea26d",
+      "retained_origin": "/Users/noahs/omega/sctk-panel-reader-v1/cohort-parallel-kernel-v1/fixture.f90"
+    },
+    "src/fixture_state.f90": {
+      "sha256": "88bed3acc153eb5ee2ae69ce7ffb921967bd043499785d3eeba2e5cf471aeae1",
+      "retained_origin": "/Users/noahs/omega/sctk-panel-reader-v1/cohort-parallel-kernel-v1/fixture_state.f90"
+    },
+    "src/block_linear_operator.f90": {
+      "sha256": "716fbc0bd7d14001a18bc3fbf263ac0a3db9cf6582711e664fcb1c01d3650fa4",
+      "retained_origin": "/Users/noahs/Developer/flux-pinning/native-macos-v1/work/project/nb-tc-benchmark-v1/scdft/block_linear_operator.f90"
+    }
+  },
+  "license_sha256": "204d8eff92f95aac4df6c8122bc1505f468f3a901e5a4cc08940e0ede1938994"
+}

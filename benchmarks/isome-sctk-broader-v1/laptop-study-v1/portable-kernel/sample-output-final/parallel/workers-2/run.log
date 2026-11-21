@@ -1,0 +1,5 @@
+AGGREGATE_WORKER_CACHE        1       2       2             54201              1007            225337            105911           6652096           4718664
+AGGREGATE_WORKER_CACHE        2       2       2             54201              1007            164459             56373           6652096           4718664
+AGGREGATE_WORKER_CACHE        3       2       2             54201              1007            225337            105911           7962848           4718664
+AGGREGATE_WORKER_CACHE        4       2       2             54201              1007            225337            105911           7307456           4718664
+PASSED        2       4       2      16

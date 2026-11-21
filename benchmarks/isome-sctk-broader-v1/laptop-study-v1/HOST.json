@@ -1,0 +1,16 @@
+{
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "python": "3.13.11",
+  "hardware": {
+    "returncode": 0,
+    "text": "Apple M5"
+  },
+  "memory_bytes": {
+    "returncode": 0,
+    "text": "34359738368"
+  },
+  "compiler": {
+    "returncode": 0,
+    "text": "GNU Fortran (Homebrew GCC 16.2.0) 16.2.0\nCopyright (C) 2026 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE."
+  }
+}

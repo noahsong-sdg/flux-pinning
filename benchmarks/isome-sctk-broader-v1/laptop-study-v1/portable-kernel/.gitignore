@@ -1,0 +1,7 @@
+__pycache__/
+*.o
+*.mod
+*.x
+sample-output/
+sample-output-v2/
+result-*/

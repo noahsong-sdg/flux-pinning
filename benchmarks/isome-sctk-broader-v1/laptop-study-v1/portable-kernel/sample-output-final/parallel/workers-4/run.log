@@ -1,0 +1,5 @@
+AGGREGATE_WORKER_CACHE        1       4       4             54150              1058            251695             79553          13304192           9437328
+AGGREGATE_WORKER_CACHE        2       4       4             54150              1058            177083             43749          13304192           9437328
+AGGREGATE_WORKER_CACHE        3       4       4             54150              1058            251695             79553          15925696           9437328
+AGGREGATE_WORKER_CACHE        4       4       4             54150              1058            251695             79553          14614912           9437328
+PASSED        4       4       2      32
