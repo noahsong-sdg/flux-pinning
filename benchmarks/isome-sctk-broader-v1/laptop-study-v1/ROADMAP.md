@@ -84,3 +84,15 @@ Its changed interfaces require a separate adapter and numerical qualification.
 The earlier measured speedups do not establish a speedup over this current source.
 See [the installation and source audit](installation-audit-v1/RESULTS.md).
 Next, qualify the scalar cache against current source before a current-version performance claim.
+
+The current-version scalar qualification and matched pair now pass saved-data checks.
+All 144 full-vector kernel cases match bitwise.
+Both current-version arms return 15.4375–15.53125 K with identical scalar bits and printed rows.
+The cached arm takes 100.57 seconds versus 433.96 seconds in this one fixed-order pair.
+Peak sampled memory rises from 2.192 to 2.476 GiB.
+The current parser and mixing differ from the earlier v1 implementation.
+Do not attribute their changed bracket to the cache or compare the versions as identical models.
+See [the current-version result](current-scalar-v1/RESULTS.md).
+The next deliverable is a small current-upstream patch and a portable tutorial package.
+Fresh current-version installation, checkout-path portability, redistribution rights,
+and another host remain release gates.

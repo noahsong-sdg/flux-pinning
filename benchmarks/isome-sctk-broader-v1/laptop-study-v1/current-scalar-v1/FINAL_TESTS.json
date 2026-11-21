@@ -11,7 +11,8 @@
       "-v"
     ],
     "returncode": 0,
-    "log": "portable-kernel-tests.log"
+    "log": "portable-kernel-tests.log",
+    "tests": 13
   },
   {
     "folder": "isome-reference",
@@ -25,7 +26,8 @@
       "-v"
     ],
     "returncode": 0,
-    "log": "isome-reference-tests.log"
+    "log": "isome-reference-tests.log",
+    "tests": 9
   },
   {
     "folder": "matched-reuse-v1",
@@ -39,7 +41,8 @@
       "-v"
     ],
     "returncode": 0,
-    "log": "matched-reuse-v1-tests.log"
+    "log": "matched-reuse-v1-tests.log",
+    "tests": 9
   },
   {
     "folder": "persistent-v1",
@@ -53,7 +56,8 @@
       "-v"
     ],
     "returncode": 0,
-    "log": "persistent-v1-tests.log"
+    "log": "persistent-v1-tests.log",
+    "tests": 13
   },
   {
     "folder": "installation-audit-v1",
@@ -67,7 +71,8 @@
       "-v"
     ],
     "returncode": 0,
-    "log": "installation-audit-v1-tests.log"
+    "log": "installation-audit-v1-tests.log",
+    "tests": 3
   },
   {
     "folder": "current-scalar-v1",
@@ -81,6 +86,7 @@
       "-v"
     ],
     "returncode": 0,
-    "log": "current-scalar-v1-tests.log"
+    "log": "current-scalar-v1-tests.log",
+    "tests": 14
   }
 ]

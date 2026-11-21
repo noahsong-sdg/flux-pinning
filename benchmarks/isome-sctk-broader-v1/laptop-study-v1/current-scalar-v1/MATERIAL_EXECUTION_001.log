@@ -1,0 +1,108 @@
+{
+  "accepted": true,
+  "phase": "benchmark",
+  "sources": {
+    "run.py": "38f68f2c683e1b6e182e92f6cdeb16815155a8cb8dc3a47ac413f4369ac33a48",
+    "read_results.py": "c24461787953fc19f7764002304103bb7dd29efbbc16e22e9ee06bcff7bc3efb",
+    "driver.jl": "e8a830f45696484a378e734e358bfbe6a2ac12dc1e1a859e4ef91885161f9ff5",
+    "load_solver.jl": "76226955e77d35f99daf07b3d866e7049b69d78f69dd8ac064afe4889054f120",
+    "qualify_kernel.jl": "78c70c53120ccae2fa69780e5e6f0d94d33cc181d07bd7c27035b27b01f63c32",
+    "cached_kernel.jl": "41a068880ecc588948ded629990eff901769d6c44684b9428c1696af090a014d",
+    "PLAN.md": "f41c1211c43370b166da3174482314601295cc3b1795386ff4346471ea6e60db",
+    "UPSTREAM_FILES.json": "3a93171ee0ac28c610ece48af613816437e88f384894635a61686054b4a01b4f",
+    "env/Manifest.toml": "770b402505abdb982315f54b30e1acf4cf13c7f3604c4a089dc81de3fc45e459",
+    "env/Project.toml": "56d760d4f2680517adcd5289f9b31370f6d9498d22762a6e9f3176c354ca2e07",
+    "inputs/nb-a2f-mev.dat": "c85d1256c6ae96211d798afe4678d50cc0ff5126b72ddc3a1e6cee5c548ff3c3",
+    "vendor/IsoME/Project.toml": "fb52b181e34cc50d663d175671b7f2304765614c91dc4d861317e6d3e190c319",
+    "vendor/IsoME/LICENSE": "cb95bd3e2e7db6320b5c0493ebe4da21b2783d040ab0ceb56340050a2f11fa16",
+    "vendor/IsoME/src/Acon.jl": "7e498809eeb7fd33c1b1ac8ad266bfb375009e8b20147e3897e16da95fc1a938",
+    "vendor/IsoME/src/Mixing.jl": "8d8484d81b77da36a56ac4a515c2cf1fcddb77919acc88bd69492d2bec751b81",
+    "vendor/IsoME/src/IsoME.jl": "1b8e787fa686b382607a7935bdb6dd5b284b2da31708f32fc8b1071b40bbb38f",
+    "vendor/IsoME/src/AllenDynes.jl": "74038d5ae4778c93ad5138e3fff349df25ba791d924c038ac0fb5ba6f5baac98",
+    "vendor/IsoME/src/Kernels.jl": "43e5b5f6247b2807bc22d253fd347e45cd5690ceb3a13853579f9857740773c2",
+    "vendor/IsoME/src/CurveFit.jl": "d348df5624ffaa5ad47bf87344415e61527a55a0bd61388e875f0dfe6f51db55",
+    "vendor/IsoME/src/EliashbergEq.jl": "d0c7c7ff94b2e946f6e141d8273b5b7a714d99dcd81430c37604439d21a80f5a",
+    "vendor/IsoME/src/InputValidation.jl": "86093ef1d3773aa6393608c8847ab23b9888f1e9eae75e47b3e906b2b626598d",
+    "vendor/IsoME/src/TcSearch.jl": "0289c2a8ae392455eb7e3a759773acc3e7bc79fc72be98954b3601dfc4e371d7",
+    "vendor/IsoME/src/ReadIn.jl": "9690944047007384a708d477b5dd53217a8715661e6f799f92719e5aeddef74f",
+    "vendor/IsoME/src/MuUpdate.jl": "30875f64252b7fbe8f91e531b0ce2c49886fec30b8389d60d8d1a435f66320b2",
+    "vendor/IsoME/src/realAxisEliashbergEq.jl": "0599e478f9c052ebf0b0564e1fc81c893cebc29dc8e54995cc9cbefadd91bf2f",
+    "vendor/IsoME/src/realAxisSolver.jl": "1bf2b2ed54466e27b77805784efd024d6851f01a4067aac002d9ef2141e75670",
+    "vendor/IsoME/src/Interpolation.jl": "7352d5bdec937d985b08558eaeda64ee2b546730ae7ed81131bdb2a3b606c759",
+    "vendor/IsoME/src/wprimeGrid.jl": "c4ec8831d83af6a30861eaacd5fe12342ad675fe84eca6997136118c255e2f7a",
+    "vendor/IsoME/src/WriteOutput.jl": "b91438ae653b90a0e579ad6b9a8b89b48f891d7b7fa7079b5f1b33d878b6728f",
+    "../isome-reference/run_reference.py": "668124657e1e1a02bc0ecf615cce93838df18fa73a2457e555df9503c518f47e",
+    "../portable-kernel/run.py": "c8e03d4b756cfee3fe148450ab9cb3d0ecbde3f71e9cc6794956184ce1fe356d",
+    "test_current.py": "a6fad625a2bf754cd4193a69836a63aa1aaaf7d62d61fe013d1716abf49bf51a"
+  },
+  "arms": [
+    {
+      "accepted": true,
+      "phase": "original",
+      "limits": {
+        "seconds": 1200,
+        "point_seconds": 420,
+        "output_bytes": 67108864,
+        "free_bytes": 1073741824,
+        "memory_enforced": false
+      },
+      "command": [
+        "/Users/noahs/.local/share/flux-pinning/native-runtime-v1/runtime/julia-1.10.10/bin/julia",
+        "--startup-file=no",
+        "--history-file=no",
+        "--compiled-modules=no",
+        "--project=/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/current-scalar-v1/env",
+        "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/current-scalar-v1/driver.jl",
+        "original",
+        "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/current-scalar-v1/result-001/original",
+        "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/current-scalar-v1/qualification-001/qualify"
+      ],
+      "pid": 73481,
+      "cleanup": "permission_denied_but_no_live_group_members",
+      "returncode": 0,
+      "wall_seconds": 433.9604241666384,
+      "advisory_memory": {
+        "samples": 1579,
+        "peak_sampled_descendant_rss_bytes": 2353168384,
+        "errors": []
+      },
+      "child_cpu_seconds": 454.689748,
+      "individual_child_highwater_raw_cumulative": 2349465600
+    },
+    {
+      "accepted": true,
+      "phase": "cached",
+      "limits": {
+        "seconds": 1200,
+        "point_seconds": 420,
+        "output_bytes": 67108864,
+        "free_bytes": 1073741824,
+        "memory_enforced": false
+      },
+      "command": [
+        "/Users/noahs/.local/share/flux-pinning/native-runtime-v1/runtime/julia-1.10.10/bin/julia",
+        "--startup-file=no",
+        "--history-file=no",
+        "--compiled-modules=no",
+        "--project=/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/current-scalar-v1/env",
+        "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/current-scalar-v1/driver.jl",
+        "cached",
+        "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/current-scalar-v1/result-001/cached",
+        "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/current-scalar-v1/qualification-001/qualify"
+      ],
+      "pid": 85669,
+      "cleanup": "permission_denied_but_no_live_group_members",
+      "returncode": 0,
+      "wall_seconds": 100.56914249993861,
+      "advisory_memory": {
+        "samples": 368,
+        "peak_sampled_descendant_rss_bytes": 2658549760,
+        "errors": []
+      },
+      "child_cpu_seconds": 104.75122999999996,
+      "individual_child_highwater_raw_cumulative": 2655453184
+    }
+  ],
+  "wall_seconds": 534.6053652917035,
+  "logical_bytes": 19419632
+}

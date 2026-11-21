@@ -1,0 +1,10 @@
+{
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "python": "3.13.11",
+  "observation_scope": "during the original arm; not a continuous power record",
+  "background_work": "Focused Python tests and tracked-package build/typecheck ran during the original arm. No user apps were closed.",
+  "hw.model": "Mac17,2",
+  "hw.memsize": "34359738368",
+  "machdep.cpu.brand_string": "Apple M5",
+  "power_observation": "Now drawing from 'AC Power'\n -InternalBattery-0 (id=22282339)\t100%; charged; 0:00 remaining present: true"
+}

@@ -3,6 +3,7 @@
 This experiment compares the original and cached scalar kernels in pinned IsoME 2.0.0.
 It uses the same released Nb spectrum as the earlier reference.
 Read [the frozen plan](PLAN.md) and [independent preflight](PLAN_REVIEW.md).
+Read [the measured result and its limits](RESULTS.md).
 
 The native v2 parser uses 100 spectrum points for this input.
 Its native mixing schedule has a 0.6 floor.

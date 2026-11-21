@@ -1,0 +1,81 @@
+{
+  "accepted": true,
+  "bracket_K": [
+    15.4375,
+    15.53125
+  ],
+  "points": [
+    {
+      "temperature_K": 4.0,
+      "cold": true,
+      "z_bits": "4612145760261830732",
+      "gap_bits": "4613397515105885613",
+      "iterations": 43,
+      "rows_sha256": "4c12ec7cf02314f574bcb1418cedd796334ec51de1015f82fb09c3b07396fe10"
+    },
+    {
+      "temperature_K": 16.0,
+      "cold": false,
+      "z_bits": "4612385852150723938",
+      "gap_bits": "9221120237041090560",
+      "iterations": 621,
+      "rows_sha256": "0acc5028e09c85d3d1a6769ad4bcff611420c8658f4f84658f02562bc090fc56"
+    },
+    {
+      "temperature_K": 10.0,
+      "cold": true,
+      "z_bits": "4612198460630644790",
+      "gap_bits": "4612695731336972467",
+      "iterations": 58,
+      "rows_sha256": "9801e09e8114c76d278a32036927ded76e7aca9afa32c49d53aad919a91a9bb2"
+    },
+    {
+      "temperature_K": 13.0,
+      "cold": true,
+      "z_bits": "4612282152152370565",
+      "gap_bits": "4610986727395103224",
+      "iterations": 107,
+      "rows_sha256": "df80ba085a93e64cce83354337180a18757d20a6a4c1cc0c16ea11c779bcd3cd"
+    },
+    {
+      "temperature_K": 14.5,
+      "cold": true,
+      "z_bits": "4612339871685476064",
+      "gap_bits": "4608245697093560554",
+      "iterations": 231,
+      "rows_sha256": "49179de7b3a185c081922a92589c9caa8db53fc7c170836ee65ba58e069a6acb"
+    },
+    {
+      "temperature_K": 15.25,
+      "cold": true,
+      "z_bits": "4612372803303554421",
+      "gap_bits": "4604124406438498482",
+      "iterations": 699,
+      "rows_sha256": "5bf708187c933f17d35b7eac023f7f705785ee842625cf9884a94868e8484d7a"
+    },
+    {
+      "temperature_K": 15.625,
+      "cold": false,
+      "z_bits": "4612385852109072204",
+      "gap_bits": "9221120237041090560",
+      "iterations": 2497,
+      "rows_sha256": "ebd0992c9619794a5eba938d16f5f37f88d235401bced80a782d70085b4bcbe6"
+    },
+    {
+      "temperature_K": 15.4375,
+      "cold": true,
+      "z_bits": "4612381464587840241",
+      "gap_bits": "4600577526259490953",
+      "iterations": 1727,
+      "rows_sha256": "f1544e10022867d720ba4ef4e869b8a3eaaba4cfda21fa1298c8151ff7420fe1"
+    },
+    {
+      "temperature_K": 15.53125,
+      "cold": false,
+      "z_bits": "4612385852093786619",
+      "gap_bits": "9221120237041090560",
+      "iterations": 80134,
+      "rows_sha256": "0c987912f58e0703cb2db9c3a38cc102b4ef369c198cd8ada24ccc32c0bfa88a"
+    }
+  ]
+}
