@@ -13,6 +13,7 @@ import platform
 import re
 import resource
 import shutil
+import signal
 import subprocess
 import threading
 import time
@@ -158,6 +159,9 @@ def main():
     result['depot'] = env.get('JULIA_DEPOT_PATH', 'Julia default')
     start = clock()
     baseline = resource.getrusage(resource.RUSAGE_CHILDREN)
+    def cancel(signum, frame):
+        raise KeyboardInterrupt('Cancelled by signal ' + str(signum))
+    handlers = {sig: signal.signal(sig, cancel) for sig in (signal.SIGINT, signal.SIGTERM)}
     monitor.start()
     try:
         low, high = 4., 16.
@@ -194,6 +198,8 @@ def main():
         result['failure'] = repr(error)
         raise
     finally:
+        for sig, handler in handlers.items():
+            signal.signal(sig, handler)
         stop.set()
         monitor.join(timeout=3)
         usage = resource.getrusage(resource.RUSAGE_CHILDREN)

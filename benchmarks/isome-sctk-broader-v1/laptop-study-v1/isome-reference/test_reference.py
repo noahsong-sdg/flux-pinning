@@ -1,6 +1,10 @@
 import json
 from pathlib import Path
 import shutil
+import os
+import signal
+import subprocess
+import sys
 import tempfile
 import time
 import unittest
@@ -66,6 +70,31 @@ class ReferenceTests(unittest.TestCase):
         before = execution.clock()
         time.sleep(.01)
         self.assertGreater(execution.clock(), before)
+
+    def test_sigterm_preserves_failed_receipt(self):
+        executable = Path(self.temp.name) / 'fake-julia'
+        executable.write_text('#!/bin/sh\nsleep 30\n')
+        executable.chmod(0o755)
+        output = Path(self.temp.name) / 'cancelled'
+        with (Path(self.temp.name) / 'runner.log').open('w') as log:
+            child = subprocess.Popen([sys.executable, str(ROOT / 'run_reference.py'),
+                                      '--julia', str(executable), '--output', str(output)],
+                                     stdout=log, stderr=log)
+            try:
+                for _ in range(100):
+                    if (output / 'point-00/stderr.txt').exists():
+                        break
+                    time.sleep(.02)
+                self.assertTrue((output / 'point-00/stderr.txt').exists())
+                os.kill(child.pid, signal.SIGTERM)
+                self.assertNotEqual(child.wait(timeout=5), 0)
+            finally:
+                if child.poll() is None:
+                    child.kill(); child.wait()
+        receipt = json.loads((output / 'RESULT.json').read_text())
+        self.assertEqual(receipt['status'], 'failed')
+        self.assertIn('Cancelled by signal', receipt['failure'])
+        self.assertTrue((output / 'point-00/stderr.txt').exists())
 
     def test_invalid_runtime_rejects(self):
         p = self.path / 'runtime.toml'

@@ -171,7 +171,7 @@
       "origin": "local packaging entry point; native worker unchanged"
     },
     "run_reference.py": {
-      "sha256": "4c77cb909033ae0ce60ee838cf6573f9b14ecd874c23e21549bc6e411cdbeca1",
+      "sha256": "668124657e1e1a02bc0ecf615cce93838df18fa73a2457e555df9503c518f47e",
       "origin": "local portable reference implementation"
     },
     "read_results.py": {
@@ -179,7 +179,7 @@
       "origin": "local portable reference implementation"
     },
     "test_reference.py": {
-      "sha256": "50f9cb647ff0739578236a06e0a48c59d853d1edb47def7f1552cb3981a7006f",
+      "sha256": "39c5435929e3842c5b68b9cc7c80a4f15f1312bd553557cc98d11fc57b060af8",
       "origin": "local portable reference implementation"
     },
     "PLAN.md": {

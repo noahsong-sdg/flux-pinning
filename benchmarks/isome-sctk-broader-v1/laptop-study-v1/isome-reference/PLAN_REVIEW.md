@@ -67,3 +67,26 @@ Do not convert a timeout or incomplete batch into a hot classification or retry 
 | `read_results.py` | `b0fc9784b58d6ed55990352eda8c5a7061cef0ee8ec12f085ae67bffb0eeb00f` |
 | `entry.jl` | `6d729e9c480eebf24f27cd77704b81fe4f0c803861c71a0888e225904ed780d6` |
 | `test_reference.py` | `50f9cb647ff0739578236a06e0a48c59d853d1edb47def7f1552cb3981a7006f` |
+
+## Cancellation delta review
+
+21 November 2026. **PASS for the narrow prelaunch cancellation correction.**
+The previous review and identities above remain historical evidence.
+
+An external SIGTERM previously used Python's default termination behavior.
+That could bypass owned-process cleanup and the failed result receipt.
+The runner now converts SIGINT and SIGTERM into `KeyboardInterrupt` during the supervised run.
+The exception crosses the existing process-group cleanup and failed-receipt paths.
+The runner restores prior signal handlers in its outer finalization path.
+This small change reuses the existing failure mechanism and changes no scientific settings.
+It does not promise receipt durability after SIGKILL or repeated interruption during finalization.
+
+Independent rerun: all nine tests passed in 0.089 seconds.
+The new test sends SIGTERM to a runner with a harmless fake Julia child.
+It verifies nonzero exit, a failed result receipt, the cancellation reason, and the preserved partial log file.
+It executes no material solver. Both changed Python files passed AST checks.
+All 46 current manifest entries passed their hash checks.
+The reader, entry point, native workers, scientific plan, and supervisor are unchanged in this delta.
+
+Current runner SHA256: `668124657e1e1a02bc0ecf615cce93838df18fa73a2457e555df9503c518f47e`.
+Current test SHA256: `39c5435929e3842c5b68b9cc7c80a4f15f1312bd553557cc98d11fc57b060af8`.
