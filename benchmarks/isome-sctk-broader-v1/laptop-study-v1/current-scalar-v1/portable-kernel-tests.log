@@ -1,0 +1,18 @@
+test_changed_source_rejects (test_run.QualificationTests.test_changed_source_rejects) ... ok
+test_cleanup_wait_is_bounded (test_run.QualificationTests.test_cleanup_wait_is_bounded) ... ok
+test_disk_threshold_prevents_launch (test_run.QualificationTests.test_disk_threshold_prevents_launch) ... ok
+test_existing_output_rejects_without_changes (test_run.QualificationTests.test_existing_output_rejects_without_changes) ... ok
+test_exited_leader_does_not_leave_live_descendant (test_run.QualificationTests.test_exited_leader_does_not_leave_live_descendant) ... ok
+test_expired_deadline_prevents_launch (test_run.QualificationTests.test_expired_deadline_prevents_launch) ... ok
+test_failed_command_is_not_success (test_run.QualificationTests.test_failed_command_is_not_success) ... ok
+test_invalid_cleanup_observation_rejects (test_run.QualificationTests.test_invalid_cleanup_observation_rejects) ... ok
+test_live_group_permission_denial_rejects (test_run.QualificationTests.test_live_group_permission_denial_rejects) ... ok
+test_payload_mismatch_rejects (test_run.QualificationTests.test_payload_mismatch_rejects) ... ok
+test_postexit_deadline_is_checked (test_run.QualificationTests.test_postexit_deadline_is_checked) ... ok
+test_timeout_cleans_owned_group (test_run.QualificationTests.test_timeout_cleans_owned_group) ... ok
+test_zombie_only_permission_denial_is_explicit (test_run.QualificationTests.test_zombie_only_permission_denial_is_explicit) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.812s
+
+OK

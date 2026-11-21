@@ -1,0 +1,1483 @@
+julia_threads = 1
+julia = "1.10.10"
+cutoff_meV = 9000.0
+completed_contexts = 3
+mu_ME = 0.2908080928150608
+all_bitwise_equal = true
+blas_threads = 1
+blas_configuration = "LBTConfig([ILP64] libopenblas64_.dylib)"
+
+[[comparisons]]
+reference_sha256 = "3cd289e7ef49ad5a78b6440b57d250f9213620fca5d2eba6788a61567bf6c902"
+shape = 1
+temperature_K = 10.0
+weight = 0.0
+candidate_sha256 = "3cd289e7ef49ad5a78b6440b57d250f9213620fca5d2eba6788a61567bf6c902"
+max_absolute_error = 0.0
+frequencies = 1663
+mu = 0.0
+[[comparisons]]
+reference_sha256 = "3cd289e7ef49ad5a78b6440b57d250f9213620fca5d2eba6788a61567bf6c902"
+shape = 1
+temperature_K = 10.0
+weight = 0.0
+candidate_sha256 = "3cd289e7ef49ad5a78b6440b57d250f9213620fca5d2eba6788a61567bf6c902"
+max_absolute_error = 0.0
+frequencies = 1663
+mu = 0.2908080928150608
+[[comparisons]]
+reference_sha256 = "3cd289e7ef49ad5a78b6440b57d250f9213620fca5d2eba6788a61567bf6c902"
+shape = 1
+temperature_K = 10.0
+weight = 0.0
+candidate_sha256 = "3cd289e7ef49ad5a78b6440b57d250f9213620fca5d2eba6788a61567bf6c902"
+max_absolute_error = 0.0
+frequencies = 1663
+mu = 0.4
+[[comparisons]]
+reference_sha256 = "3cd289e7ef49ad5a78b6440b57d250f9213620fca5d2eba6788a61567bf6c902"
+shape = 1
+temperature_K = 10.0
+weight = 0.1
+candidate_sha256 = "3cd289e7ef49ad5a78b6440b57d250f9213620fca5d2eba6788a61567bf6c902"
+max_absolute_error = 0.0
+frequencies = 1663
+mu = 0.0
+[[comparisons]]
+reference_sha256 = "3cd289e7ef49ad5a78b6440b57d250f9213620fca5d2eba6788a61567bf6c902"
+shape = 1
+temperature_K = 10.0
+weight = 0.1
+candidate_sha256 = "3cd289e7ef49ad5a78b6440b57d250f9213620fca5d2eba6788a61567bf6c902"
+max_absolute_error = 0.0
+frequencies = 1663
+mu = 0.2908080928150608
+[[comparisons]]
+reference_sha256 = "3cd289e7ef49ad5a78b6440b57d250f9213620fca5d2eba6788a61567bf6c902"
+shape = 1
+temperature_K = 10.0
+weight = 0.1
+candidate_sha256 = "3cd289e7ef49ad5a78b6440b57d250f9213620fca5d2eba6788a61567bf6c902"
+max_absolute_error = 0.0
+frequencies = 1663
+mu = 0.4
+[[comparisons]]
+reference_sha256 = "3cd289e7ef49ad5a78b6440b57d250f9213620fca5d2eba6788a61567bf6c902"
+shape = 1
+temperature_K = 10.0
+weight = 0.5
+candidate_sha256 = "3cd289e7ef49ad5a78b6440b57d250f9213620fca5d2eba6788a61567bf6c902"
+max_absolute_error = 0.0
+frequencies = 1663
+mu = 0.0
+[[comparisons]]
+reference_sha256 = "3cd289e7ef49ad5a78b6440b57d250f9213620fca5d2eba6788a61567bf6c902"
+shape = 1
+temperature_K = 10.0
+weight = 0.5
+candidate_sha256 = "3cd289e7ef49ad5a78b6440b57d250f9213620fca5d2eba6788a61567bf6c902"
+max_absolute_error = 0.0
+frequencies = 1663
+mu = 0.2908080928150608
+[[comparisons]]
+reference_sha256 = "3cd289e7ef49ad5a78b6440b57d250f9213620fca5d2eba6788a61567bf6c902"
+shape = 1
+temperature_K = 10.0
+weight = 0.5
+candidate_sha256 = "3cd289e7ef49ad5a78b6440b57d250f9213620fca5d2eba6788a61567bf6c902"
+max_absolute_error = 0.0
+frequencies = 1663
+mu = 0.4
+[[comparisons]]
+reference_sha256 = "3cd289e7ef49ad5a78b6440b57d250f9213620fca5d2eba6788a61567bf6c902"
+shape = 1
+temperature_K = 10.0
+weight = 1.0
+candidate_sha256 = "3cd289e7ef49ad5a78b6440b57d250f9213620fca5d2eba6788a61567bf6c902"
+max_absolute_error = 0.0
+frequencies = 1663
+mu = 0.0
+[[comparisons]]
+reference_sha256 = "3cd289e7ef49ad5a78b6440b57d250f9213620fca5d2eba6788a61567bf6c902"
+shape = 1
+temperature_K = 10.0
+weight = 1.0
+candidate_sha256 = "3cd289e7ef49ad5a78b6440b57d250f9213620fca5d2eba6788a61567bf6c902"
+max_absolute_error = 0.0
+frequencies = 1663
+mu = 0.2908080928150608
+[[comparisons]]
+reference_sha256 = "3cd289e7ef49ad5a78b6440b57d250f9213620fca5d2eba6788a61567bf6c902"
+shape = 1
+temperature_K = 10.0
+weight = 1.0
+candidate_sha256 = "3cd289e7ef49ad5a78b6440b57d250f9213620fca5d2eba6788a61567bf6c902"
+max_absolute_error = 0.0
+frequencies = 1663
+mu = 0.4
+[[comparisons]]
+reference_sha256 = "67ccf85f827e873e49b21b7f967bad3d0db508f06f9535efa915f600e48c92cd"
+shape = 2
+temperature_K = 10.0
+weight = 0.0
+candidate_sha256 = "67ccf85f827e873e49b21b7f967bad3d0db508f06f9535efa915f600e48c92cd"
+max_absolute_error = 0.0
+frequencies = 1663
+mu = 0.0
+[[comparisons]]
+reference_sha256 = "67ccf85f827e873e49b21b7f967bad3d0db508f06f9535efa915f600e48c92cd"
+shape = 2
+temperature_K = 10.0
+weight = 0.0
+candidate_sha256 = "67ccf85f827e873e49b21b7f967bad3d0db508f06f9535efa915f600e48c92cd"
+max_absolute_error = 0.0
+frequencies = 1663
+mu = 0.2908080928150608
+[[comparisons]]
+reference_sha256 = "67ccf85f827e873e49b21b7f967bad3d0db508f06f9535efa915f600e48c92cd"
+shape = 2
+temperature_K = 10.0
+weight = 0.0
+candidate_sha256 = "67ccf85f827e873e49b21b7f967bad3d0db508f06f9535efa915f600e48c92cd"
+max_absolute_error = 0.0
+frequencies = 1663
+mu = 0.4
+[[comparisons]]
+reference_sha256 = "67ccf85f827e873e49b21b7f967bad3d0db508f06f9535efa915f600e48c92cd"
+shape = 2
+temperature_K = 10.0
+weight = 0.1
+candidate_sha256 = "67ccf85f827e873e49b21b7f967bad3d0db508f06f9535efa915f600e48c92cd"
+max_absolute_error = 0.0
+frequencies = 1663
+mu = 0.0
+[[comparisons]]
+reference_sha256 = "4e0a6b3def2d10bd66e3fc0d0447be6d2b8b0a6221960c382630cc2c1db5ddf0"
+shape = 2
+temperature_K = 10.0
+weight = 0.1
+candidate_sha256 = "4e0a6b3def2d10bd66e3fc0d0447be6d2b8b0a6221960c382630cc2c1db5ddf0"
+max_absolute_error = 0.0
+frequencies = 1663
+mu = 0.2908080928150608
+[[comparisons]]
+reference_sha256 = "62c68b80a7da829a6c650cd94bfbb9a65dbd1133b2d41f6c0a4bfffef93d993b"
+shape = 2
+temperature_K = 10.0
+weight = 0.1
+candidate_sha256 = "62c68b80a7da829a6c650cd94bfbb9a65dbd1133b2d41f6c0a4bfffef93d993b"
+max_absolute_error = 0.0
+frequencies = 1663
+mu = 0.4
+[[comparisons]]
+reference_sha256 = "67ccf85f827e873e49b21b7f967bad3d0db508f06f9535efa915f600e48c92cd"
+shape = 2
+temperature_K = 10.0
+weight = 0.5
+candidate_sha256 = "67ccf85f827e873e49b21b7f967bad3d0db508f06f9535efa915f600e48c92cd"
+max_absolute_error = 0.0
+frequencies = 1663
+mu = 0.0
+[[comparisons]]
+reference_sha256 = "a5a53772d1817ec2125c06dad699ffd3bf73fb1396fa3d289f099a878652f679"
+shape = 2
+temperature_K = 10.0
+weight = 0.5
+candidate_sha256 = "a5a53772d1817ec2125c06dad699ffd3bf73fb1396fa3d289f099a878652f679"
+max_absolute_error = 0.0
+frequencies = 1663
+mu = 0.2908080928150608
+[[comparisons]]
+reference_sha256 = "42e5732346ca391413057ee873ab49d1f196029a3cef5731c5c0118a5bf356d4"
+shape = 2
+temperature_K = 10.0
+weight = 0.5
+candidate_sha256 = "42e5732346ca391413057ee873ab49d1f196029a3cef5731c5c0118a5bf356d4"
+max_absolute_error = 0.0
+frequencies = 1663
+mu = 0.4
+[[comparisons]]
+reference_sha256 = "67ccf85f827e873e49b21b7f967bad3d0db508f06f9535efa915f600e48c92cd"
+shape = 2
+temperature_K = 10.0
+weight = 1.0
+candidate_sha256 = "67ccf85f827e873e49b21b7f967bad3d0db508f06f9535efa915f600e48c92cd"
+max_absolute_error = 0.0
+frequencies = 1663
+mu = 0.0
+[[comparisons]]
+reference_sha256 = "d1e96263803b655a044195267a3a52242edaeb1f6edd144035c50d2eec301842"
+shape = 2
+temperature_K = 10.0
+weight = 1.0
+candidate_sha256 = "d1e96263803b655a044195267a3a52242edaeb1f6edd144035c50d2eec301842"
+max_absolute_error = 0.0
+frequencies = 1663
+mu = 0.2908080928150608
+[[comparisons]]
+reference_sha256 = "e5034a30860fafb2a27341458c806269c7c9d202e7a3d65d1bea8ae6586ac7a0"
+shape = 2
+temperature_K = 10.0
+weight = 1.0
+candidate_sha256 = "e5034a30860fafb2a27341458c806269c7c9d202e7a3d65d1bea8ae6586ac7a0"
+max_absolute_error = 0.0
+frequencies = 1663
+mu = 0.4
+[[comparisons]]
+reference_sha256 = "660f494432b08b91dddf920a4ac3b0e73ac6a3259ebf5aff5236f13edca9e382"
+shape = 3
+temperature_K = 10.0
+weight = 0.0
+candidate_sha256 = "660f494432b08b91dddf920a4ac3b0e73ac6a3259ebf5aff5236f13edca9e382"
+max_absolute_error = 0.0
+frequencies = 1663
+mu = 0.0
+[[comparisons]]
+reference_sha256 = "660f494432b08b91dddf920a4ac3b0e73ac6a3259ebf5aff5236f13edca9e382"
+shape = 3
+temperature_K = 10.0
+weight = 0.0
+candidate_sha256 = "660f494432b08b91dddf920a4ac3b0e73ac6a3259ebf5aff5236f13edca9e382"
+max_absolute_error = 0.0
+frequencies = 1663
+mu = 0.2908080928150608
+[[comparisons]]
+reference_sha256 = "660f494432b08b91dddf920a4ac3b0e73ac6a3259ebf5aff5236f13edca9e382"
+shape = 3
+temperature_K = 10.0
+weight = 0.0
+candidate_sha256 = "660f494432b08b91dddf920a4ac3b0e73ac6a3259ebf5aff5236f13edca9e382"
+max_absolute_error = 0.0
+frequencies = 1663
+mu = 0.4
+[[comparisons]]
+reference_sha256 = "660f494432b08b91dddf920a4ac3b0e73ac6a3259ebf5aff5236f13edca9e382"
+shape = 3
+temperature_K = 10.0
+weight = 0.1
+candidate_sha256 = "660f494432b08b91dddf920a4ac3b0e73ac6a3259ebf5aff5236f13edca9e382"
+max_absolute_error = 0.0
+frequencies = 1663
+mu = 0.0
+[[comparisons]]
+reference_sha256 = "ac9041e620c0246da45081ebbe22246842b4d5bbb42e168f3cc80b060884665c"
+shape = 3
+temperature_K = 10.0
+weight = 0.1
+candidate_sha256 = "ac9041e620c0246da45081ebbe22246842b4d5bbb42e168f3cc80b060884665c"
+max_absolute_error = 0.0
+frequencies = 1663
+mu = 0.2908080928150608
+[[comparisons]]
+reference_sha256 = "a5500716d067d76691efb7b31e3f8408da572aa4100673cbad483c256e854ac6"
+shape = 3
+temperature_K = 10.0
+weight = 0.1
+candidate_sha256 = "a5500716d067d76691efb7b31e3f8408da572aa4100673cbad483c256e854ac6"
+max_absolute_error = 0.0
+frequencies = 1663
+mu = 0.4
+[[comparisons]]
+reference_sha256 = "660f494432b08b91dddf920a4ac3b0e73ac6a3259ebf5aff5236f13edca9e382"
+shape = 3
+temperature_K = 10.0
+weight = 0.5
+candidate_sha256 = "660f494432b08b91dddf920a4ac3b0e73ac6a3259ebf5aff5236f13edca9e382"
+max_absolute_error = 0.0
+frequencies = 1663
+mu = 0.0
+[[comparisons]]
+reference_sha256 = "adddd0a0e9660171648ab632cc848ea22a798bbb4710a93eb44c90ae9d50441e"
+shape = 3
+temperature_K = 10.0
+weight = 0.5
+candidate_sha256 = "adddd0a0e9660171648ab632cc848ea22a798bbb4710a93eb44c90ae9d50441e"
+max_absolute_error = 0.0
+frequencies = 1663
+mu = 0.2908080928150608
+[[comparisons]]
+reference_sha256 = "8c5199d0b4ec89179577819e7178694b117e667c7cf15114fecb9b4d731c9763"
+shape = 3
+temperature_K = 10.0
+weight = 0.5
+candidate_sha256 = "8c5199d0b4ec89179577819e7178694b117e667c7cf15114fecb9b4d731c9763"
+max_absolute_error = 0.0
+frequencies = 1663
+mu = 0.4
+[[comparisons]]
+reference_sha256 = "660f494432b08b91dddf920a4ac3b0e73ac6a3259ebf5aff5236f13edca9e382"
+shape = 3
+temperature_K = 10.0
+weight = 1.0
+candidate_sha256 = "660f494432b08b91dddf920a4ac3b0e73ac6a3259ebf5aff5236f13edca9e382"
+max_absolute_error = 0.0
+frequencies = 1663
+mu = 0.0
+[[comparisons]]
+reference_sha256 = "99e73ff9365198b63583242d4cef7011cff1f38973959f8b1ce51bc38f3ac9ef"
+shape = 3
+temperature_K = 10.0
+weight = 1.0
+candidate_sha256 = "99e73ff9365198b63583242d4cef7011cff1f38973959f8b1ce51bc38f3ac9ef"
+max_absolute_error = 0.0
+frequencies = 1663
+mu = 0.2908080928150608
+[[comparisons]]
+reference_sha256 = "ff6237f3ab6fb1c65c920e00d8405b43954cfd8596df4c8bf4fdb0b295522c7f"
+shape = 3
+temperature_K = 10.0
+weight = 1.0
+candidate_sha256 = "ff6237f3ab6fb1c65c920e00d8405b43954cfd8596df4c8bf4fdb0b295522c7f"
+max_absolute_error = 0.0
+frequencies = 1663
+mu = 0.4
+[[comparisons]]
+reference_sha256 = "5395140a94f0b0617e9731b24332c4018c2e233117edbff0c4fb38e3b100544b"
+shape = 4
+temperature_K = 10.0
+weight = 0.0
+candidate_sha256 = "5395140a94f0b0617e9731b24332c4018c2e233117edbff0c4fb38e3b100544b"
+max_absolute_error = 0.0
+frequencies = 1663
+mu = 0.0
+[[comparisons]]
+reference_sha256 = "5395140a94f0b0617e9731b24332c4018c2e233117edbff0c4fb38e3b100544b"
+shape = 4
+temperature_K = 10.0
+weight = 0.0
+candidate_sha256 = "5395140a94f0b0617e9731b24332c4018c2e233117edbff0c4fb38e3b100544b"
+max_absolute_error = 0.0
+frequencies = 1663
+mu = 0.2908080928150608
+[[comparisons]]
+reference_sha256 = "5395140a94f0b0617e9731b24332c4018c2e233117edbff0c4fb38e3b100544b"
+shape = 4
+temperature_K = 10.0
+weight = 0.0
+candidate_sha256 = "5395140a94f0b0617e9731b24332c4018c2e233117edbff0c4fb38e3b100544b"
+max_absolute_error = 0.0
+frequencies = 1663
+mu = 0.4
+[[comparisons]]
+reference_sha256 = "5395140a94f0b0617e9731b24332c4018c2e233117edbff0c4fb38e3b100544b"
+shape = 4
+temperature_K = 10.0
+weight = 0.1
+candidate_sha256 = "5395140a94f0b0617e9731b24332c4018c2e233117edbff0c4fb38e3b100544b"
+max_absolute_error = 0.0
+frequencies = 1663
+mu = 0.0
+[[comparisons]]
+reference_sha256 = "1f73cd341e6baf0f590fe1c14dd6b73d7b80887ad26c18703013393e6f502d76"
+shape = 4
+temperature_K = 10.0
+weight = 0.1
+candidate_sha256 = "1f73cd341e6baf0f590fe1c14dd6b73d7b80887ad26c18703013393e6f502d76"
+max_absolute_error = 0.0
+frequencies = 1663
+mu = 0.2908080928150608
+[[comparisons]]
+reference_sha256 = "36b79b78e6e31e4c5327c93a36e7f73f8e8dbcb90e1bed6e11cebc7fb5b9df06"
+shape = 4
+temperature_K = 10.0
+weight = 0.1
+candidate_sha256 = "36b79b78e6e31e4c5327c93a36e7f73f8e8dbcb90e1bed6e11cebc7fb5b9df06"
+max_absolute_error = 0.0
+frequencies = 1663
+mu = 0.4
+[[comparisons]]
+reference_sha256 = "5395140a94f0b0617e9731b24332c4018c2e233117edbff0c4fb38e3b100544b"
+shape = 4
+temperature_K = 10.0
+weight = 0.5
+candidate_sha256 = "5395140a94f0b0617e9731b24332c4018c2e233117edbff0c4fb38e3b100544b"
+max_absolute_error = 0.0
+frequencies = 1663
+mu = 0.0
+[[comparisons]]
+reference_sha256 = "77ca7940e079d31abe91ba5939e121166c25b265f7de679600d95db780335034"
+shape = 4
+temperature_K = 10.0
+weight = 0.5
+candidate_sha256 = "77ca7940e079d31abe91ba5939e121166c25b265f7de679600d95db780335034"
+max_absolute_error = 0.0
+frequencies = 1663
+mu = 0.2908080928150608
+[[comparisons]]
+reference_sha256 = "35def0b614b10a81ba2cc91899fe5eb0375d61f038188063d876025818b3bc8c"
+shape = 4
+temperature_K = 10.0
+weight = 0.5
+candidate_sha256 = "35def0b614b10a81ba2cc91899fe5eb0375d61f038188063d876025818b3bc8c"
+max_absolute_error = 0.0
+frequencies = 1663
+mu = 0.4
+[[comparisons]]
+reference_sha256 = "5395140a94f0b0617e9731b24332c4018c2e233117edbff0c4fb38e3b100544b"
+shape = 4
+temperature_K = 10.0
+weight = 1.0
+candidate_sha256 = "5395140a94f0b0617e9731b24332c4018c2e233117edbff0c4fb38e3b100544b"
+max_absolute_error = 0.0
+frequencies = 1663
+mu = 0.0
+[[comparisons]]
+reference_sha256 = "bcd4442f8359d2f0aab9dd2c39efdd1f134980cc7ce4334e4493cc3bc63fc711"
+shape = 4
+temperature_K = 10.0
+weight = 1.0
+candidate_sha256 = "bcd4442f8359d2f0aab9dd2c39efdd1f134980cc7ce4334e4493cc3bc63fc711"
+max_absolute_error = 0.0
+frequencies = 1663
+mu = 0.2908080928150608
+[[comparisons]]
+reference_sha256 = "1e08b41bc020d766e5b2daf72e513b0fd88c813ce440730d0bca6d1fe1d09c54"
+shape = 4
+temperature_K = 10.0
+weight = 1.0
+candidate_sha256 = "1e08b41bc020d766e5b2daf72e513b0fd88c813ce440730d0bca6d1fe1d09c54"
+max_absolute_error = 0.0
+frequencies = 1663
+mu = 0.4
+[[comparisons]]
+reference_sha256 = "882fffbf507de21ddbdd9719d51b7ef701acb3d7d1af26425fed9bff8f971a76"
+shape = 1
+temperature_K = 15.53125
+weight = 0.0
+candidate_sha256 = "882fffbf507de21ddbdd9719d51b7ef701acb3d7d1af26425fed9bff8f971a76"
+max_absolute_error = 0.0
+frequencies = 1071
+mu = 0.0
+[[comparisons]]
+reference_sha256 = "882fffbf507de21ddbdd9719d51b7ef701acb3d7d1af26425fed9bff8f971a76"
+shape = 1
+temperature_K = 15.53125
+weight = 0.0
+candidate_sha256 = "882fffbf507de21ddbdd9719d51b7ef701acb3d7d1af26425fed9bff8f971a76"
+max_absolute_error = 0.0
+frequencies = 1071
+mu = 0.2908080928150608
+[[comparisons]]
+reference_sha256 = "882fffbf507de21ddbdd9719d51b7ef701acb3d7d1af26425fed9bff8f971a76"
+shape = 1
+temperature_K = 15.53125
+weight = 0.0
+candidate_sha256 = "882fffbf507de21ddbdd9719d51b7ef701acb3d7d1af26425fed9bff8f971a76"
+max_absolute_error = 0.0
+frequencies = 1071
+mu = 0.4
+[[comparisons]]
+reference_sha256 = "882fffbf507de21ddbdd9719d51b7ef701acb3d7d1af26425fed9bff8f971a76"
+shape = 1
+temperature_K = 15.53125
+weight = 0.1
+candidate_sha256 = "882fffbf507de21ddbdd9719d51b7ef701acb3d7d1af26425fed9bff8f971a76"
+max_absolute_error = 0.0
+frequencies = 1071
+mu = 0.0
+[[comparisons]]
+reference_sha256 = "882fffbf507de21ddbdd9719d51b7ef701acb3d7d1af26425fed9bff8f971a76"
+shape = 1
+temperature_K = 15.53125
+weight = 0.1
+candidate_sha256 = "882fffbf507de21ddbdd9719d51b7ef701acb3d7d1af26425fed9bff8f971a76"
+max_absolute_error = 0.0
+frequencies = 1071
+mu = 0.2908080928150608
+[[comparisons]]
+reference_sha256 = "882fffbf507de21ddbdd9719d51b7ef701acb3d7d1af26425fed9bff8f971a76"
+shape = 1
+temperature_K = 15.53125
+weight = 0.1
+candidate_sha256 = "882fffbf507de21ddbdd9719d51b7ef701acb3d7d1af26425fed9bff8f971a76"
+max_absolute_error = 0.0
+frequencies = 1071
+mu = 0.4
+[[comparisons]]
+reference_sha256 = "882fffbf507de21ddbdd9719d51b7ef701acb3d7d1af26425fed9bff8f971a76"
+shape = 1
+temperature_K = 15.53125
+weight = 0.5
+candidate_sha256 = "882fffbf507de21ddbdd9719d51b7ef701acb3d7d1af26425fed9bff8f971a76"
+max_absolute_error = 0.0
+frequencies = 1071
+mu = 0.0
+[[comparisons]]
+reference_sha256 = "882fffbf507de21ddbdd9719d51b7ef701acb3d7d1af26425fed9bff8f971a76"
+shape = 1
+temperature_K = 15.53125
+weight = 0.5
+candidate_sha256 = "882fffbf507de21ddbdd9719d51b7ef701acb3d7d1af26425fed9bff8f971a76"
+max_absolute_error = 0.0
+frequencies = 1071
+mu = 0.2908080928150608
+[[comparisons]]
+reference_sha256 = "882fffbf507de21ddbdd9719d51b7ef701acb3d7d1af26425fed9bff8f971a76"
+shape = 1
+temperature_K = 15.53125
+weight = 0.5
+candidate_sha256 = "882fffbf507de21ddbdd9719d51b7ef701acb3d7d1af26425fed9bff8f971a76"
+max_absolute_error = 0.0
+frequencies = 1071
+mu = 0.4
+[[comparisons]]
+reference_sha256 = "882fffbf507de21ddbdd9719d51b7ef701acb3d7d1af26425fed9bff8f971a76"
+shape = 1
+temperature_K = 15.53125
+weight = 1.0
+candidate_sha256 = "882fffbf507de21ddbdd9719d51b7ef701acb3d7d1af26425fed9bff8f971a76"
+max_absolute_error = 0.0
+frequencies = 1071
+mu = 0.0
+[[comparisons]]
+reference_sha256 = "882fffbf507de21ddbdd9719d51b7ef701acb3d7d1af26425fed9bff8f971a76"
+shape = 1
+temperature_K = 15.53125
+weight = 1.0
+candidate_sha256 = "882fffbf507de21ddbdd9719d51b7ef701acb3d7d1af26425fed9bff8f971a76"
+max_absolute_error = 0.0
+frequencies = 1071
+mu = 0.2908080928150608
+[[comparisons]]
+reference_sha256 = "882fffbf507de21ddbdd9719d51b7ef701acb3d7d1af26425fed9bff8f971a76"
+shape = 1
+temperature_K = 15.53125
+weight = 1.0
+candidate_sha256 = "882fffbf507de21ddbdd9719d51b7ef701acb3d7d1af26425fed9bff8f971a76"
+max_absolute_error = 0.0
+frequencies = 1071
+mu = 0.4
+[[comparisons]]
+reference_sha256 = "17e9ed07d44edfa84d347ccbabe8e02a1e946428c0f515f421265e9a869db2a2"
+shape = 2
+temperature_K = 15.53125
+weight = 0.0
+candidate_sha256 = "17e9ed07d44edfa84d347ccbabe8e02a1e946428c0f515f421265e9a869db2a2"
+max_absolute_error = 0.0
+frequencies = 1071
+mu = 0.0
+[[comparisons]]
+reference_sha256 = "17e9ed07d44edfa84d347ccbabe8e02a1e946428c0f515f421265e9a869db2a2"
+shape = 2
+temperature_K = 15.53125
+weight = 0.0
+candidate_sha256 = "17e9ed07d44edfa84d347ccbabe8e02a1e946428c0f515f421265e9a869db2a2"
+max_absolute_error = 0.0
+frequencies = 1071
+mu = 0.2908080928150608
+[[comparisons]]
+reference_sha256 = "17e9ed07d44edfa84d347ccbabe8e02a1e946428c0f515f421265e9a869db2a2"
+shape = 2
+temperature_K = 15.53125
+weight = 0.0
+candidate_sha256 = "17e9ed07d44edfa84d347ccbabe8e02a1e946428c0f515f421265e9a869db2a2"
+max_absolute_error = 0.0
+frequencies = 1071
+mu = 0.4
+[[comparisons]]
+reference_sha256 = "17e9ed07d44edfa84d347ccbabe8e02a1e946428c0f515f421265e9a869db2a2"
+shape = 2
+temperature_K = 15.53125
+weight = 0.1
+candidate_sha256 = "17e9ed07d44edfa84d347ccbabe8e02a1e946428c0f515f421265e9a869db2a2"
+max_absolute_error = 0.0
+frequencies = 1071
+mu = 0.0
+[[comparisons]]
+reference_sha256 = "1ca8b77c5a4c9e89142f4449ade989a6e724e2102169856fc9d865e415adc89f"
+shape = 2
+temperature_K = 15.53125
+weight = 0.1
+candidate_sha256 = "1ca8b77c5a4c9e89142f4449ade989a6e724e2102169856fc9d865e415adc89f"
+max_absolute_error = 0.0
+frequencies = 1071
+mu = 0.2908080928150608
+[[comparisons]]
+reference_sha256 = "88c5fa2591042471b550decb1e402a5199ed5d62130003a3119b97037b7fda0f"
+shape = 2
+temperature_K = 15.53125
+weight = 0.1
+candidate_sha256 = "88c5fa2591042471b550decb1e402a5199ed5d62130003a3119b97037b7fda0f"
+max_absolute_error = 0.0
+frequencies = 1071
+mu = 0.4
+[[comparisons]]
+reference_sha256 = "17e9ed07d44edfa84d347ccbabe8e02a1e946428c0f515f421265e9a869db2a2"
+shape = 2
+temperature_K = 15.53125
+weight = 0.5
+candidate_sha256 = "17e9ed07d44edfa84d347ccbabe8e02a1e946428c0f515f421265e9a869db2a2"
+max_absolute_error = 0.0
+frequencies = 1071
+mu = 0.0
+[[comparisons]]
+reference_sha256 = "fac31f83f91732bad8801658ca4e250b00a19d60d6196b7ed8c7eb98e1d763ee"
+shape = 2
+temperature_K = 15.53125
+weight = 0.5
+candidate_sha256 = "fac31f83f91732bad8801658ca4e250b00a19d60d6196b7ed8c7eb98e1d763ee"
+max_absolute_error = 0.0
+frequencies = 1071
+mu = 0.2908080928150608
+[[comparisons]]
+reference_sha256 = "dd4a841fb4de872ec0f75e4e90f747d5b54eab5a8946fe74d6ced52a5968e787"
+shape = 2
+temperature_K = 15.53125
+weight = 0.5
+candidate_sha256 = "dd4a841fb4de872ec0f75e4e90f747d5b54eab5a8946fe74d6ced52a5968e787"
+max_absolute_error = 0.0
+frequencies = 1071
+mu = 0.4
+[[comparisons]]
+reference_sha256 = "17e9ed07d44edfa84d347ccbabe8e02a1e946428c0f515f421265e9a869db2a2"
+shape = 2
+temperature_K = 15.53125
+weight = 1.0
+candidate_sha256 = "17e9ed07d44edfa84d347ccbabe8e02a1e946428c0f515f421265e9a869db2a2"
+max_absolute_error = 0.0
+frequencies = 1071
+mu = 0.0
+[[comparisons]]
+reference_sha256 = "b7f59e2cf8c58b14b583889ef244cce56b8a5eaf3bf55b751e3905c4f34fa362"
+shape = 2
+temperature_K = 15.53125
+weight = 1.0
+candidate_sha256 = "b7f59e2cf8c58b14b583889ef244cce56b8a5eaf3bf55b751e3905c4f34fa362"
+max_absolute_error = 0.0
+frequencies = 1071
+mu = 0.2908080928150608
+[[comparisons]]
+reference_sha256 = "e8190807bac3ea88ba705b9bb7f54087f1334de9d54da008413f26ffb1f1c61b"
+shape = 2
+temperature_K = 15.53125
+weight = 1.0
+candidate_sha256 = "e8190807bac3ea88ba705b9bb7f54087f1334de9d54da008413f26ffb1f1c61b"
+max_absolute_error = 0.0
+frequencies = 1071
+mu = 0.4
+[[comparisons]]
+reference_sha256 = "097d53e3c897b1064f3d82d57f651fba1fc9ba0aeead7eade70d8e520060e128"
+shape = 3
+temperature_K = 15.53125
+weight = 0.0
+candidate_sha256 = "097d53e3c897b1064f3d82d57f651fba1fc9ba0aeead7eade70d8e520060e128"
+max_absolute_error = 0.0
+frequencies = 1071
+mu = 0.0
+[[comparisons]]
+reference_sha256 = "097d53e3c897b1064f3d82d57f651fba1fc9ba0aeead7eade70d8e520060e128"
+shape = 3
+temperature_K = 15.53125
+weight = 0.0
+candidate_sha256 = "097d53e3c897b1064f3d82d57f651fba1fc9ba0aeead7eade70d8e520060e128"
+max_absolute_error = 0.0
+frequencies = 1071
+mu = 0.2908080928150608
+[[comparisons]]
+reference_sha256 = "097d53e3c897b1064f3d82d57f651fba1fc9ba0aeead7eade70d8e520060e128"
+shape = 3
+temperature_K = 15.53125
+weight = 0.0
+candidate_sha256 = "097d53e3c897b1064f3d82d57f651fba1fc9ba0aeead7eade70d8e520060e128"
+max_absolute_error = 0.0
+frequencies = 1071
+mu = 0.4
+[[comparisons]]
+reference_sha256 = "097d53e3c897b1064f3d82d57f651fba1fc9ba0aeead7eade70d8e520060e128"
+shape = 3
+temperature_K = 15.53125
+weight = 0.1
+candidate_sha256 = "097d53e3c897b1064f3d82d57f651fba1fc9ba0aeead7eade70d8e520060e128"
+max_absolute_error = 0.0
+frequencies = 1071
+mu = 0.0
+[[comparisons]]
+reference_sha256 = "c71476ebcd175deb7a73e00674034a7d69c16d7e04b7e0e3b33da55fe8ad82b1"
+shape = 3
+temperature_K = 15.53125
+weight = 0.1
+candidate_sha256 = "c71476ebcd175deb7a73e00674034a7d69c16d7e04b7e0e3b33da55fe8ad82b1"
+max_absolute_error = 0.0
+frequencies = 1071
+mu = 0.2908080928150608
+[[comparisons]]
+reference_sha256 = "1c5ad2c7ca0afd48ed263e1d04e4c26d4e0496a7513d1642de857b7f4e21acba"
+shape = 3
+temperature_K = 15.53125
+weight = 0.1
+candidate_sha256 = "1c5ad2c7ca0afd48ed263e1d04e4c26d4e0496a7513d1642de857b7f4e21acba"
+max_absolute_error = 0.0
+frequencies = 1071
+mu = 0.4
+[[comparisons]]
+reference_sha256 = "097d53e3c897b1064f3d82d57f651fba1fc9ba0aeead7eade70d8e520060e128"
+shape = 3
+temperature_K = 15.53125
+weight = 0.5
+candidate_sha256 = "097d53e3c897b1064f3d82d57f651fba1fc9ba0aeead7eade70d8e520060e128"
+max_absolute_error = 0.0
+frequencies = 1071
+mu = 0.0
+[[comparisons]]
+reference_sha256 = "1fb2599e1bc84d797331ba340d6f7626fd24f8b9e513d7af7e8e3f3acd8fdd6f"
+shape = 3
+temperature_K = 15.53125
+weight = 0.5
+candidate_sha256 = "1fb2599e1bc84d797331ba340d6f7626fd24f8b9e513d7af7e8e3f3acd8fdd6f"
+max_absolute_error = 0.0
+frequencies = 1071
+mu = 0.2908080928150608
+[[comparisons]]
+reference_sha256 = "7d714293476da4a44792576862d3c6a5b1e9fc19d2090964a400559b203c0964"
+shape = 3
+temperature_K = 15.53125
+weight = 0.5
+candidate_sha256 = "7d714293476da4a44792576862d3c6a5b1e9fc19d2090964a400559b203c0964"
+max_absolute_error = 0.0
+frequencies = 1071
+mu = 0.4
+[[comparisons]]
+reference_sha256 = "097d53e3c897b1064f3d82d57f651fba1fc9ba0aeead7eade70d8e520060e128"
+shape = 3
+temperature_K = 15.53125
+weight = 1.0
+candidate_sha256 = "097d53e3c897b1064f3d82d57f651fba1fc9ba0aeead7eade70d8e520060e128"
+max_absolute_error = 0.0
+frequencies = 1071
+mu = 0.0
+[[comparisons]]
+reference_sha256 = "c041c5df46ff44c35a112c7b7503e0477ebd8c18883c5be9cafdc7fc53dbd0f5"
+shape = 3
+temperature_K = 15.53125
+weight = 1.0
+candidate_sha256 = "c041c5df46ff44c35a112c7b7503e0477ebd8c18883c5be9cafdc7fc53dbd0f5"
+max_absolute_error = 0.0
+frequencies = 1071
+mu = 0.2908080928150608
+[[comparisons]]
+reference_sha256 = "8830f6d9f90f0fc194395e64cde1672c5ccf1e6f1648e472bc1daa1703923f23"
+shape = 3
+temperature_K = 15.53125
+weight = 1.0
+candidate_sha256 = "8830f6d9f90f0fc194395e64cde1672c5ccf1e6f1648e472bc1daa1703923f23"
+max_absolute_error = 0.0
+frequencies = 1071
+mu = 0.4
+[[comparisons]]
+reference_sha256 = "dbdbd14abc6cc72781b3dcfb7e3fb4c4e124ead4d31523cf4517948ee4888f0d"
+shape = 4
+temperature_K = 15.53125
+weight = 0.0
+candidate_sha256 = "dbdbd14abc6cc72781b3dcfb7e3fb4c4e124ead4d31523cf4517948ee4888f0d"
+max_absolute_error = 0.0
+frequencies = 1071
+mu = 0.0
+[[comparisons]]
+reference_sha256 = "dbdbd14abc6cc72781b3dcfb7e3fb4c4e124ead4d31523cf4517948ee4888f0d"
+shape = 4
+temperature_K = 15.53125
+weight = 0.0
+candidate_sha256 = "dbdbd14abc6cc72781b3dcfb7e3fb4c4e124ead4d31523cf4517948ee4888f0d"
+max_absolute_error = 0.0
+frequencies = 1071
+mu = 0.2908080928150608
+[[comparisons]]
+reference_sha256 = "dbdbd14abc6cc72781b3dcfb7e3fb4c4e124ead4d31523cf4517948ee4888f0d"
+shape = 4
+temperature_K = 15.53125
+weight = 0.0
+candidate_sha256 = "dbdbd14abc6cc72781b3dcfb7e3fb4c4e124ead4d31523cf4517948ee4888f0d"
+max_absolute_error = 0.0
+frequencies = 1071
+mu = 0.4
+[[comparisons]]
+reference_sha256 = "dbdbd14abc6cc72781b3dcfb7e3fb4c4e124ead4d31523cf4517948ee4888f0d"
+shape = 4
+temperature_K = 15.53125
+weight = 0.1
+candidate_sha256 = "dbdbd14abc6cc72781b3dcfb7e3fb4c4e124ead4d31523cf4517948ee4888f0d"
+max_absolute_error = 0.0
+frequencies = 1071
+mu = 0.0
+[[comparisons]]
+reference_sha256 = "595eddc073934d23dc123dd5a3a8a82f2d884ea8e224eb7ecb88ae8ce9a64f25"
+shape = 4
+temperature_K = 15.53125
+weight = 0.1
+candidate_sha256 = "595eddc073934d23dc123dd5a3a8a82f2d884ea8e224eb7ecb88ae8ce9a64f25"
+max_absolute_error = 0.0
+frequencies = 1071
+mu = 0.2908080928150608
+[[comparisons]]
+reference_sha256 = "66845ef4d9d6d241488e5bfb8380cb9f690bbd05cc4ac10eda11514e4e998fb1"
+shape = 4
+temperature_K = 15.53125
+weight = 0.1
+candidate_sha256 = "66845ef4d9d6d241488e5bfb8380cb9f690bbd05cc4ac10eda11514e4e998fb1"
+max_absolute_error = 0.0
+frequencies = 1071
+mu = 0.4
+[[comparisons]]
+reference_sha256 = "dbdbd14abc6cc72781b3dcfb7e3fb4c4e124ead4d31523cf4517948ee4888f0d"
+shape = 4
+temperature_K = 15.53125
+weight = 0.5
+candidate_sha256 = "dbdbd14abc6cc72781b3dcfb7e3fb4c4e124ead4d31523cf4517948ee4888f0d"
+max_absolute_error = 0.0
+frequencies = 1071
+mu = 0.0
+[[comparisons]]
+reference_sha256 = "f1a61da8f6d045aee3d2e7037ab94017125789f77c78631087f4e93c5cdabeab"
+shape = 4
+temperature_K = 15.53125
+weight = 0.5
+candidate_sha256 = "f1a61da8f6d045aee3d2e7037ab94017125789f77c78631087f4e93c5cdabeab"
+max_absolute_error = 0.0
+frequencies = 1071
+mu = 0.2908080928150608
+[[comparisons]]
+reference_sha256 = "a88e87af8bd2519e29913be97f6dec6556c87340782712fa6f0a1cfb95e01948"
+shape = 4
+temperature_K = 15.53125
+weight = 0.5
+candidate_sha256 = "a88e87af8bd2519e29913be97f6dec6556c87340782712fa6f0a1cfb95e01948"
+max_absolute_error = 0.0
+frequencies = 1071
+mu = 0.4
+[[comparisons]]
+reference_sha256 = "dbdbd14abc6cc72781b3dcfb7e3fb4c4e124ead4d31523cf4517948ee4888f0d"
+shape = 4
+temperature_K = 15.53125
+weight = 1.0
+candidate_sha256 = "dbdbd14abc6cc72781b3dcfb7e3fb4c4e124ead4d31523cf4517948ee4888f0d"
+max_absolute_error = 0.0
+frequencies = 1071
+mu = 0.0
+[[comparisons]]
+reference_sha256 = "0d4a5526f9609a673968a7816898374d74c5eede08a3a7dd9b4f4e7128ed3165"
+shape = 4
+temperature_K = 15.53125
+weight = 1.0
+candidate_sha256 = "0d4a5526f9609a673968a7816898374d74c5eede08a3a7dd9b4f4e7128ed3165"
+max_absolute_error = 0.0
+frequencies = 1071
+mu = 0.2908080928150608
+[[comparisons]]
+reference_sha256 = "1bdfa70814c56f24832d7f1afdac42bc2975f1cb385f6e61922b879cd0e06f9a"
+shape = 4
+temperature_K = 15.53125
+weight = 1.0
+candidate_sha256 = "1bdfa70814c56f24832d7f1afdac42bc2975f1cb385f6e61922b879cd0e06f9a"
+max_absolute_error = 0.0
+frequencies = 1071
+mu = 0.4
+[[comparisons]]
+reference_sha256 = "c5590813edf64dae4c84a9b7b4f32bc75f64c2ff3fa4ee0f6f01a65b0f529433"
+shape = 1
+temperature_K = 16.0
+weight = 0.0
+candidate_sha256 = "c5590813edf64dae4c84a9b7b4f32bc75f64c2ff3fa4ee0f6f01a65b0f529433"
+max_absolute_error = 0.0
+frequencies = 1040
+mu = 0.0
+[[comparisons]]
+reference_sha256 = "c5590813edf64dae4c84a9b7b4f32bc75f64c2ff3fa4ee0f6f01a65b0f529433"
+shape = 1
+temperature_K = 16.0
+weight = 0.0
+candidate_sha256 = "c5590813edf64dae4c84a9b7b4f32bc75f64c2ff3fa4ee0f6f01a65b0f529433"
+max_absolute_error = 0.0
+frequencies = 1040
+mu = 0.2908080928150608
+[[comparisons]]
+reference_sha256 = "c5590813edf64dae4c84a9b7b4f32bc75f64c2ff3fa4ee0f6f01a65b0f529433"
+shape = 1
+temperature_K = 16.0
+weight = 0.0
+candidate_sha256 = "c5590813edf64dae4c84a9b7b4f32bc75f64c2ff3fa4ee0f6f01a65b0f529433"
+max_absolute_error = 0.0
+frequencies = 1040
+mu = 0.4
+[[comparisons]]
+reference_sha256 = "c5590813edf64dae4c84a9b7b4f32bc75f64c2ff3fa4ee0f6f01a65b0f529433"
+shape = 1
+temperature_K = 16.0
+weight = 0.1
+candidate_sha256 = "c5590813edf64dae4c84a9b7b4f32bc75f64c2ff3fa4ee0f6f01a65b0f529433"
+max_absolute_error = 0.0
+frequencies = 1040
+mu = 0.0
+[[comparisons]]
+reference_sha256 = "c5590813edf64dae4c84a9b7b4f32bc75f64c2ff3fa4ee0f6f01a65b0f529433"
+shape = 1
+temperature_K = 16.0
+weight = 0.1
+candidate_sha256 = "c5590813edf64dae4c84a9b7b4f32bc75f64c2ff3fa4ee0f6f01a65b0f529433"
+max_absolute_error = 0.0
+frequencies = 1040
+mu = 0.2908080928150608
+[[comparisons]]
+reference_sha256 = "c5590813edf64dae4c84a9b7b4f32bc75f64c2ff3fa4ee0f6f01a65b0f529433"
+shape = 1
+temperature_K = 16.0
+weight = 0.1
+candidate_sha256 = "c5590813edf64dae4c84a9b7b4f32bc75f64c2ff3fa4ee0f6f01a65b0f529433"
+max_absolute_error = 0.0
+frequencies = 1040
+mu = 0.4
+[[comparisons]]
+reference_sha256 = "c5590813edf64dae4c84a9b7b4f32bc75f64c2ff3fa4ee0f6f01a65b0f529433"
+shape = 1
+temperature_K = 16.0
+weight = 0.5
+candidate_sha256 = "c5590813edf64dae4c84a9b7b4f32bc75f64c2ff3fa4ee0f6f01a65b0f529433"
+max_absolute_error = 0.0
+frequencies = 1040
+mu = 0.0
+[[comparisons]]
+reference_sha256 = "c5590813edf64dae4c84a9b7b4f32bc75f64c2ff3fa4ee0f6f01a65b0f529433"
+shape = 1
+temperature_K = 16.0
+weight = 0.5
+candidate_sha256 = "c5590813edf64dae4c84a9b7b4f32bc75f64c2ff3fa4ee0f6f01a65b0f529433"
+max_absolute_error = 0.0
+frequencies = 1040
+mu = 0.2908080928150608
+[[comparisons]]
+reference_sha256 = "c5590813edf64dae4c84a9b7b4f32bc75f64c2ff3fa4ee0f6f01a65b0f529433"
+shape = 1
+temperature_K = 16.0
+weight = 0.5
+candidate_sha256 = "c5590813edf64dae4c84a9b7b4f32bc75f64c2ff3fa4ee0f6f01a65b0f529433"
+max_absolute_error = 0.0
+frequencies = 1040
+mu = 0.4
+[[comparisons]]
+reference_sha256 = "c5590813edf64dae4c84a9b7b4f32bc75f64c2ff3fa4ee0f6f01a65b0f529433"
+shape = 1
+temperature_K = 16.0
+weight = 1.0
+candidate_sha256 = "c5590813edf64dae4c84a9b7b4f32bc75f64c2ff3fa4ee0f6f01a65b0f529433"
+max_absolute_error = 0.0
+frequencies = 1040
+mu = 0.0
+[[comparisons]]
+reference_sha256 = "c5590813edf64dae4c84a9b7b4f32bc75f64c2ff3fa4ee0f6f01a65b0f529433"
+shape = 1
+temperature_K = 16.0
+weight = 1.0
+candidate_sha256 = "c5590813edf64dae4c84a9b7b4f32bc75f64c2ff3fa4ee0f6f01a65b0f529433"
+max_absolute_error = 0.0
+frequencies = 1040
+mu = 0.2908080928150608
+[[comparisons]]
+reference_sha256 = "c5590813edf64dae4c84a9b7b4f32bc75f64c2ff3fa4ee0f6f01a65b0f529433"
+shape = 1
+temperature_K = 16.0
+weight = 1.0
+candidate_sha256 = "c5590813edf64dae4c84a9b7b4f32bc75f64c2ff3fa4ee0f6f01a65b0f529433"
+max_absolute_error = 0.0
+frequencies = 1040
+mu = 0.4
+[[comparisons]]
+reference_sha256 = "9c7f305b366a0c71c8d9f113e556b406d8803f2c5dd59eff6ede659a8298fa62"
+shape = 2
+temperature_K = 16.0
+weight = 0.0
+candidate_sha256 = "9c7f305b366a0c71c8d9f113e556b406d8803f2c5dd59eff6ede659a8298fa62"
+max_absolute_error = 0.0
+frequencies = 1040
+mu = 0.0
+[[comparisons]]
+reference_sha256 = "9c7f305b366a0c71c8d9f113e556b406d8803f2c5dd59eff6ede659a8298fa62"
+shape = 2
+temperature_K = 16.0
+weight = 0.0
+candidate_sha256 = "9c7f305b366a0c71c8d9f113e556b406d8803f2c5dd59eff6ede659a8298fa62"
+max_absolute_error = 0.0
+frequencies = 1040
+mu = 0.2908080928150608
+[[comparisons]]
+reference_sha256 = "9c7f305b366a0c71c8d9f113e556b406d8803f2c5dd59eff6ede659a8298fa62"
+shape = 2
+temperature_K = 16.0
+weight = 0.0
+candidate_sha256 = "9c7f305b366a0c71c8d9f113e556b406d8803f2c5dd59eff6ede659a8298fa62"
+max_absolute_error = 0.0
+frequencies = 1040
+mu = 0.4
+[[comparisons]]
+reference_sha256 = "9c7f305b366a0c71c8d9f113e556b406d8803f2c5dd59eff6ede659a8298fa62"
+shape = 2
+temperature_K = 16.0
+weight = 0.1
+candidate_sha256 = "9c7f305b366a0c71c8d9f113e556b406d8803f2c5dd59eff6ede659a8298fa62"
+max_absolute_error = 0.0
+frequencies = 1040
+mu = 0.0
+[[comparisons]]
+reference_sha256 = "97132ad4d71cafaa94fef5fc8dd6ee01a19ec6222757c78be021327bbdac996c"
+shape = 2
+temperature_K = 16.0
+weight = 0.1
+candidate_sha256 = "97132ad4d71cafaa94fef5fc8dd6ee01a19ec6222757c78be021327bbdac996c"
+max_absolute_error = 0.0
+frequencies = 1040
+mu = 0.2908080928150608
+[[comparisons]]
+reference_sha256 = "c84f93bd7e23d951fa08ea6aafe07d2368e243b17a9771cf6c31ae76c6d8106f"
+shape = 2
+temperature_K = 16.0
+weight = 0.1
+candidate_sha256 = "c84f93bd7e23d951fa08ea6aafe07d2368e243b17a9771cf6c31ae76c6d8106f"
+max_absolute_error = 0.0
+frequencies = 1040
+mu = 0.4
+[[comparisons]]
+reference_sha256 = "9c7f305b366a0c71c8d9f113e556b406d8803f2c5dd59eff6ede659a8298fa62"
+shape = 2
+temperature_K = 16.0
+weight = 0.5
+candidate_sha256 = "9c7f305b366a0c71c8d9f113e556b406d8803f2c5dd59eff6ede659a8298fa62"
+max_absolute_error = 0.0
+frequencies = 1040
+mu = 0.0
+[[comparisons]]
+reference_sha256 = "5b54631e11998d46b38e54e91605971f9d573c505543899ed3b4dd1f3b3cf010"
+shape = 2
+temperature_K = 16.0
+weight = 0.5
+candidate_sha256 = "5b54631e11998d46b38e54e91605971f9d573c505543899ed3b4dd1f3b3cf010"
+max_absolute_error = 0.0
+frequencies = 1040
+mu = 0.2908080928150608
+[[comparisons]]
+reference_sha256 = "68cba08446877d33355e0b1ad47c13c815f0b3639cc2ba2983b1a012a430974b"
+shape = 2
+temperature_K = 16.0
+weight = 0.5
+candidate_sha256 = "68cba08446877d33355e0b1ad47c13c815f0b3639cc2ba2983b1a012a430974b"
+max_absolute_error = 0.0
+frequencies = 1040
+mu = 0.4
+[[comparisons]]
+reference_sha256 = "9c7f305b366a0c71c8d9f113e556b406d8803f2c5dd59eff6ede659a8298fa62"
+shape = 2
+temperature_K = 16.0
+weight = 1.0
+candidate_sha256 = "9c7f305b366a0c71c8d9f113e556b406d8803f2c5dd59eff6ede659a8298fa62"
+max_absolute_error = 0.0
+frequencies = 1040
+mu = 0.0
+[[comparisons]]
+reference_sha256 = "1a094fc256917bac55fdecd7e24b14717e9ec35dfab1593b0d4ef5530929b727"
+shape = 2
+temperature_K = 16.0
+weight = 1.0
+candidate_sha256 = "1a094fc256917bac55fdecd7e24b14717e9ec35dfab1593b0d4ef5530929b727"
+max_absolute_error = 0.0
+frequencies = 1040
+mu = 0.2908080928150608
+[[comparisons]]
+reference_sha256 = "b260977bedd5e695582c6d5841e70b76c63924602af918dad7eea0a780a65995"
+shape = 2
+temperature_K = 16.0
+weight = 1.0
+candidate_sha256 = "b260977bedd5e695582c6d5841e70b76c63924602af918dad7eea0a780a65995"
+max_absolute_error = 0.0
+frequencies = 1040
+mu = 0.4
+[[comparisons]]
+reference_sha256 = "2b6ff195257c2d790fe67802ee080837568b7f986f7cafaef7c5db6343650aab"
+shape = 3
+temperature_K = 16.0
+weight = 0.0
+candidate_sha256 = "2b6ff195257c2d790fe67802ee080837568b7f986f7cafaef7c5db6343650aab"
+max_absolute_error = 0.0
+frequencies = 1040
+mu = 0.0
+[[comparisons]]
+reference_sha256 = "2b6ff195257c2d790fe67802ee080837568b7f986f7cafaef7c5db6343650aab"
+shape = 3
+temperature_K = 16.0
+weight = 0.0
+candidate_sha256 = "2b6ff195257c2d790fe67802ee080837568b7f986f7cafaef7c5db6343650aab"
+max_absolute_error = 0.0
+frequencies = 1040
+mu = 0.2908080928150608
+[[comparisons]]
+reference_sha256 = "2b6ff195257c2d790fe67802ee080837568b7f986f7cafaef7c5db6343650aab"
+shape = 3
+temperature_K = 16.0
+weight = 0.0
+candidate_sha256 = "2b6ff195257c2d790fe67802ee080837568b7f986f7cafaef7c5db6343650aab"
+max_absolute_error = 0.0
+frequencies = 1040
+mu = 0.4
+[[comparisons]]
+reference_sha256 = "2b6ff195257c2d790fe67802ee080837568b7f986f7cafaef7c5db6343650aab"
+shape = 3
+temperature_K = 16.0
+weight = 0.1
+candidate_sha256 = "2b6ff195257c2d790fe67802ee080837568b7f986f7cafaef7c5db6343650aab"
+max_absolute_error = 0.0
+frequencies = 1040
+mu = 0.0
+[[comparisons]]
+reference_sha256 = "f1d39a097e798f520a9b594cbdd0287324c94c7decc2f35802f2498553e828e4"
+shape = 3
+temperature_K = 16.0
+weight = 0.1
+candidate_sha256 = "f1d39a097e798f520a9b594cbdd0287324c94c7decc2f35802f2498553e828e4"
+max_absolute_error = 0.0
+frequencies = 1040
+mu = 0.2908080928150608
+[[comparisons]]
+reference_sha256 = "3f771284a9276c404248692f678b0c162cca8c385f7d71eff1bf28f2fb0baf66"
+shape = 3
+temperature_K = 16.0
+weight = 0.1
+candidate_sha256 = "3f771284a9276c404248692f678b0c162cca8c385f7d71eff1bf28f2fb0baf66"
+max_absolute_error = 0.0
+frequencies = 1040
+mu = 0.4
+[[comparisons]]
+reference_sha256 = "2b6ff195257c2d790fe67802ee080837568b7f986f7cafaef7c5db6343650aab"
+shape = 3
+temperature_K = 16.0
+weight = 0.5
+candidate_sha256 = "2b6ff195257c2d790fe67802ee080837568b7f986f7cafaef7c5db6343650aab"
+max_absolute_error = 0.0
+frequencies = 1040
+mu = 0.0
+[[comparisons]]
+reference_sha256 = "ac7e5f20b2107b985bf1042b4b159fa97f0cf1bc843a5d2cb778d419bf33f1d0"
+shape = 3
+temperature_K = 16.0
+weight = 0.5
+candidate_sha256 = "ac7e5f20b2107b985bf1042b4b159fa97f0cf1bc843a5d2cb778d419bf33f1d0"
+max_absolute_error = 0.0
+frequencies = 1040
+mu = 0.2908080928150608
+[[comparisons]]
+reference_sha256 = "eec86e8dff4b9172292b73de92b1ac246a6e5957a33d46f2f46becae50960fd9"
+shape = 3
+temperature_K = 16.0
+weight = 0.5
+candidate_sha256 = "eec86e8dff4b9172292b73de92b1ac246a6e5957a33d46f2f46becae50960fd9"
+max_absolute_error = 0.0
+frequencies = 1040
+mu = 0.4
+[[comparisons]]
+reference_sha256 = "2b6ff195257c2d790fe67802ee080837568b7f986f7cafaef7c5db6343650aab"
+shape = 3
+temperature_K = 16.0
+weight = 1.0
+candidate_sha256 = "2b6ff195257c2d790fe67802ee080837568b7f986f7cafaef7c5db6343650aab"
+max_absolute_error = 0.0
+frequencies = 1040
+mu = 0.0
+[[comparisons]]
+reference_sha256 = "03f8a01e47fc3168adfe41db46a1f11a47e16fe4f8cfb3fba5b8c786f1f0a5ac"
+shape = 3
+temperature_K = 16.0
+weight = 1.0
+candidate_sha256 = "03f8a01e47fc3168adfe41db46a1f11a47e16fe4f8cfb3fba5b8c786f1f0a5ac"
+max_absolute_error = 0.0
+frequencies = 1040
+mu = 0.2908080928150608
+[[comparisons]]
+reference_sha256 = "b67a344f2a7c99a689de4f27d45bb6e109b148a2456fef915b35640024451d05"
+shape = 3
+temperature_K = 16.0
+weight = 1.0
+candidate_sha256 = "b67a344f2a7c99a689de4f27d45bb6e109b148a2456fef915b35640024451d05"
+max_absolute_error = 0.0
+frequencies = 1040
+mu = 0.4
+[[comparisons]]
+reference_sha256 = "6858b890dab0e4cb2c603a5a0519b4eb03c9c22e88df4667cd36c5dc953a96a6"
+shape = 4
+temperature_K = 16.0
+weight = 0.0
+candidate_sha256 = "6858b890dab0e4cb2c603a5a0519b4eb03c9c22e88df4667cd36c5dc953a96a6"
+max_absolute_error = 0.0
+frequencies = 1040
+mu = 0.0
+[[comparisons]]
+reference_sha256 = "6858b890dab0e4cb2c603a5a0519b4eb03c9c22e88df4667cd36c5dc953a96a6"
+shape = 4
+temperature_K = 16.0
+weight = 0.0
+candidate_sha256 = "6858b890dab0e4cb2c603a5a0519b4eb03c9c22e88df4667cd36c5dc953a96a6"
+max_absolute_error = 0.0
+frequencies = 1040
+mu = 0.2908080928150608
+[[comparisons]]
+reference_sha256 = "6858b890dab0e4cb2c603a5a0519b4eb03c9c22e88df4667cd36c5dc953a96a6"
+shape = 4
+temperature_K = 16.0
+weight = 0.0
+candidate_sha256 = "6858b890dab0e4cb2c603a5a0519b4eb03c9c22e88df4667cd36c5dc953a96a6"
+max_absolute_error = 0.0
+frequencies = 1040
+mu = 0.4
+[[comparisons]]
+reference_sha256 = "6858b890dab0e4cb2c603a5a0519b4eb03c9c22e88df4667cd36c5dc953a96a6"
+shape = 4
+temperature_K = 16.0
+weight = 0.1
+candidate_sha256 = "6858b890dab0e4cb2c603a5a0519b4eb03c9c22e88df4667cd36c5dc953a96a6"
+max_absolute_error = 0.0
+frequencies = 1040
+mu = 0.0
+[[comparisons]]
+reference_sha256 = "d22f9499bba013f29d78b96667f8578ca5e19ee483e01bcdec4a32a8bd8319e2"
+shape = 4
+temperature_K = 16.0
+weight = 0.1
+candidate_sha256 = "d22f9499bba013f29d78b96667f8578ca5e19ee483e01bcdec4a32a8bd8319e2"
+max_absolute_error = 0.0
+frequencies = 1040
+mu = 0.2908080928150608
+[[comparisons]]
+reference_sha256 = "f4961a45123f9de67add382047c2a5cf46be7aa2853e9d04b6ac823a224968d4"
+shape = 4
+temperature_K = 16.0
+weight = 0.1
+candidate_sha256 = "f4961a45123f9de67add382047c2a5cf46be7aa2853e9d04b6ac823a224968d4"
+max_absolute_error = 0.0
+frequencies = 1040
+mu = 0.4
+[[comparisons]]
+reference_sha256 = "6858b890dab0e4cb2c603a5a0519b4eb03c9c22e88df4667cd36c5dc953a96a6"
+shape = 4
+temperature_K = 16.0
+weight = 0.5
+candidate_sha256 = "6858b890dab0e4cb2c603a5a0519b4eb03c9c22e88df4667cd36c5dc953a96a6"
+max_absolute_error = 0.0
+frequencies = 1040
+mu = 0.0
+[[comparisons]]
+reference_sha256 = "662833bf3bb69f629d33825e1ee670b5af7053498b59c1c5d29eab66102ae078"
+shape = 4
+temperature_K = 16.0
+weight = 0.5
+candidate_sha256 = "662833bf3bb69f629d33825e1ee670b5af7053498b59c1c5d29eab66102ae078"
+max_absolute_error = 0.0
+frequencies = 1040
+mu = 0.2908080928150608
+[[comparisons]]
+reference_sha256 = "c282fba422f3d841b189e1bd8076cf13a92bcaf791bf76934a361545882b5afb"
+shape = 4
+temperature_K = 16.0
+weight = 0.5
+candidate_sha256 = "c282fba422f3d841b189e1bd8076cf13a92bcaf791bf76934a361545882b5afb"
+max_absolute_error = 0.0
+frequencies = 1040
+mu = 0.4
+[[comparisons]]
+reference_sha256 = "6858b890dab0e4cb2c603a5a0519b4eb03c9c22e88df4667cd36c5dc953a96a6"
+shape = 4
+temperature_K = 16.0
+weight = 1.0
+candidate_sha256 = "6858b890dab0e4cb2c603a5a0519b4eb03c9c22e88df4667cd36c5dc953a96a6"
+max_absolute_error = 0.0
+frequencies = 1040
+mu = 0.0
+[[comparisons]]
+reference_sha256 = "d30f829047e62bdf388a9b2733f12c42b3d4b06bd639ccef75d53e26ef0c1dd5"
+shape = 4
+temperature_K = 16.0
+weight = 1.0
+candidate_sha256 = "d30f829047e62bdf388a9b2733f12c42b3d4b06bd639ccef75d53e26ef0c1dd5"
+max_absolute_error = 0.0
+frequencies = 1040
+mu = 0.2908080928150608
+[[comparisons]]
+reference_sha256 = "09fa3925c304a9ce1c9c67b770bf3478f363e9b019efce87ceff992a9c1d8be0"
+shape = 4
+temperature_K = 16.0
+weight = 1.0
+candidate_sha256 = "09fa3925c304a9ce1c9c67b770bf3478f363e9b019efce87ceff992a9c1d8be0"
+max_absolute_error = 0.0
+frequencies = 1040
+mu = 0.4
+
+[[costs]]
+cache_retained_array_bytes = 44262408
+temperature_K = 10.0
+cached_allocated_bytes_per_call = 108704
+cache_build_seconds = 0.011045792
+frequencies = 1663
+cache_build_allocated_bytes = 179671648
+reference_allocated_bytes_per_call = 158053792
+
+    [[costs.timings]]
+    calls = 10
+    seconds = 0.094285208
+    round = 1
+    path = "original"
+    [[costs.timings]]
+    calls = 10
+    seconds = 0.017229125
+    round = 1
+    path = "cached"
+    [[costs.timings]]
+    calls = 10
+    seconds = 0.017143208
+    round = 2
+    path = "cached"
+    [[costs.timings]]
+    calls = 10
+    seconds = 0.0925285
+    round = 2
+    path = "original"
+    [[costs.timings]]
+    calls = 10
+    seconds = 0.0906145
+    round = 3
+    path = "original"
+    [[costs.timings]]
+    calls = 10
+    seconds = 0.017404542
+    round = 3
+    path = "cached"
+    [[costs.timings]]
+    calls = 10
+    seconds = 0.017358417
+    round = 4
+    path = "cached"
+    [[costs.timings]]
+    calls = 10
+    seconds = 0.091289292
+    round = 4
+    path = "original"
+    [[costs.timings]]
+    calls = 10
+    seconds = 0.086684083
+    round = 5
+    path = "original"
+    [[costs.timings]]
+    calls = 10
+    seconds = 0.017220459
+    round = 5
+    path = "cached"
+[[costs]]
+cache_retained_array_bytes = 18361224
+temperature_K = 15.53125
+cached_allocated_bytes_per_call = 70816
+cache_build_seconds = 0.005335916
+frequencies = 1071
+cache_build_allocated_bytes = 75133920
+reference_allocated_bytes_per_call = 66284320
+
+    [[costs.timings]]
+    calls = 10
+    seconds = 0.040740584
+    round = 1
+    path = "original"
+    [[costs.timings]]
+    calls = 10
+    seconds = 0.007112292
+    round = 1
+    path = "cached"
+    [[costs.timings]]
+    calls = 10
+    seconds = 0.006940167
+    round = 2
+    path = "cached"
+    [[costs.timings]]
+    calls = 10
+    seconds = 0.039336125
+    round = 2
+    path = "original"
+    [[costs.timings]]
+    calls = 10
+    seconds = 0.038874083
+    round = 3
+    path = "original"
+    [[costs.timings]]
+    calls = 10
+    seconds = 0.007024792
+    round = 3
+    path = "cached"
+    [[costs.timings]]
+    calls = 10
+    seconds = 0.007086875
+    round = 4
+    path = "cached"
+    [[costs.timings]]
+    calls = 10
+    seconds = 0.039592042
+    round = 4
+    path = "original"
+    [[costs.timings]]
+    calls = 10
+    seconds = 0.038748833
+    round = 5
+    path = "original"
+    [[costs.timings]]
+    calls = 10
+    seconds = 0.007047542
+    round = 5
+    path = "cached"
+[[costs]]
+cache_retained_array_bytes = 17313920
+temperature_K = 16.0
+cached_allocated_bytes_per_call = 68768
+cache_build_seconds = 0.004132667
+frequencies = 1040
+cache_build_allocated_bytes = 70845664
+reference_allocated_bytes_per_call = 62502048
+
+    [[costs.timings]]
+    calls = 10
+    seconds = 0.038046
+    round = 1
+    path = "original"
+    [[costs.timings]]
+    calls = 10
+    seconds = 0.0067425
+    round = 1
+    path = "cached"
+    [[costs.timings]]
+    calls = 10
+    seconds = 0.006748042
+    round = 2
+    path = "cached"
+    [[costs.timings]]
+    calls = 10
+    seconds = 0.038835708
+    round = 2
+    path = "original"
+    [[costs.timings]]
+    calls = 10
+    seconds = 0.039564875
+    round = 3
+    path = "original"
+    [[costs.timings]]
+    calls = 10
+    seconds = 0.006736584
+    round = 3
+    path = "cached"
+    [[costs.timings]]
+    calls = 10
+    seconds = 0.006743459
+    round = 4
+    path = "cached"
+    [[costs.timings]]
+    calls = 10
+    seconds = 0.040814125
+    round = 4
+    path = "original"
+    [[costs.timings]]
+    calls = 10
+    seconds = 0.037873125
+    round = 5
+    path = "original"
+    [[costs.timings]]
+    calls = 10
+    seconds = 0.006840958
+    round = 5
+    path = "cached"

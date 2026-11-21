@@ -1,0 +1,29 @@
+parser_requests = 3
+accepted = true
+module_sha256 = "1b8e787fa686b382607a7935bdb6dd5b284b2da31708f32fc8b1071b40bbb38f"
+
+[parameters]
+sparseSamplingTemp = 2.0
+spectrum_sha256 = "5a139f1187fb5f024f4f2a5ac1f35465543a663a678379aab310846501daa484"
+native_mixing = true
+phonon_reference_meV = 26.305801236791837
+nItFullCoul = 10
+include_Weep = 0
+cDOS_flag = 1
+omega_sha256 = "c17267099b2c7794fd028965f07c8200af68ebfff36a910a5666a0dabde7d401"
+min_it = 15
+mu = 0.3
+minGap = 0.01
+spectrum_points = 100
+muc_AD = 0.10782968357558782
+BCS_gap_meV = 2.3046127450453913
+lambda = 1.3107938123955334
+omega_c = 9000.0
+conv_thr = 1.0e-5
+input_sha256 = "c85d1256c6ae96211d798afe4678d50cc0ff5126b72ddc3a1e6cee5c548ff3c3"
+unscaled_spectrum = true
+N_it = 100000
+muc_ME = 0.2908080928150608
+typEl = 10000.0
+mu_flag = 1
+mixing_schedule = [1.0, 0.95, 0.9, 0.85, 0.8, 0.75, 0.7, 0.6499999999999999, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6, 0.6]

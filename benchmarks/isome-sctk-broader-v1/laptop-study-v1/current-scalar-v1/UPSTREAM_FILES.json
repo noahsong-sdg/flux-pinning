@@ -1,0 +1,261 @@
+{
+  "commit": "9a203166ac1f65973545c58b10f42a86d5cd46ad",
+  "files": [
+    {
+      "name": "Acon.jl",
+      "path": "src/Acon.jl",
+      "sha": "78206e21fe1031ee9c73b3991566159f96df8f4f",
+      "size": 20518,
+      "url": "https://api.github.com/repos/cheil/IsoME.jl/contents/src/Acon.jl?ref=9a203166ac1f65973545c58b10f42a86d5cd46ad",
+      "html_url": "https://github.com/cheil/IsoME.jl/blob/9a203166ac1f65973545c58b10f42a86d5cd46ad/src/Acon.jl",
+      "git_url": "https://api.github.com/repos/cheil/IsoME.jl/git/blobs/78206e21fe1031ee9c73b3991566159f96df8f4f",
+      "download_url": "https://raw.githubusercontent.com/cheil/IsoME.jl/9a203166ac1f65973545c58b10f42a86d5cd46ad/src/Acon.jl",
+      "type": "file",
+      "_links": {
+        "self": "https://api.github.com/repos/cheil/IsoME.jl/contents/src/Acon.jl?ref=9a203166ac1f65973545c58b10f42a86d5cd46ad",
+        "git": "https://api.github.com/repos/cheil/IsoME.jl/git/blobs/78206e21fe1031ee9c73b3991566159f96df8f4f",
+        "html": "https://github.com/cheil/IsoME.jl/blob/9a203166ac1f65973545c58b10f42a86d5cd46ad/src/Acon.jl"
+      }
+    },
+    {
+      "name": "AllenDynes.jl",
+      "path": "src/AllenDynes.jl",
+      "sha": "c6859d04bb61eb47b0a107ec3180ace32004b8a8",
+      "size": 1346,
+      "url": "https://api.github.com/repos/cheil/IsoME.jl/contents/src/AllenDynes.jl?ref=9a203166ac1f65973545c58b10f42a86d5cd46ad",
+      "html_url": "https://github.com/cheil/IsoME.jl/blob/9a203166ac1f65973545c58b10f42a86d5cd46ad/src/AllenDynes.jl",
+      "git_url": "https://api.github.com/repos/cheil/IsoME.jl/git/blobs/c6859d04bb61eb47b0a107ec3180ace32004b8a8",
+      "download_url": "https://raw.githubusercontent.com/cheil/IsoME.jl/9a203166ac1f65973545c58b10f42a86d5cd46ad/src/AllenDynes.jl",
+      "type": "file",
+      "_links": {
+        "self": "https://api.github.com/repos/cheil/IsoME.jl/contents/src/AllenDynes.jl?ref=9a203166ac1f65973545c58b10f42a86d5cd46ad",
+        "git": "https://api.github.com/repos/cheil/IsoME.jl/git/blobs/c6859d04bb61eb47b0a107ec3180ace32004b8a8",
+        "html": "https://github.com/cheil/IsoME.jl/blob/9a203166ac1f65973545c58b10f42a86d5cd46ad/src/AllenDynes.jl"
+      }
+    },
+    {
+      "name": "CurveFit.jl",
+      "path": "src/CurveFit.jl",
+      "sha": "2eb377f9b8428a0370992bb3ebb892639284cd09",
+      "size": 5590,
+      "url": "https://api.github.com/repos/cheil/IsoME.jl/contents/src/CurveFit.jl?ref=9a203166ac1f65973545c58b10f42a86d5cd46ad",
+      "html_url": "https://github.com/cheil/IsoME.jl/blob/9a203166ac1f65973545c58b10f42a86d5cd46ad/src/CurveFit.jl",
+      "git_url": "https://api.github.com/repos/cheil/IsoME.jl/git/blobs/2eb377f9b8428a0370992bb3ebb892639284cd09",
+      "download_url": "https://raw.githubusercontent.com/cheil/IsoME.jl/9a203166ac1f65973545c58b10f42a86d5cd46ad/src/CurveFit.jl",
+      "type": "file",
+      "_links": {
+        "self": "https://api.github.com/repos/cheil/IsoME.jl/contents/src/CurveFit.jl?ref=9a203166ac1f65973545c58b10f42a86d5cd46ad",
+        "git": "https://api.github.com/repos/cheil/IsoME.jl/git/blobs/2eb377f9b8428a0370992bb3ebb892639284cd09",
+        "html": "https://github.com/cheil/IsoME.jl/blob/9a203166ac1f65973545c58b10f42a86d5cd46ad/src/CurveFit.jl"
+      }
+    },
+    {
+      "name": "EliashbergEq.jl",
+      "path": "src/EliashbergEq.jl",
+      "sha": "fdbeac4da9f63a1877ba8f292de8b0634115b3e4",
+      "size": 12304,
+      "url": "https://api.github.com/repos/cheil/IsoME.jl/contents/src/EliashbergEq.jl?ref=9a203166ac1f65973545c58b10f42a86d5cd46ad",
+      "html_url": "https://github.com/cheil/IsoME.jl/blob/9a203166ac1f65973545c58b10f42a86d5cd46ad/src/EliashbergEq.jl",
+      "git_url": "https://api.github.com/repos/cheil/IsoME.jl/git/blobs/fdbeac4da9f63a1877ba8f292de8b0634115b3e4",
+      "download_url": "https://raw.githubusercontent.com/cheil/IsoME.jl/9a203166ac1f65973545c58b10f42a86d5cd46ad/src/EliashbergEq.jl",
+      "type": "file",
+      "_links": {
+        "self": "https://api.github.com/repos/cheil/IsoME.jl/contents/src/EliashbergEq.jl?ref=9a203166ac1f65973545c58b10f42a86d5cd46ad",
+        "git": "https://api.github.com/repos/cheil/IsoME.jl/git/blobs/fdbeac4da9f63a1877ba8f292de8b0634115b3e4",
+        "html": "https://github.com/cheil/IsoME.jl/blob/9a203166ac1f65973545c58b10f42a86d5cd46ad/src/EliashbergEq.jl"
+      }
+    },
+    {
+      "name": "InputValidation.jl",
+      "path": "src/InputValidation.jl",
+      "sha": "d1a9ad47219ec70381836fc8d2ad1daf4a3243ee",
+      "size": 15345,
+      "url": "https://api.github.com/repos/cheil/IsoME.jl/contents/src/InputValidation.jl?ref=9a203166ac1f65973545c58b10f42a86d5cd46ad",
+      "html_url": "https://github.com/cheil/IsoME.jl/blob/9a203166ac1f65973545c58b10f42a86d5cd46ad/src/InputValidation.jl",
+      "git_url": "https://api.github.com/repos/cheil/IsoME.jl/git/blobs/d1a9ad47219ec70381836fc8d2ad1daf4a3243ee",
+      "download_url": "https://raw.githubusercontent.com/cheil/IsoME.jl/9a203166ac1f65973545c58b10f42a86d5cd46ad/src/InputValidation.jl",
+      "type": "file",
+      "_links": {
+        "self": "https://api.github.com/repos/cheil/IsoME.jl/contents/src/InputValidation.jl?ref=9a203166ac1f65973545c58b10f42a86d5cd46ad",
+        "git": "https://api.github.com/repos/cheil/IsoME.jl/git/blobs/d1a9ad47219ec70381836fc8d2ad1daf4a3243ee",
+        "html": "https://github.com/cheil/IsoME.jl/blob/9a203166ac1f65973545c58b10f42a86d5cd46ad/src/InputValidation.jl"
+      }
+    },
+    {
+      "name": "Interpolation.jl",
+      "path": "src/Interpolation.jl",
+      "sha": "652610cfef1f5932668228a038df8554f3dfa755",
+      "size": 2595,
+      "url": "https://api.github.com/repos/cheil/IsoME.jl/contents/src/Interpolation.jl?ref=9a203166ac1f65973545c58b10f42a86d5cd46ad",
+      "html_url": "https://github.com/cheil/IsoME.jl/blob/9a203166ac1f65973545c58b10f42a86d5cd46ad/src/Interpolation.jl",
+      "git_url": "https://api.github.com/repos/cheil/IsoME.jl/git/blobs/652610cfef1f5932668228a038df8554f3dfa755",
+      "download_url": "https://raw.githubusercontent.com/cheil/IsoME.jl/9a203166ac1f65973545c58b10f42a86d5cd46ad/src/Interpolation.jl",
+      "type": "file",
+      "_links": {
+        "self": "https://api.github.com/repos/cheil/IsoME.jl/contents/src/Interpolation.jl?ref=9a203166ac1f65973545c58b10f42a86d5cd46ad",
+        "git": "https://api.github.com/repos/cheil/IsoME.jl/git/blobs/652610cfef1f5932668228a038df8554f3dfa755",
+        "html": "https://github.com/cheil/IsoME.jl/blob/9a203166ac1f65973545c58b10f42a86d5cd46ad/src/Interpolation.jl"
+      }
+    },
+    {
+      "name": "IsoME.jl",
+      "path": "src/IsoME.jl",
+      "sha": "69296c64a7be752fe84186cfee52279d0d922307",
+      "size": 9035,
+      "url": "https://api.github.com/repos/cheil/IsoME.jl/contents/src/IsoME.jl?ref=9a203166ac1f65973545c58b10f42a86d5cd46ad",
+      "html_url": "https://github.com/cheil/IsoME.jl/blob/9a203166ac1f65973545c58b10f42a86d5cd46ad/src/IsoME.jl",
+      "git_url": "https://api.github.com/repos/cheil/IsoME.jl/git/blobs/69296c64a7be752fe84186cfee52279d0d922307",
+      "download_url": "https://raw.githubusercontent.com/cheil/IsoME.jl/9a203166ac1f65973545c58b10f42a86d5cd46ad/src/IsoME.jl",
+      "type": "file",
+      "_links": {
+        "self": "https://api.github.com/repos/cheil/IsoME.jl/contents/src/IsoME.jl?ref=9a203166ac1f65973545c58b10f42a86d5cd46ad",
+        "git": "https://api.github.com/repos/cheil/IsoME.jl/git/blobs/69296c64a7be752fe84186cfee52279d0d922307",
+        "html": "https://github.com/cheil/IsoME.jl/blob/9a203166ac1f65973545c58b10f42a86d5cd46ad/src/IsoME.jl"
+      }
+    },
+    {
+      "name": "Kernels.jl",
+      "path": "src/Kernels.jl",
+      "sha": "08861337022ae7b80c003ba6fa19d3800a01fcf8",
+      "size": 32532,
+      "url": "https://api.github.com/repos/cheil/IsoME.jl/contents/src/Kernels.jl?ref=9a203166ac1f65973545c58b10f42a86d5cd46ad",
+      "html_url": "https://github.com/cheil/IsoME.jl/blob/9a203166ac1f65973545c58b10f42a86d5cd46ad/src/Kernels.jl",
+      "git_url": "https://api.github.com/repos/cheil/IsoME.jl/git/blobs/08861337022ae7b80c003ba6fa19d3800a01fcf8",
+      "download_url": "https://raw.githubusercontent.com/cheil/IsoME.jl/9a203166ac1f65973545c58b10f42a86d5cd46ad/src/Kernels.jl",
+      "type": "file",
+      "_links": {
+        "self": "https://api.github.com/repos/cheil/IsoME.jl/contents/src/Kernels.jl?ref=9a203166ac1f65973545c58b10f42a86d5cd46ad",
+        "git": "https://api.github.com/repos/cheil/IsoME.jl/git/blobs/08861337022ae7b80c003ba6fa19d3800a01fcf8",
+        "html": "https://github.com/cheil/IsoME.jl/blob/9a203166ac1f65973545c58b10f42a86d5cd46ad/src/Kernels.jl"
+      }
+    },
+    {
+      "name": "Mixing.jl",
+      "path": "src/Mixing.jl",
+      "sha": "406f853d718e0b50a2ee38613956e4b5230b2e45",
+      "size": 12207,
+      "url": "https://api.github.com/repos/cheil/IsoME.jl/contents/src/Mixing.jl?ref=9a203166ac1f65973545c58b10f42a86d5cd46ad",
+      "html_url": "https://github.com/cheil/IsoME.jl/blob/9a203166ac1f65973545c58b10f42a86d5cd46ad/src/Mixing.jl",
+      "git_url": "https://api.github.com/repos/cheil/IsoME.jl/git/blobs/406f853d718e0b50a2ee38613956e4b5230b2e45",
+      "download_url": "https://raw.githubusercontent.com/cheil/IsoME.jl/9a203166ac1f65973545c58b10f42a86d5cd46ad/src/Mixing.jl",
+      "type": "file",
+      "_links": {
+        "self": "https://api.github.com/repos/cheil/IsoME.jl/contents/src/Mixing.jl?ref=9a203166ac1f65973545c58b10f42a86d5cd46ad",
+        "git": "https://api.github.com/repos/cheil/IsoME.jl/git/blobs/406f853d718e0b50a2ee38613956e4b5230b2e45",
+        "html": "https://github.com/cheil/IsoME.jl/blob/9a203166ac1f65973545c58b10f42a86d5cd46ad/src/Mixing.jl"
+      }
+    },
+    {
+      "name": "MuUpdate.jl",
+      "path": "src/MuUpdate.jl",
+      "sha": "b294cecc77b5211b8e6f35d6d41e151cf9e0ee50",
+      "size": 11280,
+      "url": "https://api.github.com/repos/cheil/IsoME.jl/contents/src/MuUpdate.jl?ref=9a203166ac1f65973545c58b10f42a86d5cd46ad",
+      "html_url": "https://github.com/cheil/IsoME.jl/blob/9a203166ac1f65973545c58b10f42a86d5cd46ad/src/MuUpdate.jl",
+      "git_url": "https://api.github.com/repos/cheil/IsoME.jl/git/blobs/b294cecc77b5211b8e6f35d6d41e151cf9e0ee50",
+      "download_url": "https://raw.githubusercontent.com/cheil/IsoME.jl/9a203166ac1f65973545c58b10f42a86d5cd46ad/src/MuUpdate.jl",
+      "type": "file",
+      "_links": {
+        "self": "https://api.github.com/repos/cheil/IsoME.jl/contents/src/MuUpdate.jl?ref=9a203166ac1f65973545c58b10f42a86d5cd46ad",
+        "git": "https://api.github.com/repos/cheil/IsoME.jl/git/blobs/b294cecc77b5211b8e6f35d6d41e151cf9e0ee50",
+        "html": "https://github.com/cheil/IsoME.jl/blob/9a203166ac1f65973545c58b10f42a86d5cd46ad/src/MuUpdate.jl"
+      }
+    },
+    {
+      "name": "ReadIn.jl",
+      "path": "src/ReadIn.jl",
+      "sha": "9cb6408e8ab236f9cb72890775f412f5dd1b4729",
+      "size": 40246,
+      "url": "https://api.github.com/repos/cheil/IsoME.jl/contents/src/ReadIn.jl?ref=9a203166ac1f65973545c58b10f42a86d5cd46ad",
+      "html_url": "https://github.com/cheil/IsoME.jl/blob/9a203166ac1f65973545c58b10f42a86d5cd46ad/src/ReadIn.jl",
+      "git_url": "https://api.github.com/repos/cheil/IsoME.jl/git/blobs/9cb6408e8ab236f9cb72890775f412f5dd1b4729",
+      "download_url": "https://raw.githubusercontent.com/cheil/IsoME.jl/9a203166ac1f65973545c58b10f42a86d5cd46ad/src/ReadIn.jl",
+      "type": "file",
+      "_links": {
+        "self": "https://api.github.com/repos/cheil/IsoME.jl/contents/src/ReadIn.jl?ref=9a203166ac1f65973545c58b10f42a86d5cd46ad",
+        "git": "https://api.github.com/repos/cheil/IsoME.jl/git/blobs/9cb6408e8ab236f9cb72890775f412f5dd1b4729",
+        "html": "https://github.com/cheil/IsoME.jl/blob/9a203166ac1f65973545c58b10f42a86d5cd46ad/src/ReadIn.jl"
+      }
+    },
+    {
+      "name": "TcSearch.jl",
+      "path": "src/TcSearch.jl",
+      "sha": "d623114f317775c8896627d59450b1b4e10ed4b8",
+      "size": 27314,
+      "url": "https://api.github.com/repos/cheil/IsoME.jl/contents/src/TcSearch.jl?ref=9a203166ac1f65973545c58b10f42a86d5cd46ad",
+      "html_url": "https://github.com/cheil/IsoME.jl/blob/9a203166ac1f65973545c58b10f42a86d5cd46ad/src/TcSearch.jl",
+      "git_url": "https://api.github.com/repos/cheil/IsoME.jl/git/blobs/d623114f317775c8896627d59450b1b4e10ed4b8",
+      "download_url": "https://raw.githubusercontent.com/cheil/IsoME.jl/9a203166ac1f65973545c58b10f42a86d5cd46ad/src/TcSearch.jl",
+      "type": "file",
+      "_links": {
+        "self": "https://api.github.com/repos/cheil/IsoME.jl/contents/src/TcSearch.jl?ref=9a203166ac1f65973545c58b10f42a86d5cd46ad",
+        "git": "https://api.github.com/repos/cheil/IsoME.jl/git/blobs/d623114f317775c8896627d59450b1b4e10ed4b8",
+        "html": "https://github.com/cheil/IsoME.jl/blob/9a203166ac1f65973545c58b10f42a86d5cd46ad/src/TcSearch.jl"
+      }
+    },
+    {
+      "name": "WriteOutput.jl",
+      "path": "src/WriteOutput.jl",
+      "sha": "615abb7e56f7c1e0464080dc089853d34888d2ea",
+      "size": 42007,
+      "url": "https://api.github.com/repos/cheil/IsoME.jl/contents/src/WriteOutput.jl?ref=9a203166ac1f65973545c58b10f42a86d5cd46ad",
+      "html_url": "https://github.com/cheil/IsoME.jl/blob/9a203166ac1f65973545c58b10f42a86d5cd46ad/src/WriteOutput.jl",
+      "git_url": "https://api.github.com/repos/cheil/IsoME.jl/git/blobs/615abb7e56f7c1e0464080dc089853d34888d2ea",
+      "download_url": "https://raw.githubusercontent.com/cheil/IsoME.jl/9a203166ac1f65973545c58b10f42a86d5cd46ad/src/WriteOutput.jl",
+      "type": "file",
+      "_links": {
+        "self": "https://api.github.com/repos/cheil/IsoME.jl/contents/src/WriteOutput.jl?ref=9a203166ac1f65973545c58b10f42a86d5cd46ad",
+        "git": "https://api.github.com/repos/cheil/IsoME.jl/git/blobs/615abb7e56f7c1e0464080dc089853d34888d2ea",
+        "html": "https://github.com/cheil/IsoME.jl/blob/9a203166ac1f65973545c58b10f42a86d5cd46ad/src/WriteOutput.jl"
+      }
+    },
+    {
+      "name": "realAxisEliashbergEq.jl",
+      "path": "src/realAxisEliashbergEq.jl",
+      "sha": "e2ba68adc754bbd61c03995251ae4d801a8f2c39",
+      "size": 20115,
+      "url": "https://api.github.com/repos/cheil/IsoME.jl/contents/src/realAxisEliashbergEq.jl?ref=9a203166ac1f65973545c58b10f42a86d5cd46ad",
+      "html_url": "https://github.com/cheil/IsoME.jl/blob/9a203166ac1f65973545c58b10f42a86d5cd46ad/src/realAxisEliashbergEq.jl",
+      "git_url": "https://api.github.com/repos/cheil/IsoME.jl/git/blobs/e2ba68adc754bbd61c03995251ae4d801a8f2c39",
+      "download_url": "https://raw.githubusercontent.com/cheil/IsoME.jl/9a203166ac1f65973545c58b10f42a86d5cd46ad/src/realAxisEliashbergEq.jl",
+      "type": "file",
+      "_links": {
+        "self": "https://api.github.com/repos/cheil/IsoME.jl/contents/src/realAxisEliashbergEq.jl?ref=9a203166ac1f65973545c58b10f42a86d5cd46ad",
+        "git": "https://api.github.com/repos/cheil/IsoME.jl/git/blobs/e2ba68adc754bbd61c03995251ae4d801a8f2c39",
+        "html": "https://github.com/cheil/IsoME.jl/blob/9a203166ac1f65973545c58b10f42a86d5cd46ad/src/realAxisEliashbergEq.jl"
+      }
+    },
+    {
+      "name": "realAxisSolver.jl",
+      "path": "src/realAxisSolver.jl",
+      "sha": "d6bede513091bf14218a7e5e6acab36596907ce9",
+      "size": 39021,
+      "url": "https://api.github.com/repos/cheil/IsoME.jl/contents/src/realAxisSolver.jl?ref=9a203166ac1f65973545c58b10f42a86d5cd46ad",
+      "html_url": "https://github.com/cheil/IsoME.jl/blob/9a203166ac1f65973545c58b10f42a86d5cd46ad/src/realAxisSolver.jl",
+      "git_url": "https://api.github.com/repos/cheil/IsoME.jl/git/blobs/d6bede513091bf14218a7e5e6acab36596907ce9",
+      "download_url": "https://raw.githubusercontent.com/cheil/IsoME.jl/9a203166ac1f65973545c58b10f42a86d5cd46ad/src/realAxisSolver.jl",
+      "type": "file",
+      "_links": {
+        "self": "https://api.github.com/repos/cheil/IsoME.jl/contents/src/realAxisSolver.jl?ref=9a203166ac1f65973545c58b10f42a86d5cd46ad",
+        "git": "https://api.github.com/repos/cheil/IsoME.jl/git/blobs/d6bede513091bf14218a7e5e6acab36596907ce9",
+        "html": "https://github.com/cheil/IsoME.jl/blob/9a203166ac1f65973545c58b10f42a86d5cd46ad/src/realAxisSolver.jl"
+      }
+    },
+    {
+      "name": "wprimeGrid.jl",
+      "path": "src/wprimeGrid.jl",
+      "sha": "adaa1f3f139c903dbdc76b6998c5b1b02bb85499",
+      "size": 20305,
+      "url": "https://api.github.com/repos/cheil/IsoME.jl/contents/src/wprimeGrid.jl?ref=9a203166ac1f65973545c58b10f42a86d5cd46ad",
+      "html_url": "https://github.com/cheil/IsoME.jl/blob/9a203166ac1f65973545c58b10f42a86d5cd46ad/src/wprimeGrid.jl",
+      "git_url": "https://api.github.com/repos/cheil/IsoME.jl/git/blobs/adaa1f3f139c903dbdc76b6998c5b1b02bb85499",
+      "download_url": "https://raw.githubusercontent.com/cheil/IsoME.jl/9a203166ac1f65973545c58b10f42a86d5cd46ad/src/wprimeGrid.jl",
+      "type": "file",
+      "_links": {
+        "self": "https://api.github.com/repos/cheil/IsoME.jl/contents/src/wprimeGrid.jl?ref=9a203166ac1f65973545c58b10f42a86d5cd46ad",
+        "git": "https://api.github.com/repos/cheil/IsoME.jl/git/blobs/adaa1f3f139c903dbdc76b6998c5b1b02bb85499",
+        "html": "https://github.com/cheil/IsoME.jl/blob/9a203166ac1f65973545c58b10f42a86d5cd46ad/src/wprimeGrid.jl"
+      }
+    }
+  ]
+}

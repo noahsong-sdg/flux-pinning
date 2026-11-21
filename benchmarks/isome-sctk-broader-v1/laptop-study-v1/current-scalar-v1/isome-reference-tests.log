@@ -1,0 +1,14 @@
+test_continuous_clock_advances (test_reference.ReferenceTests.test_continuous_clock_advances) ... ok
+test_exhausted_solver_rejects (test_reference.ReferenceTests.test_exhausted_solver_rejects) ... ok
+test_failed_result_is_not_a_bracket (test_reference.ReferenceTests.test_failed_result_is_not_a_bracket) ... ok
+test_input_corruption_rejects (test_reference.ReferenceTests.test_input_corruption_rejects) ... ok
+test_invalid_runtime_rejects (test_reference.ReferenceTests.test_invalid_runtime_rejects) ... ok
+test_saved_cold_point (test_reference.ReferenceTests.test_saved_cold_point) ... ok
+test_saved_hot_threshold_point (test_reference.ReferenceTests.test_saved_hot_threshold_point) ... ok
+test_sigterm_preserves_failed_receipt (test_reference.ReferenceTests.test_sigterm_preserves_failed_receipt) ... ok
+test_stale_parameter_and_wrong_temperature_reject (test_reference.ReferenceTests.test_stale_parameter_and_wrong_temperature_reject) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.114s
+
+OK

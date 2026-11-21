@@ -1,0 +1,86 @@
+[
+  {
+    "folder": "portable-kernel",
+    "command": [
+      "python3",
+      "-m",
+      "unittest",
+      "discover",
+      "-p",
+      "test_run.py",
+      "-v"
+    ],
+    "returncode": 0,
+    "log": "portable-kernel-tests.log"
+  },
+  {
+    "folder": "isome-reference",
+    "command": [
+      "python3",
+      "-m",
+      "unittest",
+      "discover",
+      "-p",
+      "test_reference.py",
+      "-v"
+    ],
+    "returncode": 0,
+    "log": "isome-reference-tests.log"
+  },
+  {
+    "folder": "matched-reuse-v1",
+    "command": [
+      "python3",
+      "-m",
+      "unittest",
+      "discover",
+      "-p",
+      "test_*.py",
+      "-v"
+    ],
+    "returncode": 0,
+    "log": "matched-reuse-v1-tests.log"
+  },
+  {
+    "folder": "persistent-v1",
+    "command": [
+      "python3",
+      "-m",
+      "unittest",
+      "discover",
+      "-p",
+      "test_*.py",
+      "-v"
+    ],
+    "returncode": 0,
+    "log": "persistent-v1-tests.log"
+  },
+  {
+    "folder": "installation-audit-v1",
+    "command": [
+      "python3",
+      "-m",
+      "unittest",
+      "discover",
+      "-p",
+      "test_*.py",
+      "-v"
+    ],
+    "returncode": 0,
+    "log": "installation-audit-v1-tests.log"
+  },
+  {
+    "folder": "current-scalar-v1",
+    "command": [
+      "python3",
+      "-m",
+      "unittest",
+      "discover",
+      "-p",
+      "test_*.py",
+      "-v"
+    ],
+    "returncode": 0,
+    "log": "current-scalar-v1-tests.log"
+  }
+]
