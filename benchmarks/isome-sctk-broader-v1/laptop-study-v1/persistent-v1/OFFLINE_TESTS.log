@@ -1,0 +1,11 @@
+test_cancel_preserves_failed_receipts_and_stops_worker (test_session.SessionTests.test_cancel_preserves_failed_receipts_and_stops_worker) ... ok
+test_early_exit_rejects (test_session.SessionTests.test_early_exit_rejects) ... ok
+test_expired_marker_is_not_success (test_session.SessionTests.test_expired_marker_is_not_success) ... ok
+test_shared_output_bytes_prevent_wait (test_session.SessionTests.test_shared_output_bytes_prevent_wait) ... ok
+test_stale_completion_rejects (test_session.SessionTests.test_stale_completion_rejects) ... ok
+test_timeout_cleans_direct_worker (test_session.SessionTests.test_timeout_cleans_direct_worker) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.489s
+
+OK

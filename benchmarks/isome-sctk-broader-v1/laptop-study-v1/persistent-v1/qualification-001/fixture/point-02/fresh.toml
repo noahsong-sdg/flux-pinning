@@ -1,0 +1,26 @@
+console_had_poison = false
+temperature_K = 10.0
+first_coupling = 0.0
+worker_pid = 87960
+first_frequency = 0.01
+
+[parameters]
+omega_c = 9000.0
+cDOS_flag = 1
+phonon_reference_meV = 26.305801236791837
+conv_thr = 1.0e-5
+zero_extrapolation = true
+mu = 0.3
+minGap = 0.01
+spectrum_points = 1000
+N_it = 100000
+muc_ME = 0.2908080928150608
+typEl = 10000.0
+mu_flag = 1
+julia = "1.10.10"
+muc_AD = 0.10782968357558782
+threads = 1
+BCS_gap_meV = 2.3043041698061617
+lambda = 1.3110675267234047
+blas_threads = 1
+include_Weep = 0

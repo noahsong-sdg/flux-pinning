@@ -1,0 +1,13 @@
+# Independent material-pair preflight
+
+GO for one fixed-order paired run under the frozen plan and `SOURCES.json` SHA `83c78436c6be0e83a79c262ede92b9758057fa19a70b9a101ccbdaf5965cfb37`. This is source and prerequisite approval, not acceptance of a future physical result.
+
+The real-server reset fixture passed independent saved-output review. All 13 offline tests, five Python AST checks, current source pins, and inherited source/input closure passed. See [qualification review](QUALIFICATION_REVIEW.md). The two earlier saved-reader binding gaps are resolved. No production or previous result files were changed by this review.
+
+The isolated cached arm runs first with nine fresh Julia processes. The persistent cached arm runs second with one Julia process. Each persistent request invokes the unchanged converted worker. It constructs fresh arguments, parsed material arrays, and console state. The qualified solver initializes the gap, mixing state, and cache inside that call. There is no carried gap or cache between temperatures. Garbage collection occurs before completion and is included in request timing.
+
+The direct Python owner retains the Julia group leader until cleanup and reaping. Failed requests preserve partial outputs and failed receipts. Existing output roots are refused. The sleep-inclusive point limit is 420 seconds; the first includes startup. The controller admits a full point reserve before each request. Each arm has 1200 checked seconds and the combined pair has 2400 seconds. The 64 MiB threshold covers the shared output tree. Require the existing 1 GiB free-disk admission. These are polled controls; receipt and cleanup tails are not an operating-system whole-process deadline. Memory remains advisory.
+
+Both arms must use the unchanged spectrum, cutoff conversion, scalar model, stopping criteria, and nine-point bisection. The saved reader must accept the same frozen bracket and compare scalar bits, classifications, iteration counts, and rounded printed rows. It also checks actual parser paths, request/completion identities, loaded module and generated solver source. Full nonlinear vectors are not saved, so rounded row agreement must not be described as a full-vector trajectory certificate.
+
+The result needs independent saved-output review before any performance claim. Report each arm's complete elapsed cost, including startup, parsing, compilation, cache construction, request handling, and collection. Keep the warm shared-depot exclusion explicit. Keep cumulative individual-child high-water separate from each arm's sampled RSS. This single fixed-order host observation cannot establish a general speedup or experimental Tc accuracy.

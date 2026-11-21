@@ -1,0 +1,7 @@
+{
+  "accepted": true,
+  "scope": "kernel-free reset fixture only",
+  "points": 3,
+  "one_pid": true,
+  "fresh_state": true
+}

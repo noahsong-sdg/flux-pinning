@@ -1,0 +1,51 @@
+{
+  "status": "fixture_completed",
+  "execution_kind": "fixture",
+  "points": [
+    {
+      "temperature_K": 10.0,
+      "fixture": true,
+      "sequence": 1,
+      "wall_seconds": 9.21405466645956
+    },
+    {
+      "temperature_K": 16.0,
+      "fixture": true,
+      "sequence": 2,
+      "wall_seconds": 0.10992283327504992
+    },
+    {
+      "temperature_K": 10.0,
+      "fixture": true,
+      "sequence": 3,
+      "wall_seconds": 0.11352145811542869
+    }
+  ],
+  "controller_sha256": "cd22ef04aab96ed95651af5520baca3f54ec73a592307c6c977af29b63c8146e",
+  "input_manifest_sha256": "a741bed710eb1559e8842df6ef2f1d8388ec2b24d061c1a860ecf88a49506178",
+  "limits": {
+    "arm_seconds": 180,
+    "point_seconds": 30,
+    "memory_enforced": false
+  },
+  "command": [
+    "/Users/noahs/.local/share/flux-pinning/native-runtime-v1/runtime/julia-1.10.10/bin/julia",
+    "--startup-file=no",
+    "--history-file=no",
+    "--project=/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/persistent-v1/qualification-001/study/cached/env",
+    "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/persistent-v1/fixture.jl",
+    "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/persistent-v1/qualification-001/study/cached",
+    "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/persistent-v1/qualification-001/fixture"
+  ],
+  "entrypoint_sha256": "a3190f1be32cca64e4116e1af62ccdda3bea1838d0d9082c7697e0b3b000c16a",
+  "startup_seconds": 7.552796666510403,
+  "cleanup": "permission_denied_but_no_live_group_members",
+  "wall_seconds": 9.508039166685194,
+  "child_cpu_seconds": 8.697696,
+  "max_individual_child_rss_cumulative_bytes": 863059968,
+  "advisory_memory": {
+    "samples": 36,
+    "peak_sampled_descendant_rss_bytes": 966328320,
+    "errors": []
+  }
+}

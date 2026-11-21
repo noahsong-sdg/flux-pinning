@@ -1,0 +1,4 @@
+sequence = 3
+temperature_K = 10.0
+destination = "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/persistent-v1/qualification-001/fixture/point-02"
+spectrum = "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/persistent-v1/qualification-001/study/cached/inputs/nb-a2f-mev.dat"

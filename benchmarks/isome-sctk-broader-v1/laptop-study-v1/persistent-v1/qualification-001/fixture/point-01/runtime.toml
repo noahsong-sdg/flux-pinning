@@ -1,0 +1,17 @@
+isome_path = "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/persistent-v1/qualification-001/study/cached/vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/src/IsoME.jl"
+cache_sha256 = "41a068880ecc588948ded629990eff901769d6c44684b9428c1696af090a014d"
+algorithm_variant = "exact-scalar-reuse-v1"
+isome_module_sha256 = "23fa6454bd7fd1727c4dfb9799170e5c317c29d0e1a5360eb646e11467792463"
+server_path = "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/persistent-v1/server.jl"
+entrypoint_sha256 = "a3190f1be32cca64e4116e1af62ccdda3bea1838d0d9082c7697e0b3b000c16a"
+blas_threads = 1
+loader_sha256 = "c27ca524f5c6ed35d7e203ed8b961c97653a9ad4076bd859e18b3844f7a315cf"
+execution_kind = "fixture"
+sequence = 2
+entrypoint_path = "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/persistent-v1/fixture.jl"
+server_sha256 = "fcbf0426fe488052591fd84f766f564499443e347f7147068d8428fc3ba5484f"
+blas_configuration = "LBTConfig([ILP64] libopenblas64_.dylib)"
+julia_threads = 1
+julia = "1.10.10"
+worker_pid = 87960
+generated_solver_sha256 = "e3ca0ed1e029df87d779a38bbb02237044ece9e4bdee655a0e94c3aad332cace"

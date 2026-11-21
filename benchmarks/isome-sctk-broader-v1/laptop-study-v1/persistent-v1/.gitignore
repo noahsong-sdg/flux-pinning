@@ -1,0 +1,3 @@
+# Generated package copies stay on the host. Checked archives are kept in Git.
+*/study/
+__pycache__/
