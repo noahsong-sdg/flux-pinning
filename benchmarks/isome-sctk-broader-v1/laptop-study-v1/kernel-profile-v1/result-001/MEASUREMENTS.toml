@@ -1,0 +1,17 @@
+blas_threads = 1
+timed_wall_seconds = 0.19217875
+sample_gap_first_meV = 0.21778599723414838
+julia_threads = 1
+julia = "1.10.10"
+temperature_K = 15.53125
+coulomb_ramp_weight = 1.0
+allocated_bytes_per_call = 66284320
+initial_gap_meV = 2.3043041698061617
+mu_ME = 0.2908080928150608
+sample_z_first = 2.2493457449762806
+sampled_frequencies = 1071
+frequencies = 1071
+sparse_sampling = false
+profiled_calls = 200
+timed_calls = 50
+cutoff_meV = 9000.0

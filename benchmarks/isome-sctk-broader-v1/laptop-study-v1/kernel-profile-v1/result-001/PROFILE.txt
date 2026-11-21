@@ -1,0 +1,87 @@
+ Count  Overhead File                    Line Function
+ =====  ======== ====                    ==== ========
+     1         0 @Base/abstractarray.jl   774 checkindex
+     1         1 @Base/essentials.jl       10 length
+     1         1 @Base/cartesian.jl         ? macro expansion
+     1         0 @Base/broadcast.jl      1000 copyto!
+     1         0 @Base/broadcast.jl       983 preprocess
+     1         0 @Base/broadcast.jl       986 preprocess_args
+     1         0 @Base/broadcast.jl       984 preprocess
+     1         0 @Base/broadcast.jl       977 broadcast_unalias
+     1         0 @Base/abstractarray.jl  1480 unalias
+     1         0 @Base/abstractarray.jl  1517 mightalias
+     1         0 @Base/abstractarray.jl  1541 dataids
+     1         0 @Base/abstractarray.jl  1236 pointer
+     1         1 @Base/pointer.jl          65 unsafe_convert
+     1         1 @Base/simdloop.jl          ? macro expansion
+     1         1 …e/multidimensional.jl     ? _unsafe_getindex(::IndexLinear, A…
+     1         0 @Base/cartesian.jl        66 macro expansion
+     1         0 @Base/broadcast.jl       306 instantiate
+     1         0 @Base/broadcast.jl       524 combine_axes
+     1         0 @Base/abstractarray.jl    98 axes
+     1         1 @Base/array.jl           191 size
+     2         2 @Base/bool.jl             38 &
+     2         0 …E/src/EliashbergEq.jl   289 eliashberg_eqn(itemp::Float64, ns…
+     3         3 @Base/simdloop.jl         75 macro expansion
+     3         0 @Base/simdloop.jl         78 macro expansion
+     3         3 @Base/int.jl              87 +
+     5         0 @Base/abstractarray.jl   776 checkindex
+     7         7 @Base/int.jl              86 -
+     7         2 @Base/array.jl           945 iterate
+     8         8 @Base/int.jl             519 <
+    15         0 @Base/abstractarray.jl   762 checkindex
+    17         0 @Base/abstractarray.jl   775 checkindex
+    18         0 …e/multidimensional.jl   901 _unsafe_getindex(::IndexLinear, A…
+    18         0 @Base/abstractarray.jl   830 similar
+    18         0 @Base/array.jl           420 similar
+    23         0 …e/multidimensional.jl   888 _getindex
+    23         0 @Base/abstractarray.jl   702 checkbounds
+    23         0 @Base/abstractarray.jl   687 checkbounds
+    36         0 …e/multidimensional.jl   917 macro expansion
+    42         0 …e/multidimensional.jl   918 macro expansion
+    42         0 @Base/range.jl           901 iterate
+    42        42 @Base/promotion.jl       521 ==
+    44         0 …E/src/EliashbergEq.jl   290 eliashberg_eqn(itemp::Float64, ns…
+    45         0 @Base/broadcast.jl       223 similar
+    45         0 @Base/broadcast.jl       224 similar
+    45         0 @Base/abstractarray.jl   875 similar
+    45         0 @Base/abstractarray.jl   876 similar
+    45         0 @Base/boot.jl            494 Array
+    58         0 @Base/broadcast.jl       706 _getindex
+    63         0 @Base/boot.jl            486 Array
+    63        62 @Base/boot.jl            477 Array
+    64         0 …E/src/EliashbergEq.jl   286 eliashberg_eqn(itemp::Float64, ns…
+    71         0 …E/src/EliashbergEq.jl   284 eliashberg_eqn(itemp::Float64, ns…
+    72         0 …E/src/EliashbergEq.jl   285 eliashberg_eqn(itemp::Float64, ns…
+    78         0 @Base/cartesian.jl        64 macro expansion
+    80         0 …e/multidimensional.jl   903 _unsafe_getindex(::IndexLinear, A…
+    80         0 …e/multidimensional.jl   912 _unsafe_getindex!
+    99         0 …e/multidimensional.jl   889 _getindex
+   101       101 @Base/array.jl          1021 setindex!
+   122         0 @Base/abstractarray.jl  1290 getindex
+   128         0 …E/src/EliashbergEq.jl   283 eliashberg_eqn(itemp::Float64, ns…
+   137         0 @Base/broadcast.jl       636 getindex
+   137         0 @Base/broadcast.jl       681 _broadcast_getindex
+   137         0 @Base/broadcast.jl       705 _getindex
+   137         0 @Base/broadcast.jl       675 _broadcast_getindex
+   144       144 @Base/essentials.jl       13 getindex
+   202         0 @Base/simdloop.jl         77 macro expansion
+   202         0 @Base/broadcast.jl      1004 macro expansion
+   209         0 @Base/broadcast.jl      1003 copyto!
+   210         0 @Base/broadcast.jl       956 copyto!
+   255         0 @Base/broadcast.jl       928 copy
+   256         0 @Base/broadcast.jl       903 materialize
+   381         0 @Base/client.jl          557 _start()
+   381         0 @Base/client.jl          323 exec_options(opts::Base.JLOptions)
+   381         0 @Base/Base.jl            495 include(mod::Module, _path::Strin…
+   381         0 @Base/loading.jl        2206 _include(mapexpr::Function, mod::…
+   381         0 @Base/loading.jl        2146 include_string(mapexpr::typeof(id…
+   381         0 @Base/boot.jl            385 eval
+   381         0 @Base/io.jl              393 open(::Function, ::String, ::Stri…
+   381         0 @Base/io.jl              396 open(::var"#27#28", ::String, ::V…
+   381         0 …profile-v1/profile.jl    49 (::var"#27#28")(log::IOStream)
+   381         0 …profile-v1/profile.jl    23 run_profile(inp::arguments, matva…
+   381         0 …rofile/src/Profile.jl    43 macro expansion
+   381         0 …profile-v1/profile.jl    24 macro expansion
+   381         0 …profile-v1/profile.jl    14 kernel
+Total snapshots: 456. Utilization: 100% across all threads and tasks. Use the `groupby` kwarg to break down by thread and/or task.

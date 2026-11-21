@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-21",
+  "scope": "portable scalar Nb reference and bounded profile",
+  "checks": [
+    {
+      "command": "python3 -m unittest discover -s benchmarks/isome-sctk-broader-v1/laptop-study-v1/portable-kernel -p test_run.py -v",
+      "passed": true,
+      "tests": 13
+    },
+    {
+      "command": "python3 -m unittest -v test_reference.py",
+      "cwd": "isome-reference",
+      "passed": true,
+      "tests": 9
+    },
+    {
+      "command": "python3 read_results.py sample-run-001",
+      "cwd": "isome-reference",
+      "passed": true
+    },
+    {
+      "check": "new result Markdown relative links",
+      "passed": true
+    },
+    {
+      "check": "profile plan and script receipt hashes",
+      "passed": true
+    }
+  ],
+  "repository_gates": "See COMMITTED_SOURCE_CHECKS.json: build passes; typecheck has one pre-existing metadata annotation error.",
+  "limitations": [
+    "Same Mac and shared installed Julia depot.",
+    "Operational scalar gap-threshold bracket only.",
+    "No demonstrated speedup or completed interaction attribution."
+  ]
+}

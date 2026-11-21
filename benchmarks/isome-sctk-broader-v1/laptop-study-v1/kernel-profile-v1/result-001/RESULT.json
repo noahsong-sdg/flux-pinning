@@ -1,0 +1,26 @@
+{
+  "status": "profile_completed_pending_independent_review",
+  "scope": "fixed-input exact scalar function only",
+  "input_manifest_sha256": "a264018b000473ff51fa773e259254d06565d956b0dccd5ef14ec545904e5eff",
+  "script_sha256": "0cef62412329a9653da5bcd7205254e40c0cec7b46340599cafde9317df3ae38",
+  "plan_sha256": "6138eaabfc5813419a12ada58c4e70a9f9fed6bb4c4afbde2beb84bed66c054c",
+  "checked_command_seconds": 180,
+  "memory_enforced": false,
+  "receipt": {
+    "command": [
+      "/Users/noahs/.local/share/flux-pinning/native-runtime-v1/runtime/julia-1.10.10/bin/julia",
+      "--startup-file=no",
+      "--history-file=no",
+      "--project=/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/isome-nb-physical-1dkj9ivi/study/isome-reference/env",
+      "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/kernel-profile-v1/profile.jl",
+      "/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/isome-nb-physical-1dkj9ivi/study/isome-reference",
+      "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/kernel-profile-v1/result-001"
+    ],
+    "cleanup": "permission_denied_but_no_live_group_members",
+    "wall_seconds": 7.710874958429486,
+    "child_cpu_seconds": 7.563441
+  },
+  "wall_seconds": 7.711046208627522,
+  "max_individual_child_rss_bytes": 1053835264,
+  "output_bytes_before_receipt": 7289
+}

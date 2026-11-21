@@ -1,0 +1,9 @@
+{
+  "relocated_source": "/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/isome-nb-physical-1dkj9ivi/study/isome-reference",
+  "output": "/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/isome-nb-physical-1dkj9ivi/study/result",
+  "commit": "fc848045cb53d828428f716a9fb3e029500930bd",
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "shared_depot": "/Users/noahs/.local/share/flux-pinning/isome-native-runtime-v1/depot",
+  "power": "Now drawing from 'AC Power'\n -InternalBattery-0 (id=22282339)\t100%; charged; 0:00 remaining present: true\n",
+  "free_disk_bytes": 12144963584
+}

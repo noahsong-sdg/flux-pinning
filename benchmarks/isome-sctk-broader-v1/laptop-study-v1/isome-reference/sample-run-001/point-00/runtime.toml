@@ -1,0 +1,6 @@
+julia_threads = 1
+julia = "1.10.10"
+isome_path = "/private/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/isome-nb-physical-1dkj9ivi/study/isome-reference/vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/src/IsoME.jl"
+isome_module_sha256 = "23fa6454bd7fd1727c4dfb9799170e5c317c29d0e1a5360eb646e11467792463"
+blas_threads = 1
+blas_configuration = "LBTConfig([ILP64] libopenblas64_.dylib)"

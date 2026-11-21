@@ -1,0 +1,230 @@
+{
+  "status": "specified_scalar_Nb_bracket_reproduced",
+  "model": "IsoME scalar cDOS Nb, assumed bare mu=.30",
+  "input_manifest_sha256": "a264018b000473ff51fa773e259254d06565d956b0dccd5ef14ec545904e5eff",
+  "runner_sha256": "668124657e1e1a02bc0ecf615cce93838df18fa73a2457e555df9503c518f47e",
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "python": "3.13.11",
+  "points": [
+    {
+      "temperature_K": 4.0,
+      "status": "cold",
+      "iterations": 49,
+      "gap_meV": 2.760382990327853,
+      "z": 2.204294693328828,
+      "receipt": {
+        "command": [
+          "/Users/noahs/.local/share/flux-pinning/native-runtime-v1/runtime/julia-1.10.10/bin/julia",
+          "--startup-file=no",
+          "--history-file=no",
+          "--project=/private/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/isome-nb-physical-1dkj9ivi/study/isome-reference/env",
+          "/private/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/isome-nb-physical-1dkj9ivi/study/isome-reference/entry.jl",
+          "4.0",
+          "/private/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/isome-nb-physical-1dkj9ivi/study/result/point-00",
+          "/private/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/isome-nb-physical-1dkj9ivi/study/isome-reference/inputs/nb-a2f-mev.dat"
+        ],
+        "cleanup": "permission_denied_but_no_live_group_members",
+        "wall_seconds": 16.904066083021462,
+        "child_cpu_seconds": 13.563394
+      }
+    },
+    {
+      "temperature_K": 16.0,
+      "status": "hot",
+      "iterations": 746,
+      "gap_meV": null,
+      "z": 2.3110623169119124,
+      "receipt": {
+        "command": [
+          "/Users/noahs/.local/share/flux-pinning/native-runtime-v1/runtime/julia-1.10.10/bin/julia",
+          "--startup-file=no",
+          "--history-file=no",
+          "--project=/private/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/isome-nb-physical-1dkj9ivi/study/isome-reference/env",
+          "/private/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/isome-nb-physical-1dkj9ivi/study/isome-reference/entry.jl",
+          "16.0",
+          "/private/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/isome-nb-physical-1dkj9ivi/study/result/point-01",
+          "/private/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/isome-nb-physical-1dkj9ivi/study/isome-reference/inputs/nb-a2f-mev.dat"
+        ],
+        "cleanup": "permission_denied_but_no_live_group_members",
+        "wall_seconds": 9.758003416471183,
+        "child_cpu_seconds": 10.183771999999998
+      }
+    },
+    {
+      "temperature_K": 10.0,
+      "status": "cold",
+      "iterations": 66,
+      "gap_meV": 2.448825082480769,
+      "z": 2.2277654069234547,
+      "receipt": {
+        "command": [
+          "/Users/noahs/.local/share/flux-pinning/native-runtime-v1/runtime/julia-1.10.10/bin/julia",
+          "--startup-file=no",
+          "--history-file=no",
+          "--project=/private/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/isome-nb-physical-1dkj9ivi/study/isome-reference/env",
+          "/private/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/isome-nb-physical-1dkj9ivi/study/isome-reference/entry.jl",
+          "10.0",
+          "/private/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/isome-nb-physical-1dkj9ivi/study/result/point-02",
+          "/private/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/isome-nb-physical-1dkj9ivi/study/isome-reference/inputs/nb-a2f-mev.dat"
+        ],
+        "cleanup": "permission_denied_but_no_live_group_members",
+        "wall_seconds": 7.886080958414823,
+        "child_cpu_seconds": 8.230347
+      }
+    },
+    {
+      "temperature_K": 13.0,
+      "status": "cold",
+      "iterations": 124,
+      "gap_meV": 1.8453268517558319,
+      "z": 2.264958747359941,
+      "receipt": {
+        "command": [
+          "/Users/noahs/.local/share/flux-pinning/native-runtime-v1/runtime/julia-1.10.10/bin/julia",
+          "--startup-file=no",
+          "--history-file=no",
+          "--project=/private/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/isome-nb-physical-1dkj9ivi/study/isome-reference/env",
+          "/private/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/isome-nb-physical-1dkj9ivi/study/isome-reference/entry.jl",
+          "13.0",
+          "/private/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/isome-nb-physical-1dkj9ivi/study/result/point-03",
+          "/private/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/isome-nb-physical-1dkj9ivi/study/isome-reference/inputs/nb-a2f-mev.dat"
+        ],
+        "cleanup": "permission_denied_but_no_live_group_members",
+        "wall_seconds": 7.788068000227213,
+        "child_cpu_seconds": 8.085867999999994
+      }
+    },
+    {
+      "temperature_K": 14.5,
+      "status": "cold",
+      "iterations": 268,
+      "gap_meV": 1.2370524580410072,
+      "z": 2.2906026781678506,
+      "receipt": {
+        "command": [
+          "/Users/noahs/.local/share/flux-pinning/native-runtime-v1/runtime/julia-1.10.10/bin/julia",
+          "--startup-file=no",
+          "--history-file=no",
+          "--project=/private/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/isome-nb-physical-1dkj9ivi/study/isome-reference/env",
+          "/private/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/isome-nb-physical-1dkj9ivi/study/isome-reference/entry.jl",
+          "14.5",
+          "/private/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/isome-nb-physical-1dkj9ivi/study/result/point-04",
+          "/private/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/isome-nb-physical-1dkj9ivi/study/isome-reference/inputs/nb-a2f-mev.dat"
+        ],
+        "cleanup": "permission_denied_but_no_live_group_members",
+        "wall_seconds": 8.347154167015105,
+        "child_cpu_seconds": 8.674490000000002
+      }
+    },
+    {
+      "temperature_K": 15.25,
+      "status": "cold",
+      "iterations": 809,
+      "gap_meV": 0.6623199563906326,
+      "z": 2.3052330252581683,
+      "receipt": {
+        "command": [
+          "/Users/noahs/.local/share/flux-pinning/native-runtime-v1/runtime/julia-1.10.10/bin/julia",
+          "--startup-file=no",
+          "--history-file=no",
+          "--project=/private/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/isome-nb-physical-1dkj9ivi/study/isome-reference/env",
+          "/private/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/isome-nb-physical-1dkj9ivi/study/isome-reference/entry.jl",
+          "15.25",
+          "/private/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/isome-nb-physical-1dkj9ivi/study/result/point-05",
+          "/private/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/isome-nb-physical-1dkj9ivi/study/isome-reference/inputs/nb-a2f-mev.dat"
+        ],
+        "cleanup": "permission_denied_but_no_live_group_members",
+        "wall_seconds": 10.539741416927427,
+        "child_cpu_seconds": 10.935947
+      }
+    },
+    {
+      "temperature_K": 15.625,
+      "status": "hot",
+      "iterations": 3035,
+      "gap_meV": null,
+      "z": 2.3110622999583867,
+      "receipt": {
+        "command": [
+          "/Users/noahs/.local/share/flux-pinning/native-runtime-v1/runtime/julia-1.10.10/bin/julia",
+          "--startup-file=no",
+          "--history-file=no",
+          "--project=/private/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/isome-nb-physical-1dkj9ivi/study/isome-reference/env",
+          "/private/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/isome-nb-physical-1dkj9ivi/study/isome-reference/entry.jl",
+          "15.625",
+          "/private/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/isome-nb-physical-1dkj9ivi/study/result/point-06",
+          "/private/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/isome-nb-physical-1dkj9ivi/study/isome-reference/inputs/nb-a2f-mev.dat"
+        ],
+        "cleanup": "permission_denied_but_no_live_group_members",
+        "wall_seconds": 19.863796583376825,
+        "child_cpu_seconds": 20.719744
+      }
+    },
+    {
+      "temperature_K": 15.4375,
+      "status": "cold",
+      "iterations": 1972,
+      "gap_meV": 0.3865179216755682,
+      "z": 2.309080761324372,
+      "receipt": {
+        "command": [
+          "/Users/noahs/.local/share/flux-pinning/native-runtime-v1/runtime/julia-1.10.10/bin/julia",
+          "--startup-file=no",
+          "--history-file=no",
+          "--project=/private/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/isome-nb-physical-1dkj9ivi/study/isome-reference/env",
+          "/private/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/isome-nb-physical-1dkj9ivi/study/isome-reference/entry.jl",
+          "15.4375",
+          "/private/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/isome-nb-physical-1dkj9ivi/study/result/point-07",
+          "/private/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/isome-nb-physical-1dkj9ivi/study/isome-reference/inputs/nb-a2f-mev.dat"
+        ],
+        "cleanup": "permission_denied_but_no_live_group_members",
+        "wall_seconds": 14.826927833724767,
+        "child_cpu_seconds": 15.445032999999988
+      }
+    },
+    {
+      "temperature_K": 15.53125,
+      "status": "cold",
+      "iterations": 44156,
+      "gap_meV": 0.03947341352415667,
+      "z": 2.3110429530691428,
+      "receipt": {
+        "command": [
+          "/Users/noahs/.local/share/flux-pinning/native-runtime-v1/runtime/julia-1.10.10/bin/julia",
+          "--startup-file=no",
+          "--history-file=no",
+          "--project=/private/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/isome-nb-physical-1dkj9ivi/study/isome-reference/env",
+          "/private/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/isome-nb-physical-1dkj9ivi/study/isome-reference/entry.jl",
+          "15.53125",
+          "/private/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/isome-nb-physical-1dkj9ivi/study/result/point-08",
+          "/private/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/isome-nb-physical-1dkj9ivi/study/isome-reference/inputs/nb-a2f-mev.dat"
+        ],
+        "cleanup": "permission_denied_but_no_live_group_members",
+        "wall_seconds": 197.78049270855263,
+        "child_cpu_seconds": 206.80659399999996
+      }
+    }
+  ],
+  "dependency_installation_included": false,
+  "limits": {
+    "checked_batch_seconds": 2400,
+    "point_seconds": 420,
+    "maximum_points": 9,
+    "memory_enforced": false,
+    "polled_output_threshold_bytes": 67043328
+  },
+  "depot": "/Users/noahs/.local/share/flux-pinning/isome-native-runtime-v1/depot",
+  "bracket_K": [
+    15.53125,
+    15.625
+  ],
+  "wall_seconds": 293.7269508331083,
+  "child_cpu_seconds": 302.64518899999996,
+  "max_individual_child_rss_bytes": 1249296384,
+  "advisory_memory": {
+    "samples": 1090,
+    "peak_sampled_descendant_rss_bytes": 1246085120,
+    "errors": []
+  },
+  "output_bytes_before_receipt": 5797711
+}

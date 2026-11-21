@@ -1,0 +1,31 @@
+[
+  {
+    "check": "build",
+    "returncode": 0,
+    "command": [
+      "/Users/noahs/Developer/flux-pinning/scratch/laptop-final-check-env/bin/python",
+      "-m",
+      "build",
+      "--no-isolation",
+      "--outdir",
+      "/Users/noahs/Developer/flux-pinning/scratch/laptop-committed-build"
+    ],
+    "log": "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/FINAL_BUILD.log",
+    "source_commit": "fc848045cb53d828428f716a9fb3e029500930bd"
+  },
+  {
+    "check": "typecheck",
+    "returncode": 1,
+    "command": [
+      "/Users/noahs/Developer/flux-pinning/scratch/laptop-final-check-env/bin/python",
+      "-m",
+      "mypy",
+      "src"
+    ],
+    "log": "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/FINAL_TYPECHECK.log",
+    "source_commit": "fc848045cb53d828428f716a9fb3e029500930bd",
+    "pre_existing_on_main": true,
+    "source_file_sha256": "2b36283ed0ea4dfb65d2c0cf8bf5ffc8b4b839cebeacac1e5ced5f426ba6f7c5",
+    "failure": "src/flux_pinning/environment.py:17 missing metadata type annotation"
+  }
+]
