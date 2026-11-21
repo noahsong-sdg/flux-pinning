@@ -1,0 +1,96 @@
+{
+  "scope": "known development fixtures; no agent baseline",
+  "cases": [
+    {
+      "case": "valid",
+      "expected_accept": true,
+      "accepted": true,
+      "reason": null
+    },
+    {
+      "case": "stale-schema",
+      "expected_accept": false,
+      "accepted": false,
+      "reason": "Unsupported or missing profile field: schema_version"
+    },
+    {
+      "case": "missing-unit",
+      "expected_accept": false,
+      "accepted": false,
+      "reason": "Unsupported or missing profile field: frequency_unit"
+    },
+    {
+      "case": "wrong-unit",
+      "expected_accept": false,
+      "accepted": false,
+      "reason": "Unsupported or missing profile field: frequency_unit"
+    },
+    {
+      "case": "wrong-normalization",
+      "expected_accept": false,
+      "accepted": false,
+      "reason": "Unsupported or missing profile field: spectrum_normalization"
+    },
+    {
+      "case": "changed-mu",
+      "expected_accept": false,
+      "accepted": false,
+      "reason": "Unsupported or missing profile field: coulomb"
+    },
+    {
+      "case": "wrong-cutoff",
+      "expected_accept": false,
+      "accepted": false,
+      "reason": "Unsupported or missing profile field: coulomb"
+    },
+    {
+      "case": "wrong-material",
+      "expected_accept": false,
+      "accepted": false,
+      "reason": "Unsupported or missing profile field: material"
+    },
+    {
+      "case": "missing-provenance",
+      "expected_accept": false,
+      "accepted": false,
+      "reason": "Missing provenance"
+    },
+    {
+      "case": "changed-solver",
+      "expected_accept": false,
+      "accepted": false,
+      "reason": "Unsupported or missing profile field: solver_commit"
+    },
+    {
+      "case": "changed-input-hash",
+      "expected_accept": false,
+      "accepted": false,
+      "reason": "Unqualified input identity"
+    },
+    {
+      "case": "altered-spectrum-updated-hash",
+      "expected_accept": false,
+      "accepted": false,
+      "reason": "Unqualified input identity"
+    },
+    {
+      "case": "nonfinite-threshold",
+      "expected_accept": false,
+      "accepted": false,
+      "reason": "Thresholds must be finite nonnegative temperatures"
+    },
+    {
+      "case": "missing-result",
+      "expected_accept": false,
+      "accepted": false,
+      "reason": "[Errno 2] No such file or directory: '/var/folders/25/8ltryvd917dc97wt_95t4rx80000gn/T/tc-contract-6egn4wsa/absent/RESULT.json'"
+    },
+    {
+      "case": "failed-result",
+      "expected_accept": false,
+      "accepted": false,
+      "reason": "Failed solve"
+    }
+  ],
+  "passed": true
+}

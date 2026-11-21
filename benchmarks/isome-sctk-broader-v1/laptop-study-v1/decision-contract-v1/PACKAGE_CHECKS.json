@@ -1,0 +1,26 @@
+[
+  {
+    "check": "build",
+    "command": [
+      "/Users/noahs/Developer/flux-pinning/scratch/laptop-final-check-env/bin/python",
+      "-m",
+      "build",
+      "--no-isolation",
+      "--outdir",
+      "/Users/noahs/Developer/flux-pinning/scratch/decision-contract-build-kgphs5yc/dist"
+    ],
+    "returncode": 0,
+    "scope": "tracked HEAD package; unrelated dirty work preserved"
+  },
+  {
+    "check": "typecheck",
+    "command": [
+      "/Users/noahs/Developer/flux-pinning/scratch/laptop-final-check-env/bin/python",
+      "-m",
+      "mypy",
+      "src"
+    ],
+    "returncode": 1,
+    "scope": "tracked HEAD package; unrelated dirty work preserved"
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "material": "Nb",
+  "model": "isotropic-constant-DOS-scalar-Coulomb",
+  "solver_commit": "9a203166ac1f65973545c58b10f42a86d5cd46ad",
+  "frequency_unit": "meV",
+  "spectrum_normalization": "released-unscaled-alpha2F",
+  "coulomb": {
+    "convention": "bare-mu-native-Morel-Anderson-conversion",
+    "mu": 0.3,
+    "electronic_scale_meV": 10000.0,
+    "cutoff_meV": 9000.0
+  },
+  "numerics": {
+    "gap_threshold_meV": 0.01,
+    "relative_iteration_tolerance": 1e-05,
+    "iteration_cap": 100000,
+    "minimum_iterations": 15,
+    "coulomb_ramp_iterations": 10,
+    "sparse_threshold_K": 2.0
+  },
+  "spectrum": "../current-scalar-v1/inputs/nb-a2f-mev.dat",
+  "input_sha256": "c85d1256c6ae96211d798afe4678d50cc0ff5126b72ddc3a1e6cee5c548ff3c3",
+  "provenance": {
+    "record": "https://doi.org/10.1103/lrhl-j9bt",
+    "local_trace": "../isome-reference/INPUTS.json; ../../../../isome-sctk-v1/inputs/nb-a2f-mev.dat"
+  }
+}

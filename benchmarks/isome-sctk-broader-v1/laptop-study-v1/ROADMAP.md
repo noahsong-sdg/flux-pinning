@@ -96,3 +96,12 @@ See [the current-version result](current-scalar-v1/RESULTS.md).
 The next deliverable is a small current-upstream patch and a portable tutorial package.
 Fresh current-version installation, checkout-path portability, redistribution rights,
 and another host remain release gates.
+
+The checked decision interface now supports the qualified Nb scalar profile.
+It rejects unsupported conventions and requires the complete saved-run receipt.
+A fresh pair repeated the bracket and recorded 430.945 versus 100.075 seconds.
+The interface returns above, below, or unresolved for a selected temperature.
+See [the interface study](decision-contract-v1/RESULTS.md).
+The known challenge tests refusal requirements; it does not demonstrate agent benefit.
+Held-out cases and a same-agent official-tool baseline remain necessary.
+The broader interaction benchmark and six-material native study are not complete.

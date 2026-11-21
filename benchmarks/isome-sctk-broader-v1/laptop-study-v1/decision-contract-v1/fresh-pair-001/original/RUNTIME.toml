@@ -1,0 +1,8 @@
+julia_threads = 1
+julia = "1.10.10"
+depots = ["/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/installation-audit-v1/install-001/depot"]
+pid = 11700
+module_sha256 = "1b8e787fa686b382607a7935bdb6dd5b284b2da31708f32fc8b1071b40bbb38f"
+entrypoint_sha256 = "e8a830f45696484a378e734e358bfbe6a2ac12dc1e1a859e4ef91885161f9ff5"
+blas_threads = 1
+blas_configuration = "LBTConfig([ILP64] libopenblas64_.dylib)"

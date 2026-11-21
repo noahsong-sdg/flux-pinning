@@ -1,0 +1,12 @@
+test_boolean_schema_is_not_version_one (test_contract.ContractTests.test_boolean_schema_is_not_version_one) ... ok
+test_cancel_during_controller_startup (test_contract.ContractTests.test_cancel_during_controller_startup) ... ok
+test_cancel_forwards_and_waits_for_cleanup (test_contract.ContractTests.test_cancel_forwards_and_waits_for_cleanup) ... ok
+test_cli_legacy_manifest_refuses_without_launch (test_contract.ContractTests.test_cli_legacy_manifest_refuses_without_launch) ... ok
+test_decisions_and_boundaries (test_contract.ContractTests.test_decisions_and_boundaries) ... ok
+test_frozen_challenge (test_contract.ContractTests.test_frozen_challenge) ... ok
+test_outer_receipt_required_and_joined (test_contract.ContractTests.test_outer_receipt_required_and_joined) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.447s
+
+OK

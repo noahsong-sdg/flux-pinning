@@ -1,0 +1,33 @@
+{
+  "accepted": true,
+  "phase": "cached",
+  "limits": {
+    "seconds": 1200,
+    "point_seconds": 420,
+    "output_bytes": 67108864,
+    "free_bytes": 1073741824,
+    "memory_enforced": false
+  },
+  "command": [
+    "/Users/noahs/.local/share/flux-pinning/native-runtime-v1/runtime/julia-1.10.10/bin/julia",
+    "--startup-file=no",
+    "--history-file=no",
+    "--compiled-modules=no",
+    "--project=/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/current-scalar-v1/env",
+    "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/current-scalar-v1/driver.jl",
+    "cached",
+    "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/decision-contract-v1/fresh-pair-001/cached",
+    "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/current-scalar-v1/qualification-001/qualify"
+  ],
+  "pid": 26080,
+  "cleanup": "permission_denied_but_no_live_group_members",
+  "returncode": 0,
+  "wall_seconds": 100.0753256669268,
+  "advisory_memory": {
+    "samples": 366,
+    "peak_sampled_descendant_rss_bytes": 2732163072,
+    "errors": []
+  },
+  "child_cpu_seconds": 104.09672900000005,
+  "individual_child_highwater_raw_cumulative": 2817114112
+}

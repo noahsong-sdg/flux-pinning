@@ -1,0 +1,19 @@
+test_deadline_disk_and_free_reserve (test_current.CurrentProtocol.test_deadline_disk_and_free_reserve) ... ok
+test_exact_three_edit_loader_boundaries (test_current.CurrentProtocol.test_exact_three_edit_loader_boundaries) ... ok
+test_late_next_marker_cannot_reset_expired_point (test_current.CurrentProtocol.test_late_next_marker_cannot_reset_expired_point) ... ok
+test_nonfinite_failure_is_not_hot (test_current.CurrentProtocol.test_nonfinite_failure_is_not_hot) ... ok
+test_nonfinite_parser_output_is_rejected (test_current.CurrentProtocol.test_nonfinite_parser_output_is_rejected) ... ok
+test_pinned_sources_and_stale_source_rejection (test_current.CurrentProtocol.test_pinned_sources_and_stale_source_rejection) ... ok
+test_v1_context_cannot_be_accepted_as_v2 (test_current.CurrentProtocol.test_v1_context_cannot_be_accepted_as_v2) ... ok
+test_actual_pair (test_saved.SavedMaterial.test_actual_pair) ... ok
+test_changed_cached_iteration_trace (test_saved.SavedMaterial.test_changed_cached_iteration_trace) ... ok
+test_changed_cached_scalar_encoding (test_saved.SavedMaterial.test_changed_cached_scalar_encoding) ... ok
+test_changed_generated_solver (test_saved.SavedQualification.test_changed_generated_solver) ... ok
+test_old_runtime_source (test_saved.SavedQualification.test_old_runtime_source) ... ok
+test_original_saved_evidence (test_saved.SavedQualification.test_original_saved_evidence) ... ok
+test_stale_process_and_startup (test_saved.SavedQualification.test_stale_process_and_startup) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.574s
+
+OK
