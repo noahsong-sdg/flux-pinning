@@ -1,0 +1,192 @@
+{
+  "source_commit": "21bf3e225bae36d993979e95f0a6ebdb95c0f53a",
+  "scope": "Specified scalar Nb model; not resolved-interaction SCTK",
+  "files": {
+    "worker/isome_worker.jl": {
+      "sha256": "c3b24b78e32621423f4eb79d9d48565f681fbff0f5c923d66159286d69cda1d4",
+      "origin": "benchmarks/isome-sctk-v1/isome_worker.jl"
+    },
+    "worker/convergence-v1/worker.jl": {
+      "sha256": "e93db0c500eaf5c922c806be6eba4743dfc105944637ea86bc49544a54d08577",
+      "origin": "benchmarks/isome-sctk-v1/convergence-v1/worker.jl"
+    },
+    "worker/cutoff-converted-v1/worker.jl": {
+      "sha256": "29ee8e97b011067af62a6f28b93fcf9c7ca78992f3df1fc6a1b2d8324a105f12",
+      "origin": "benchmarks/isome-sctk-v1/cutoff-converted-v1/worker.jl"
+    },
+    "inputs/nb-a2f-mev.dat": {
+      "sha256": "c85d1256c6ae96211d798afe4678d50cc0ff5126b72ddc3a1e6cee5c548ff3c3",
+      "origin": "benchmarks/isome-sctk-v1/inputs/nb-a2f-mev.dat"
+    },
+    "vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/LICENSE": {
+      "sha256": "cb95bd3e2e7db6320b5c0493ebe4da21b2783d040ab0ceb56340050a2f11fa16",
+      "origin": "benchmarks/isome-niobium-v1/vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/LICENSE"
+    },
+    "vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/.appveyor.yml": {
+      "sha256": "0417052faecc72920a9590998abf501737c0de41953f88fb1c1d91d832022197",
+      "origin": "benchmarks/isome-niobium-v1/vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/.appveyor.yml"
+    },
+    "vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/README.md": {
+      "sha256": "5d3875af1f3f9211829e46a54b39ee78abc77c3f925cbfa52e1af6950595b103",
+      "origin": "benchmarks/isome-niobium-v1/vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/README.md"
+    },
+    "vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/CITATION.bib": {
+      "sha256": "1873b9cefec38b045db813a66a75ebed5e7cd5ad96a7d0887aa2b64cc780c6cb",
+      "origin": "benchmarks/isome-niobium-v1/vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/CITATION.bib"
+    },
+    "vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/.gitignore": {
+      "sha256": "eacaf748bd8f2b6ec708cb05c4cbfe19aaf5520dcc07c0fcaf77b10f3e3a03d3",
+      "origin": "benchmarks/isome-niobium-v1/vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/.gitignore"
+    },
+    "vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/Project.toml": {
+      "sha256": "bbbbb6fb0cb1d9bcb93046d5f71c6e7e7ca11d3e6914047e6e029585c84db69e",
+      "origin": "benchmarks/isome-niobium-v1/vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/Project.toml"
+    },
+    "vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/test/runtests.jl": {
+      "sha256": "1641e08a20aa60e9f055d0827867c637b0aca9de312e641dc4a70f21af871f0d",
+      "origin": "benchmarks/isome-niobium-v1/vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/test/runtests.jl"
+    },
+    "vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/docs/Manifest.toml": {
+      "sha256": "8b13a17d092be6151fd712fc6559ccd96600f8c60a425ddf337fb35c9f83fcdb",
+      "origin": "benchmarks/isome-niobium-v1/vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/docs/Manifest.toml"
+    },
+    "vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/docs/make.jl": {
+      "sha256": "2cc30249d7497a974cd360fca8dd97ee4ea1a8230dc0afc98ccf6aa98bb0ca47",
+      "origin": "benchmarks/isome-niobium-v1/vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/docs/make.jl"
+    },
+    "vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/docs/Project.toml": {
+      "sha256": "e363db7eef228f49864c445d5daa9d5ce1a558482ca5dfea5b61cc1c05c21fcf",
+      "origin": "benchmarks/isome-niobium-v1/vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/docs/Project.toml"
+    },
+    "vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/.github/dependabot.yml": {
+      "sha256": "cc155956fec79314d07b89ac25c86107b1443523a63661b0369118e7b873a210",
+      "origin": "benchmarks/isome-niobium-v1/vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/.github/dependabot.yml"
+    },
+    "vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/src/Mixing.jl": {
+      "sha256": "b02d365286a5402940b3fe443bd8ef3f4657004040cd1375615dbd81facaa1e3",
+      "origin": "benchmarks/isome-niobium-v1/vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/src/Mixing.jl"
+    },
+    "vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/src/IsoME.jl": {
+      "sha256": "23fa6454bd7fd1727c4dfb9799170e5c317c29d0e1a5360eb646e11467792463",
+      "origin": "benchmarks/isome-niobium-v1/vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/src/IsoME.jl"
+    },
+    "vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/src/AllenDynes.jl": {
+      "sha256": "74038d5ae4778c93ad5138e3fff349df25ba791d924c038ac0fb5ba6f5baac98",
+      "origin": "benchmarks/isome-niobium-v1/vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/src/AllenDynes.jl"
+    },
+    "vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/src/EliashbergEq.jl": {
+      "sha256": "b235638e5beeecd38e158f778d1232a926687d6b868ccfaa8f075a307fd58d4e",
+      "origin": "benchmarks/isome-niobium-v1/vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/src/EliashbergEq.jl"
+    },
+    "vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/src/TcSearch.jl": {
+      "sha256": "207d067fd8f1b675bf0487a18f8aea9613fa6fcf9be310f6759b9574c0f1b3f0",
+      "origin": "benchmarks/isome-niobium-v1/vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/src/TcSearch.jl"
+    },
+    "vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/src/ReadIn.jl": {
+      "sha256": "9c4cffef1d7077d55810f6a53fb6394ad2fbe364c0b14ae73198f659fef1c77f",
+      "origin": "benchmarks/isome-niobium-v1/vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/src/ReadIn.jl"
+    },
+    "vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/src/MuUpdate.jl": {
+      "sha256": "eaa87ac32f388b8ee916f7d38b43cab82091cb82c4b57eef9896081748a77e24",
+      "origin": "benchmarks/isome-niobium-v1/vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/src/MuUpdate.jl"
+    },
+    "vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/src/Interpolation.jl": {
+      "sha256": "8190d3a66f2f13e9c8287a954b3cafe03ec64b05c5b6c0a6de1ea502bb548cca",
+      "origin": "benchmarks/isome-niobium-v1/vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/src/Interpolation.jl"
+    },
+    "vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/src/WriteOutput.jl": {
+      "sha256": "67e20c54b5103e6e1aecdbefc8bc4c73458431bca6f6469a30ee780cd128193f",
+      "origin": "benchmarks/isome-niobium-v1/vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/src/WriteOutput.jl"
+    },
+    "vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/.github/workflows/TagBot.yml": {
+      "sha256": "8c4c0a0f6885f934e019ccbbdd2716399396ac5cc2ac2d37fda2192f5d3f6e39",
+      "origin": "benchmarks/isome-niobium-v1/vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/.github/workflows/TagBot.yml"
+    },
+    "vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/.github/workflows/CompatHelper.yml": {
+      "sha256": "e92e6c637c29e3fd571602879bfc33902a4bcbcbbc5b7cdfdb58fd8101377d91",
+      "origin": "benchmarks/isome-niobium-v1/vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/.github/workflows/CompatHelper.yml"
+    },
+    "vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/.github/workflows/CI.yml": {
+      "sha256": "6a0eb343a0a499351a032b613bf8cdb8eedde668ffa9abace3186fa1f1246a37",
+      "origin": "benchmarks/isome-niobium-v1/vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/.github/workflows/CI.yml"
+    },
+    "vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/.github/workflows/Documentation.yml": {
+      "sha256": "0d5bafb04f7f9207d1ba5c03f90994f1b1d8d7b22defb9e70fe9c141bbf67a1e",
+      "origin": "benchmarks/isome-niobium-v1/vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/.github/workflows/Documentation.yml"
+    },
+    "vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/docs/src/Input.md": {
+      "sha256": "1e353752a0f0d2be06afe446efca3a50b8e1822ea4b71bd07eb1d0fde759d606",
+      "origin": "benchmarks/isome-niobium-v1/vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/docs/src/Input.md"
+    },
+    "vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/docs/src/bestPractices.md": {
+      "sha256": "28def31ca37d7984af917e12b69ce8c4ddc540c2cbb98a4bfcd6c761caa67a3f",
+      "origin": "benchmarks/isome-niobium-v1/vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/docs/src/bestPractices.md"
+    },
+    "vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/docs/src/refs.bib": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "origin": "benchmarks/isome-niobium-v1/vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/docs/src/refs.bib"
+    },
+    "vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/docs/src/FAQ.md": {
+      "sha256": "876a4f16a19f046981293a5786abda56f8bcc2b766ed4dcc2eec9a93c49c9faa",
+      "origin": "benchmarks/isome-niobium-v1/vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/docs/src/FAQ.md"
+    },
+    "vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/docs/src/index.md": {
+      "sha256": "2535f5d040c5f27c7b1f7061ef39a3e6a5ddd04bd28cec4c18ebdde2fb6ce970",
+      "origin": "benchmarks/isome-niobium-v1/vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/docs/src/index.md"
+    },
+    "vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/docs/src/functionDoc.md": {
+      "sha256": "8e9ff485f6a0f3f00095452c0bd9d7faa0e2ec4a8be39c0dd575d2258faaee19",
+      "origin": "benchmarks/isome-niobium-v1/vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/docs/src/functionDoc.md"
+    },
+    "vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/docs/src/devDoc.md": {
+      "sha256": "15d06612447e8450bd80fb541d6628cdf01b187744d1baba3ea0312b4d4a1a16",
+      "origin": "benchmarks/isome-niobium-v1/vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/docs/src/devDoc.md"
+    },
+    "vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/test/Nb/examples.jl": {
+      "sha256": "d05e56f3b8f7c6365ea922666be3bd7f1ab6c469327a9b92012e1523975d26b1",
+      "origin": "benchmarks/isome-niobium-v1/vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/test/Nb/examples.jl"
+    },
+    "vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/test/Nb/Nb.dos": {
+      "sha256": "fc4d541fbe6dcfca162fc306e2355cf1a3cf8966188d3a7db0882916a974cb24",
+      "origin": "benchmarks/isome-niobium-v1/vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/test/Nb/Nb.dos"
+    },
+    "vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/test/Nb/Weep.dat": {
+      "sha256": "032698e9aab3600e79011739fa47e4c962ea2d2348d05abf45a41489b7bc54d8",
+      "origin": "benchmarks/isome-niobium-v1/vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/test/Nb/Weep.dat"
+    },
+    "vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/test/Nb/Nb.a2F": {
+      "sha256": "7de180b0f6bec0d49fe07c55af49511575bd8f435b7e4e866e6002179611029d",
+      "origin": "benchmarks/isome-niobium-v1/vendor/IsoME.jl-21bf3e225bae36d993979e95f0a6ebdb95c0f53a/test/Nb/Nb.a2F"
+    },
+    "env/Manifest.toml": {
+      "sha256": "7790f3f43cdeb887755cba612181eb08a517423c483198e0c88a169a41616bd7",
+      "origin": "benchmarks/isome-niobium-v1/env/Manifest.toml"
+    },
+    "env/Project.toml": {
+      "sha256": "56d760d4f2680517adcd5289f9b31370f6d9498d22762a6e9f3176c354ca2e07",
+      "origin": "benchmarks/isome-niobium-v1/env/Project.toml"
+    },
+    "entry.jl": {
+      "sha256": "6d729e9c480eebf24f27cd77704b81fe4f0c803861c71a0888e225904ed780d6",
+      "origin": "local packaging entry point; native worker unchanged"
+    },
+    "run_reference.py": {
+      "sha256": "4c77cb909033ae0ce60ee838cf6573f9b14ecd874c23e21549bc6e411cdbeca1",
+      "origin": "local portable reference implementation"
+    },
+    "read_results.py": {
+      "sha256": "b0fc9784b58d6ed55990352eda8c5a7061cef0ee8ec12f085ae67bffb0eeb00f",
+      "origin": "local portable reference implementation"
+    },
+    "test_reference.py": {
+      "sha256": "50f9cb647ff0739578236a06e0a48c59d853d1edb47def7f1552cb3981a7006f",
+      "origin": "local portable reference implementation"
+    },
+    "PLAN.md": {
+      "sha256": "a078f130964211a87686080b6a85c2d42eef3b522a5d5b188f3234190f69d6e7",
+      "origin": "local portable reference implementation"
+    }
+  },
+  "expected_parameters_sha256": "992a239f551bb568d7c991cf74db8730ee41fce7848ca05ce6b07a9f0be71df9",
+  "supervisor_sha256": "c8e03d4b756cfee3fe148450ab9cb3d0ecbde3f71e9cc6794956184ce1fe356d"
+}

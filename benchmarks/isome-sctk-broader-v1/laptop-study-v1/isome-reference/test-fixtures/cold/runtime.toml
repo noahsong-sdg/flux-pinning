@@ -1,0 +1,4 @@
+julia = "1.10.10"
+julia_threads = 1
+blas_threads = 1
+isome_module_sha256 = "23fa6454bd7fd1727c4dfb9799170e5c317c29d0e1a5360eb646e11467792463"
