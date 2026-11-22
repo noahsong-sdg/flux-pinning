@@ -1,0 +1,7 @@
+{
+  "accepted": false,
+  "failure": "Changed upstream tests: export added one final LF",
+  "observed_git_blob": "3f23b87f97b5bbf4be4de5e9a300a0052f2ef90b",
+  "required_git_blob": "4ca62b402732b549a74de5a22acd5c53f5f6de5e",
+  "Julia_run": false
+}

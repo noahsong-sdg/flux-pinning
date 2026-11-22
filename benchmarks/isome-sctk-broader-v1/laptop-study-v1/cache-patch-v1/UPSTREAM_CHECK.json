@@ -1,0 +1,11 @@
+{
+  "checked_date": "2026-11-21",
+  "repository": "https://github.com/cheil/IsoME.jl",
+  "default_branch_commit": "9a203166ac1f65973545c58b10f42a86d5cd46ad",
+  "patch_base_commit": "9a203166ac1f65973545c58b10f42a86d5cd46ad",
+  "test_path": "test/runtests.jl",
+  "test_git_blob": "4ca62b402732b549a74de5a22acd5c53f5f6de5e",
+  "test_bytes": 8960,
+  "method": "Public GitHub connector commit and file reads",
+  "publication_or_outreach": false
+}

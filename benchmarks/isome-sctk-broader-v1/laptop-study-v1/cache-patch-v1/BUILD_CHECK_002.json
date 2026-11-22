@@ -1,0 +1,7 @@
+{
+  "accepted": true,
+  "syntax_checks": 2,
+  "deterministic_builder": true,
+  "exact_patch_files": 6,
+  "Julia_run": false
+}

@@ -1,0 +1,23 @@
+{
+  "accepted": true,
+  "command": [
+    "/Users/noahs/.local/share/flux-pinning/native-runtime-v1/runtime/julia-1.10.10/bin/julia",
+    "--startup-file=no",
+    "--history-file=no",
+    "--compiled-modules=no",
+    "--project=/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/env",
+    "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/tests.jl"
+  ],
+  "seconds": 180,
+  "cleanup_reserve_seconds": 10,
+  "cleanup_verified": true,
+  "pid": 18986,
+  "returncode": 0,
+  "elapsed_seconds": 31.100652083288878,
+  "advisory_memory": {
+    "samples": 114,
+    "peak_sampled_descendant_rss_bytes": 1325858816,
+    "errors": []
+  },
+  "logical_bytes": 21594
+}

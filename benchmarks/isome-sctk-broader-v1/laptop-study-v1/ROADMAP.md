@@ -150,3 +150,21 @@ This closes relocation on the same Mac, not a fresh second host or agent-benefit
 A public package still needs verified input rights and a fresh second-host run.
 Prepare the narrow cache patch before further physics expansion. Do not publish automatically.
 The full six-material native programme remains paused with all checkpoints preserved.
+
+
+A private opt-in scalar cache patch now has a deterministic six-file patch and generated tests.
+The default kernel remains unchanged. Unsupported explicit requests are rejected.
+One bounded native batch passed 964 grouped assertions plus three runtime assertions.
+It completed in 36.50 seconds, with about 1.68 GiB sampled descendant RSS.
+Independent review accepted exact kernel vectors, iteration rows, routing and cleanup.
+All generated native fixtures used hot termination; cold convergence remains a test gap.
+See [the patch qualification](cache-patch-v1/RESULTS.md).
+Before submission, add a generated cold case, qualify the integrated Nb pair and the
+applicable upstream suite, and obtain a fresh second-host result. No connected host is available.
+No patch or issue was sent. The six-material native campaign stays paused.
+
+A separate generated cold confirmation now addresses the first test's coverage gap.
+It passed 48 grouped assertions plus runtime checks at 2 K and 3 K in 31.10 seconds.
+Production source is unchanged. Both new batches ran once with no parameter adjustment.
+Use the [seven-file patch](cache-patch-v1/cold-confirmation-v1/scalar-cache-with-cold.patch)
+for the next review. Integrated Nb, full applicable suite and second-host gates remain open.

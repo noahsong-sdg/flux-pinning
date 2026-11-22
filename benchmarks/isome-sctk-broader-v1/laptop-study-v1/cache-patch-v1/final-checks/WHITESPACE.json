@@ -1,0 +1,5 @@
+{
+  "returncode": 2,
+  "scope": "Raw pinned source copies, unified patch files and output logs are retained byte-exact; two frozen runner lines also retain trailing spaces",
+  "affects_numerical_checks": false
+}

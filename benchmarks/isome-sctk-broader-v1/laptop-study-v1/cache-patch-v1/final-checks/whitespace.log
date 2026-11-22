@@ -1,0 +1,681 @@
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/run_tests.py:15: trailing whitespace.
++p = ROOT.parents[1] / 'portable-nb-v1/supervise.py' 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/scalar-cache-with-cold.patch:25: trailing whitespace.
++ 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/scalar-cache-with-cold.patch:33: trailing whitespace.
++ 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/scalar-cache-with-cold.patch:35: trailing whitespace.
++ 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/scalar-cache-with-cold.patch:40: trailing whitespace.
++ 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/scalar-cache-with-cold.patch:41: trailing whitespace.
++ 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/scalar-cache-with-cold.patch:45: trailing whitespace.
++ 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/scalar-cache-with-cold.patch:52: trailing whitespace.
++ 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/scalar-cache-with-cold.patch:121: trailing whitespace.
++ 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/test-001/supervisor/console.log:61: trailing whitespace.
++ ------- ------------ ------------ ------------ 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/test-001/supervisor/console.log:124: trailing whitespace.
++ ------- ------------ ------------ ------------ 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/test-001/supervisor/console.log:187: trailing whitespace.
++ ------- ------------ ------------ ------------ 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/test-001/supervisor/console.log:250: trailing whitespace.
++ ------- ------------ ------------ ------------ 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/test-001/supervisor/console.log:315: trailing whitespace.
++ ------- ------------ ------------ ------------ 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/test-001/supervisor/console.log:378: trailing whitespace.
++ ------- ------------ ------------ ------------ 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/test-001/supervisor/console.log:441: trailing whitespace.
++ ------- ------------ ------------ ------------ 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/test-001/supervisor/console.log:504: trailing whitespace.
++ ------- ------------ ------------ ------------ 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/Acon.jl:84: trailing whitespace.
++    end    
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/Acon.jl:198: trailing whitespace.
++    
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/Acon.jl:314: trailing whitespace.
++    
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/Acon.jl:407: trailing whitespace.
++                in real space (complex, must have negative real values) 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/AllenDynes.jl:4: trailing whitespace.
++Calculate superconducting properties from Allen-Dynes McMillan formula using the energy in meV, 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/AllenDynes.jl:13: trailing whitespace.
++    integrand  = a2f ./ omega 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/AllenDynes.jl:16: trailing whitespace.
++    integrand  = a2f .*log.(omega) ./ omega 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/AllenDynes.jl:30: trailing whitespace.
++    
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/EliashbergEq.jl:9: trailing whitespace.
++    - 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/EliashbergEq.jl:12: trailing whitespace.
++    - 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/EliashbergEq.jl:16: trailing whitespace.
++ 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/EliashbergEq.jl:19: trailing whitespace.
++    calcLambda(itemp, M, a2f_omega, a2f) 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/EliashbergEq.jl:23: trailing whitespace.
++"""  
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/EliashbergEq.jl:24: trailing whitespace.
++function calcLambda(itemp::Number, M::Int64, a2f_omega, a2f)  
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/EliashbergEq.jl:31: trailing whitespace.
++        # kernel 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/EliashbergEq.jl:41: trailing whitespace.
++    eliashberg_eqn(itemp, nsiw, wsi, ind_mat_freq, sparse_sampling_flag, lambdai, dosef, ndos, dos_en, dos, Weep, 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/EliashbergEq.jl:48: trailing whitespace.
++                        sparse_sampling_flag::Int64, lambdai::Vector{Float64}, dosef::Float64, ndos::Int64, 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/EliashbergEq.jl:49: trailing whitespace.
++                        dos_en::Vector{Float64}, dos::Vector{Float64}, Weep::Matrix{Float64}, znormip::Vector{Float64}, 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/EliashbergEq.jl:70: trailing whitespace.
++    # integrate phic, Nx1    
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/EliashbergEq.jl:87: trailing whitespace.
++        tmp1 = lambdai[abs.(iw .- nsiw_vec).+1] 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/EliashbergEq.jl:96: trailing whitespace.
++    end 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/EliashbergEq.jl:126: trailing whitespace.
++    eliashberg_eqn( itemp, nsiw, wsi, ind_mat_freq, sparse_sampling_flag, lambdai, ndos, dos_en, 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/EliashbergEq.jl:131: trailing whitespace.
++function eliashberg_eqn(itemp::Number, nsiw::Int64, wsi::Vector{Float64}, ind_mat_freq::Vector{Int64}, 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/EliashbergEq.jl:132: trailing whitespace.
++                        sparse_sampling_flag::Int64, lambdai::Vector{Float64}, ndos::Int64, 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/EliashbergEq.jl:133: trailing whitespace.
++                        dos_en::Vector{Float64}, dos::Vector{Float64}, Weep::Matrix{Float64}, znormip::Vector{Float64}, 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/EliashbergEq.jl:146: trailing whitespace.
++    normzph = 1 ./ sqrt.((znormip .* wsi) .^ 2 .+ (phiphip .+ phicip[idx_ef]) .^ 2) 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/EliashbergEq.jl:147: trailing whitespace.
++    
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/EliashbergEq.jl:149: trailing whitespace.
++    theta_inv = 1 ./ ((znormip' .* wsi') .^ 2 .+ (phiphip' .+ phicip) .^ 2 .+ (dos_en .^ 2)) 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/EliashbergEq.jl:164: trailing whitespace.
++    for iw in ind_mat_freq 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/EliashbergEq.jl:166: trailing whitespace.
++        tmp1 = lambdai[abs.(iw .- nsiw_vec).+1] 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/EliashbergEq.jl:173: trailing whitespace.
++    end 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/EliashbergEq.jl:175: trailing whitespace.
++    # sparse sampling 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/EliashbergEq.jl:185: trailing whitespace.
++    end 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/EliashbergEq.jl:199: trailing whitespace.
++    eliashberg_eqn( itemp, nsiw, wsi, ind_mat_freq, sparse_sampling_flag, lambdai, dos_en, 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/EliashbergEq.jl:204: trailing whitespace.
++function eliashberg_eqn(itemp::Number, nsiw::Int64, wsi::Vector{Float64}, ind_mat_freq::Vector{Int64}, 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/EliashbergEq.jl:205: trailing whitespace.
++                        sparse_sampling_flag::Int64, lambdai::Vector{Float64}, dos_en::Vector{Float64}, 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/EliashbergEq.jl:206: trailing whitespace.
++                        dos::Vector{Float64}, dosef::Float64, znormip::Vector{Float64}, deltaip::Vector{Float64}, 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/EliashbergEq.jl:225: trailing whitespace.
++    for iw in ind_mat_freq 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/EliashbergEq.jl:226: trailing whitespace.
++        tmp1 = lambdai[abs.(iw .- nsiw_vec).+1] 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/EliashbergEq.jl:234: trailing whitespace.
++    end 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/EliashbergEq.jl:269: trailing whitespace.
++                        sparse_sampling_flag::Int64, lambdai::Vector{Float64}, deltaip::Vector{Float64}, 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/EliashbergEq.jl:277: trailing whitespace.
++    normzph = 1 ./ sqrt.(wsi .^ 2 .+ deltaip .^ 2) 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/EliashbergEq.jl:279: trailing whitespace.
++    ziwp = normzph .* wsi 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/EliashbergEq.jl:282: trailing whitespace.
++    for iw in ind_mat_freq 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/EliashbergEq.jl:283: trailing whitespace.
++        tmp1 = lambdai[abs.(iw .- nsiw_vec).+1] 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/EliashbergEq.jl:291: trailing whitespace.
++    end 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/EliashbergEq.jl:339: trailing whitespace.
++    if ind_mat_freq[end] != M+1 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/EliashbergEq.jl:340: trailing whitespace.
++        ind_mat_freq = [ind_mat_freq; M+1] 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/EliashbergEq.jl:346: new blank line at EOF.
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/Interpolation.jl:12: trailing whitespace.
++Linear interpolation of inputs (energies, dos, Weep). 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/Interpolation.jl:54: trailing whitespace.
++ 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/Interpolation.jl:65: trailing whitespace.
++ 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/Interpolation.jl:78: new blank line at EOF.
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/IsoME.jl:3: trailing whitespace.
++#  _                 __  __   ______ 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/IsoME.jl:5: trailing whitespace.
++# | |  ___    ___   | \  / | | |__   
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/IsoME.jl:6: trailing whitespace.
++# | | / __|  / _ \  | |\/| | |  __|  
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/IsoME.jl:7: trailing whitespace.
++# | | \__ \ | (_) | | |  | | | |____ 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/IsoME.jl:9: trailing whitespace.
++#                                    
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/IsoME.jl:10: trailing whitespace.
++#                                    
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/IsoME.jl:24: trailing whitespace.
++using DelimitedFiles            # read in files   
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/IsoME.jl:25: trailing whitespace.
++using Interpolations        
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/IsoME.jl:28: trailing whitespace.
++using LinearAlgebra             # 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/Mixing.jl:12: trailing whitespace.
++        - 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/Mixing.jl:115: trailing whitespace.
++        # --------- mu-update progress line --------- 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/Mixing.jl:116: trailing whitespace.
++        # in-place progress. Only on a real terminal (Base.TTY): 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/Mixing.jl:145: trailing whitespace.
++    # table row overwrites it 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/MuUpdate.jl:2: trailing whitespace.
++    File containing an update routine to find the chemical potential 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/MuUpdate.jl:4: trailing whitespace.
++    
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/MuUpdate.jl:6: trailing whitespace.
++        - 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/MuUpdate.jl:9: trailing whitespace.
++        - 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/MuUpdate.jl:55: trailing whitespace.
++    ### wrong slope 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/MuUpdate.jl:117: trailing whitespace.
++    mu = RegulaFalsi(fmu, fmu0, fmu1, mu0, mu1, 1e-3, 1e-6)     
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/MuUpdate.jl:135: trailing whitespace.
++or Lee, Computational Materials (2023) 9:156, eq. (32) 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/MuUpdate.jl:143: trailing whitespace.
++    
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/MuUpdate.jl:150: trailing whitespace.
++    Ne_sc =  Ne_nsc - trapz(dos_en, dos.*summand_sc) 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/MuUpdate.jl:287: new blank line at EOF.
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/ReadIn.jl:11: trailing whitespace.
++        - 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/ReadIn.jl:71: trailing whitespace.
++            if mode == 0 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/ReadIn.jl:72: trailing whitespace.
++                # interpolate 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/ReadIn.jl:91: trailing whitespace.
++                # interpolate 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/ReadIn.jl:93: trailing whitespace.
++            else 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/ReadIn.jl:362: trailing whitespace.
++    if inp.include_Weep ∉ (0, 1) 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/ReadIn.jl:391: trailing whitespace.
++electronic normalization used in the Eliashberg equations share the *same* N(ε_F). 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/ReadIn.jl:503: trailing whitespace.
++    omega = range(1e-2, stop=omega_raw[end], length=size(omega_raw)[1])   
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/ReadIn.jl:504: trailing whitespace.
++    a2f_itp = linear_interpolation(omega_raw, a2f_raw, extrapolation_bc=0)     
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/ReadIn.jl:507: trailing whitespace.
++    
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/ReadIn.jl:601: trailing whitespace.
++    # remove outliers from Weep 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/ReadIn.jl:852: trailing whitespace.
++Calculate μ*_ME from μ*_AD using formula as in 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/ReadIn.jl:853: trailing whitespace.
++Pellegrini, Ab initio methods for superconductivity 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/ReadIn.jl:885: trailing whitespace.
++Pellegrini, Ab initio methods for superconductivity 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/ReadIn.jl:900: trailing whitespace.
++Calculate μ*_ME and μ*_AD from μ using formulas as in 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/ReadIn.jl:901: trailing whitespace.
++Pellegrini, Ab initio methods for superconductivity 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/TcSearch.jl:3: trailing whitespace.
++#  _                 __  __   ______ 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/TcSearch.jl:5: trailing whitespace.
++#  _   ___    ___   | \  / | | |__   
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/TcSearch.jl:6: trailing whitespace.
++# | | / __|  / _ \  | |\/| | |  __|  
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/TcSearch.jl:7: trailing whitespace.
++# | | \__ \ | (_) | | |  | | | |____ 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/TcSearch.jl:9: trailing whitespace.
++#                                    
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/TcSearch.jl:10: trailing whitespace.
++#                                    
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/TcSearch.jl:43: trailing whitespace.
++    if itemp < sparseSamplingTemp    
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/TcSearch.jl:45: trailing whitespace.
++        ind_mat_freq = initSparseSampling(beta, omega_c, M)       
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/TcSearch.jl:169: trailing whitespace.
++                ### mu update 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/TcSearch.jl:319: trailing whitespace.
++            end 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/TcSearch.jl:366: trailing whitespace.
++ 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/TcSearch.jl:480: trailing whitespace.
++                    itemp = 1/2 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/TcSearch.jl:483: trailing whitespace.
++            elseif sum(.~isnan.(Delta0)) == 1 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/TcSearch.jl:486: trailing whitespace.
++                    itemp = itemp + round(maximum([itemp / 2, 2]))      
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/TcSearch.jl:512: trailing whitespace.
++                    itemp += -(3 * c^2) / (2 * (5 * c^3 + 12 * a * c^3 + 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/TcSearch.jl:514: trailing whitespace.
++                    itemp += 0.5 * (5 * c^3 + 12 * a * c^3 + 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/TcSearch.jl:537: trailing whitespace.
++                if any(isnan.(Delta0)) 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/TcSearch.jl:543: trailing whitespace.
++            
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/TcSearch.jl:562: trailing whitespace.
++            if isnan(Delta0[end]) 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/TcSearch.jl:566: trailing whitespace.
++                    Tc[1] = inp.temps[end-1] 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/TcSearch.jl:722: new blank line at EOF.
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/WriteOutput.jl:2: trailing whitespace.
++Format and write the output into 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/WriteOutput.jl:8: trailing whitespace.
++    - 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/WriteOutput.jl:174: trailing whitespace.
++   
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/WriteOutput.jl:179: trailing whitespace.
++    # Define table header 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/WriteOutput.jl:351: trailing whitespace.
++Format the header of the console output s.t. each column has the 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/WriteOutput.jl:381: trailing whitespace.
++    
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/WriteOutput.jl:389: trailing whitespace.
++    The output can be printed via printf   
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/WriteOutput.jl:401: trailing whitespace.
++        vec:        rounded to precision    
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/WriteOutput.jl:402: trailing whitespace.
++        out:        formatting of vec given as string suitable for 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/WriteOutput.jl:434: trailing whitespace.
++        
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/WriteOutput.jl:463: trailing whitespace.
++    return vec, out, format        
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/WriteOutput.jl:522: trailing whitespace.
++    else 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/WriteOutput.jl:530: trailing whitespace.
++    
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/WriteOutput.jl:573: trailing whitespace.
++    
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/WriteOutput.jl:867: trailing whitespace.
++    
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/WriteOutput.jl:902: trailing whitespace.
++      
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/WriteOutput.jl:911: trailing whitespace.
++                @printf(io, "%-*.3f", space, val)       # could be changed to print whole row at once + less digits after comma for T 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/WriteOutput.jl:967: trailing whitespace.
++        
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/WriteOutput.jl:969: trailing whitespace.
++        my_gradient = cgrad(:RdBu, rev=true) 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/WriteOutput.jl:972: trailing whitespace.
++        
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/WriteOutput.jl:980: trailing whitespace.
++        
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/WriteOutput.jl:987: trailing whitespace.
++            
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/WriteOutput.jl:1002: trailing whitespace.
++                DeltaSecDer(T) = @. -(a^2 * A * TcFit * sech(A * sqrt(a * (TcFit/T - 1)))^2 * 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/WriteOutput.jl:1003: trailing whitespace.
++                        (-3*TcFit + 4*T + 2*A * TcFit * sqrt(a * (TcFit - T) / T) * 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/WriteOutput.jl:1004: trailing whitespace.
++                        tanh(A * sqrt(a * (TcFit/T - 1))))) / 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/WriteOutput.jl:1007: trailing whitespace.
++                # 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/WriteOutput.jl:1010: trailing whitespace.
++                
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/WriteOutput.jl:1016: trailing whitespace.
++            
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/WriteOutput.jl:1020: trailing whitespace.
++            
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/WriteOutput.jl:1056: trailing whitespace.
++        
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/WriteOutput.jl:1058: trailing whitespace.
++        
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/realAxisEliashbergEq.jl:62: trailing whitespace.
++Real axis Eliashberg equations in the vDOS+μ approximation. 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/realAxisEliashbergEq.jl:153: trailing whitespace.
++    
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/realAxisEliashbergEq.jl:155: trailing whitespace.
++    ε_p = sqrt.(w_prime.^2 .*Z_ongrid.^2 .- phi_ongrid.^2)       
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/realAxisEliashbergEq.jl:165: trailing whitespace.
++    # Evaluate ε-integrals to get ω'-integrands 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/realAxisEliashbergEq.jl:171: trailing whitespace.
++        
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/realAxisEliashbergEq.jl:209: trailing whitespace.
++numbers to produce it and lost every digit. 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/realAxisSolver.jl:8: trailing whitespace.
++    Z::Vector{ComplexF64} 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/realAxisSolver.jl:523: trailing whitespace.
++        # max iter 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/realAxisSolver.jl:940: new blank line at EOF.
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/cold-confirmation-v1/vendor/IsoME/src/wprimeGrid.jl:485: new blank line at EOF.
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/failed-upstream-runtests.txt:278: new blank line at EOF.
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/run_tests.py:15: trailing whitespace.
++p = ROOT.parent / 'portable-nb-v1/supervise.py' 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/scalar-cache.patch:25: trailing whitespace.
++ 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/scalar-cache.patch:33: trailing whitespace.
++ 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/scalar-cache.patch:35: trailing whitespace.
++ 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/scalar-cache.patch:40: trailing whitespace.
++ 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/scalar-cache.patch:41: trailing whitespace.
++ 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/scalar-cache.patch:45: trailing whitespace.
++ 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/scalar-cache.patch:52: trailing whitespace.
++ 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/scalar-cache.patch:121: trailing whitespace.
++ 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/test-001/supervisor/console.log:43: trailing whitespace.
++ ------- ------------ ------------ ------------ 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/test-001/supervisor/console.log:85: trailing whitespace.
++ ------- ------------ ------------ ------------ 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/test-001/supervisor/console.log:122: trailing whitespace.
++ ------- ------------ ------------ ------------ 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/test-001/supervisor/console.log:159: trailing whitespace.
++ ------- ------------ ------------ ------------ 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/test-001/supervisor/console.log:196: trailing whitespace.
++ ------- ------------ ------------ ------------ 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/test-001/supervisor/console.log:233: trailing whitespace.
++ ------- ------------ ------------ ------------ 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/test-001/supervisor/console.log:277: trailing whitespace.
++ ------- ------------ ------------ ------------ 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/test-001/supervisor/console.log:319: trailing whitespace.
++ ------- ------------ ------------ ------------ 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/test-001/supervisor/console.log:356: trailing whitespace.
++ ------- ------------ ------------ ------------ 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/test-001/supervisor/console.log:393: trailing whitespace.
++ ------- ------------ ------------ ------------ 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/test-001/supervisor/console.log:430: trailing whitespace.
++ ------- ------------ ------------ ------------ 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/test-001/supervisor/console.log:467: trailing whitespace.
++ ------- ------------ ------------ ------------ 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/Acon.jl:84: trailing whitespace.
++    end    
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/Acon.jl:198: trailing whitespace.
++    
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/Acon.jl:314: trailing whitespace.
++    
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/Acon.jl:407: trailing whitespace.
++                in real space (complex, must have negative real values) 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/AllenDynes.jl:4: trailing whitespace.
++Calculate superconducting properties from Allen-Dynes McMillan formula using the energy in meV, 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/AllenDynes.jl:13: trailing whitespace.
++    integrand  = a2f ./ omega 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/AllenDynes.jl:16: trailing whitespace.
++    integrand  = a2f .*log.(omega) ./ omega 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/AllenDynes.jl:30: trailing whitespace.
++    
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/EliashbergEq.jl:9: trailing whitespace.
++    - 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/EliashbergEq.jl:12: trailing whitespace.
++    - 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/EliashbergEq.jl:16: trailing whitespace.
++ 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/EliashbergEq.jl:19: trailing whitespace.
++    calcLambda(itemp, M, a2f_omega, a2f) 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/EliashbergEq.jl:23: trailing whitespace.
++"""  
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/EliashbergEq.jl:24: trailing whitespace.
++function calcLambda(itemp::Number, M::Int64, a2f_omega, a2f)  
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/EliashbergEq.jl:31: trailing whitespace.
++        # kernel 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/EliashbergEq.jl:41: trailing whitespace.
++    eliashberg_eqn(itemp, nsiw, wsi, ind_mat_freq, sparse_sampling_flag, lambdai, dosef, ndos, dos_en, dos, Weep, 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/EliashbergEq.jl:48: trailing whitespace.
++                        sparse_sampling_flag::Int64, lambdai::Vector{Float64}, dosef::Float64, ndos::Int64, 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/EliashbergEq.jl:49: trailing whitespace.
++                        dos_en::Vector{Float64}, dos::Vector{Float64}, Weep::Matrix{Float64}, znormip::Vector{Float64}, 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/EliashbergEq.jl:70: trailing whitespace.
++    # integrate phic, Nx1    
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/EliashbergEq.jl:87: trailing whitespace.
++        tmp1 = lambdai[abs.(iw .- nsiw_vec).+1] 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/EliashbergEq.jl:96: trailing whitespace.
++    end 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/EliashbergEq.jl:126: trailing whitespace.
++    eliashberg_eqn( itemp, nsiw, wsi, ind_mat_freq, sparse_sampling_flag, lambdai, ndos, dos_en, 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/EliashbergEq.jl:131: trailing whitespace.
++function eliashberg_eqn(itemp::Number, nsiw::Int64, wsi::Vector{Float64}, ind_mat_freq::Vector{Int64}, 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/EliashbergEq.jl:132: trailing whitespace.
++                        sparse_sampling_flag::Int64, lambdai::Vector{Float64}, ndos::Int64, 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/EliashbergEq.jl:133: trailing whitespace.
++                        dos_en::Vector{Float64}, dos::Vector{Float64}, Weep::Matrix{Float64}, znormip::Vector{Float64}, 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/EliashbergEq.jl:146: trailing whitespace.
++    normzph = 1 ./ sqrt.((znormip .* wsi) .^ 2 .+ (phiphip .+ phicip[idx_ef]) .^ 2) 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/EliashbergEq.jl:147: trailing whitespace.
++    
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/EliashbergEq.jl:149: trailing whitespace.
++    theta_inv = 1 ./ ((znormip' .* wsi') .^ 2 .+ (phiphip' .+ phicip) .^ 2 .+ (dos_en .^ 2)) 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/EliashbergEq.jl:164: trailing whitespace.
++    for iw in ind_mat_freq 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/EliashbergEq.jl:166: trailing whitespace.
++        tmp1 = lambdai[abs.(iw .- nsiw_vec).+1] 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/EliashbergEq.jl:173: trailing whitespace.
++    end 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/EliashbergEq.jl:175: trailing whitespace.
++    # sparse sampling 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/EliashbergEq.jl:185: trailing whitespace.
++    end 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/EliashbergEq.jl:199: trailing whitespace.
++    eliashberg_eqn( itemp, nsiw, wsi, ind_mat_freq, sparse_sampling_flag, lambdai, dos_en, 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/EliashbergEq.jl:204: trailing whitespace.
++function eliashberg_eqn(itemp::Number, nsiw::Int64, wsi::Vector{Float64}, ind_mat_freq::Vector{Int64}, 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/EliashbergEq.jl:205: trailing whitespace.
++                        sparse_sampling_flag::Int64, lambdai::Vector{Float64}, dos_en::Vector{Float64}, 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/EliashbergEq.jl:206: trailing whitespace.
++                        dos::Vector{Float64}, dosef::Float64, znormip::Vector{Float64}, deltaip::Vector{Float64}, 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/EliashbergEq.jl:225: trailing whitespace.
++    for iw in ind_mat_freq 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/EliashbergEq.jl:226: trailing whitespace.
++        tmp1 = lambdai[abs.(iw .- nsiw_vec).+1] 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/EliashbergEq.jl:234: trailing whitespace.
++    end 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/EliashbergEq.jl:269: trailing whitespace.
++                        sparse_sampling_flag::Int64, lambdai::Vector{Float64}, deltaip::Vector{Float64}, 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/EliashbergEq.jl:277: trailing whitespace.
++    normzph = 1 ./ sqrt.(wsi .^ 2 .+ deltaip .^ 2) 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/EliashbergEq.jl:279: trailing whitespace.
++    ziwp = normzph .* wsi 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/EliashbergEq.jl:282: trailing whitespace.
++    for iw in ind_mat_freq 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/EliashbergEq.jl:283: trailing whitespace.
++        tmp1 = lambdai[abs.(iw .- nsiw_vec).+1] 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/EliashbergEq.jl:291: trailing whitespace.
++    end 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/EliashbergEq.jl:339: trailing whitespace.
++    if ind_mat_freq[end] != M+1 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/EliashbergEq.jl:340: trailing whitespace.
++        ind_mat_freq = [ind_mat_freq; M+1] 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/EliashbergEq.jl:346: new blank line at EOF.
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/Interpolation.jl:12: trailing whitespace.
++Linear interpolation of inputs (energies, dos, Weep). 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/Interpolation.jl:54: trailing whitespace.
++ 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/Interpolation.jl:65: trailing whitespace.
++ 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/Interpolation.jl:78: new blank line at EOF.
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/IsoME.jl:3: trailing whitespace.
++#  _                 __  __   ______ 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/IsoME.jl:5: trailing whitespace.
++# | |  ___    ___   | \  / | | |__   
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/IsoME.jl:6: trailing whitespace.
++# | | / __|  / _ \  | |\/| | |  __|  
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/IsoME.jl:7: trailing whitespace.
++# | | \__ \ | (_) | | |  | | | |____ 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/IsoME.jl:9: trailing whitespace.
++#                                    
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/IsoME.jl:10: trailing whitespace.
++#                                    
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/IsoME.jl:24: trailing whitespace.
++using DelimitedFiles            # read in files   
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/IsoME.jl:25: trailing whitespace.
++using Interpolations        
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/IsoME.jl:28: trailing whitespace.
++using LinearAlgebra             # 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/Mixing.jl:12: trailing whitespace.
++        - 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/Mixing.jl:115: trailing whitespace.
++        # --------- mu-update progress line --------- 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/Mixing.jl:116: trailing whitespace.
++        # in-place progress. Only on a real terminal (Base.TTY): 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/Mixing.jl:145: trailing whitespace.
++    # table row overwrites it 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/MuUpdate.jl:2: trailing whitespace.
++    File containing an update routine to find the chemical potential 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/MuUpdate.jl:4: trailing whitespace.
++    
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/MuUpdate.jl:6: trailing whitespace.
++        - 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/MuUpdate.jl:9: trailing whitespace.
++        - 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/MuUpdate.jl:55: trailing whitespace.
++    ### wrong slope 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/MuUpdate.jl:117: trailing whitespace.
++    mu = RegulaFalsi(fmu, fmu0, fmu1, mu0, mu1, 1e-3, 1e-6)     
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/MuUpdate.jl:135: trailing whitespace.
++or Lee, Computational Materials (2023) 9:156, eq. (32) 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/MuUpdate.jl:143: trailing whitespace.
++    
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/MuUpdate.jl:150: trailing whitespace.
++    Ne_sc =  Ne_nsc - trapz(dos_en, dos.*summand_sc) 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/MuUpdate.jl:287: new blank line at EOF.
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/ReadIn.jl:11: trailing whitespace.
++        - 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/ReadIn.jl:71: trailing whitespace.
++            if mode == 0 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/ReadIn.jl:72: trailing whitespace.
++                # interpolate 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/ReadIn.jl:91: trailing whitespace.
++                # interpolate 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/ReadIn.jl:93: trailing whitespace.
++            else 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/ReadIn.jl:362: trailing whitespace.
++    if inp.include_Weep ∉ (0, 1) 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/ReadIn.jl:391: trailing whitespace.
++electronic normalization used in the Eliashberg equations share the *same* N(ε_F). 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/ReadIn.jl:503: trailing whitespace.
++    omega = range(1e-2, stop=omega_raw[end], length=size(omega_raw)[1])   
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/ReadIn.jl:504: trailing whitespace.
++    a2f_itp = linear_interpolation(omega_raw, a2f_raw, extrapolation_bc=0)     
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/ReadIn.jl:507: trailing whitespace.
++    
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/ReadIn.jl:601: trailing whitespace.
++    # remove outliers from Weep 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/ReadIn.jl:852: trailing whitespace.
++Calculate μ*_ME from μ*_AD using formula as in 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/ReadIn.jl:853: trailing whitespace.
++Pellegrini, Ab initio methods for superconductivity 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/ReadIn.jl:885: trailing whitespace.
++Pellegrini, Ab initio methods for superconductivity 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/ReadIn.jl:900: trailing whitespace.
++Calculate μ*_ME and μ*_AD from μ using formulas as in 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/ReadIn.jl:901: trailing whitespace.
++Pellegrini, Ab initio methods for superconductivity 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/TcSearch.jl:3: trailing whitespace.
++#  _                 __  __   ______ 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/TcSearch.jl:5: trailing whitespace.
++#  _   ___    ___   | \  / | | |__   
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/TcSearch.jl:6: trailing whitespace.
++# | | / __|  / _ \  | |\/| | |  __|  
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/TcSearch.jl:7: trailing whitespace.
++# | | \__ \ | (_) | | |  | | | |____ 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/TcSearch.jl:9: trailing whitespace.
++#                                    
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/TcSearch.jl:10: trailing whitespace.
++#                                    
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/TcSearch.jl:43: trailing whitespace.
++    if itemp < sparseSamplingTemp    
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/TcSearch.jl:45: trailing whitespace.
++        ind_mat_freq = initSparseSampling(beta, omega_c, M)       
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/TcSearch.jl:169: trailing whitespace.
++                ### mu update 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/TcSearch.jl:319: trailing whitespace.
++            end 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/TcSearch.jl:366: trailing whitespace.
++ 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/TcSearch.jl:480: trailing whitespace.
++                    itemp = 1/2 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/TcSearch.jl:483: trailing whitespace.
++            elseif sum(.~isnan.(Delta0)) == 1 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/TcSearch.jl:486: trailing whitespace.
++                    itemp = itemp + round(maximum([itemp / 2, 2]))      
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/TcSearch.jl:512: trailing whitespace.
++                    itemp += -(3 * c^2) / (2 * (5 * c^3 + 12 * a * c^3 + 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/TcSearch.jl:514: trailing whitespace.
++                    itemp += 0.5 * (5 * c^3 + 12 * a * c^3 + 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/TcSearch.jl:537: trailing whitespace.
++                if any(isnan.(Delta0)) 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/TcSearch.jl:543: trailing whitespace.
++            
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/TcSearch.jl:562: trailing whitespace.
++            if isnan(Delta0[end]) 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/TcSearch.jl:566: trailing whitespace.
++                    Tc[1] = inp.temps[end-1] 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/TcSearch.jl:722: new blank line at EOF.
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/WriteOutput.jl:2: trailing whitespace.
++Format and write the output into 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/WriteOutput.jl:8: trailing whitespace.
++    - 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/WriteOutput.jl:174: trailing whitespace.
++   
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/WriteOutput.jl:179: trailing whitespace.
++    # Define table header 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/WriteOutput.jl:351: trailing whitespace.
++Format the header of the console output s.t. each column has the 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/WriteOutput.jl:381: trailing whitespace.
++    
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/WriteOutput.jl:389: trailing whitespace.
++    The output can be printed via printf   
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/WriteOutput.jl:401: trailing whitespace.
++        vec:        rounded to precision    
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/WriteOutput.jl:402: trailing whitespace.
++        out:        formatting of vec given as string suitable for 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/WriteOutput.jl:434: trailing whitespace.
++        
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/WriteOutput.jl:463: trailing whitespace.
++    return vec, out, format        
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/WriteOutput.jl:522: trailing whitespace.
++    else 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/WriteOutput.jl:530: trailing whitespace.
++    
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/WriteOutput.jl:573: trailing whitespace.
++    
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/WriteOutput.jl:867: trailing whitespace.
++    
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/WriteOutput.jl:902: trailing whitespace.
++      
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/WriteOutput.jl:911: trailing whitespace.
++                @printf(io, "%-*.3f", space, val)       # could be changed to print whole row at once + less digits after comma for T 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/WriteOutput.jl:967: trailing whitespace.
++        
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/WriteOutput.jl:969: trailing whitespace.
++        my_gradient = cgrad(:RdBu, rev=true) 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/WriteOutput.jl:972: trailing whitespace.
++        
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/WriteOutput.jl:980: trailing whitespace.
++        
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/WriteOutput.jl:987: trailing whitespace.
++            
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/WriteOutput.jl:1002: trailing whitespace.
++                DeltaSecDer(T) = @. -(a^2 * A * TcFit * sech(A * sqrt(a * (TcFit/T - 1)))^2 * 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/WriteOutput.jl:1003: trailing whitespace.
++                        (-3*TcFit + 4*T + 2*A * TcFit * sqrt(a * (TcFit - T) / T) * 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/WriteOutput.jl:1004: trailing whitespace.
++                        tanh(A * sqrt(a * (TcFit/T - 1))))) / 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/WriteOutput.jl:1007: trailing whitespace.
++                # 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/WriteOutput.jl:1010: trailing whitespace.
++                
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/WriteOutput.jl:1016: trailing whitespace.
++            
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/WriteOutput.jl:1020: trailing whitespace.
++            
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/WriteOutput.jl:1056: trailing whitespace.
++        
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/WriteOutput.jl:1058: trailing whitespace.
++        
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/realAxisEliashbergEq.jl:62: trailing whitespace.
++Real axis Eliashberg equations in the vDOS+μ approximation. 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/realAxisEliashbergEq.jl:153: trailing whitespace.
++    
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/realAxisEliashbergEq.jl:155: trailing whitespace.
++    ε_p = sqrt.(w_prime.^2 .*Z_ongrid.^2 .- phi_ongrid.^2)       
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/realAxisEliashbergEq.jl:165: trailing whitespace.
++    # Evaluate ε-integrals to get ω'-integrands 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/realAxisEliashbergEq.jl:171: trailing whitespace.
++        
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/realAxisEliashbergEq.jl:209: trailing whitespace.
++numbers to produce it and lost every digit. 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/realAxisSolver.jl:8: trailing whitespace.
++    Z::Vector{ComplexF64} 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/realAxisSolver.jl:523: trailing whitespace.
++        # max iter 
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/realAxisSolver.jl:940: new blank line at EOF.
+benchmarks/isome-sctk-broader-v1/laptop-study-v1/cache-patch-v1/vendor/IsoME/src/wprimeGrid.jl:485: new blank line at EOF.

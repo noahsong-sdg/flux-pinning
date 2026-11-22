@@ -1,0 +1,20 @@
+{
+  "status": "private generated hot and cold qualification passed",
+  "grouped_assertions": 1012,
+  "runtime_assertions": 6,
+  "numerical_batches": 2,
+  "whole_phase_seconds": 67.59639979153872,
+  "retries": 0,
+  "full_Nb_replay": false,
+  "full_upstream_suite": false,
+  "second_host": false,
+  "published": false,
+  "sha256": {
+    "scalar-cache.patch": "58f336917ea7bc8f4df76b43817c725176691d573f83f53fa95fcb7281214be5",
+    "cold-confirmation-v1/scalar-cache-with-cold.patch": "18d238321fb871cfdd7fa99199cdd2d55664ef6e4bea3d57f277245801a138ac",
+    "TEST_SOURCES.json": "9355b0985b6a4c5db308dcb553bb194681f9f4e7b85861c68f86594136514580",
+    "cold-confirmation-v1/TEST_SOURCES.json": "2b0013c923bb4eb88c14d7b4817f98231b80fd82b3b19217dba47da73538cdf4",
+    "RESULT_REVIEW.md": "899924f6b1fecc104070e557f02868a7435ff822a082dd472af82a32bcbb4a48",
+    "cold-confirmation-v1/RESULT_REVIEW.md": "870a5e268f4799deddfec9ac3399998b104167e60bd5eb97b760d48566b5f5c9"
+  }
+}

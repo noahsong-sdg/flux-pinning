@@ -1,0 +1,199 @@
+--- a/src/IsoME.jl
++++ b/src/IsoME.jl
+@@ -125,6 +125,8 @@
+     N_it::Int64                             = 5000
+     min_it::Int64                           = 10            # min iterations
+     encut::Float64                          = 2000.0        # symmetric outer energy cutoff: window [-encut, encut]
++    # Opt-in: dense scalar imaginary-axis cache; retained memory is about 16n^2 bytes.
++    cache_scalar_phonons::Bool             = false
+     sparseSamplingTemp::Float64             = 2.0
+     typEl::Float64                          = NaN
+     flag_acon::Bool                         = false
+@@ -196,6 +198,7 @@
+ include("MuUpdate.jl")
+ include("WriteOutput.jl")
+ include("EliashbergEq.jl")
++include("ScalarPhononCache.jl")
+ include("Kernels.jl")
+ include("wprimeGrid.jl")
+ include("realAxisSolver.jl")
+--- a/src/TcSearch.jl
++++ b/src/TcSearch.jl
+@@ -25,6 +25,11 @@
+     (a2f_omega_fine, a2f_fine, dos_en, dos, Weep, dosef, idx_ef, ndos, BCS_gap) = matval
+     (; cDOS_flag, include_Weep, omega_c, nItFullCoul, muc_ME, mu_flag, outdir, sparseSamplingTemp, flag_acon, min_it) = inp
+ 
++    if inp.cache_scalar_phonons
++        cDOS_flag == 1 && include_Weep == 0 && itemp >= sparseSamplingTemp ||
++            throw(ArgumentError("Scalar phonon cache requires constant DOS, scalar Coulomb, and uniform sampling"))
++    end
++
+     # active output table (mode 0 populates cDOS or vDOS by cDOS_flag)
+     table = cDOS_flag == 1 ? console.cDOS : console.vDOS
+ 
+@@ -64,6 +69,8 @@
+ 
+     ### calc electron-phonon coupling ###
+     lambdai = calcLambda(itemp, M, a2f_omega_fine, a2f_fine)
++    phonon_cache = inp.cache_scalar_phonons ?
++        ScalarPhononCache(Float64(itemp), wsi, lambdai) : nothing
+ 
+ 
+     ##### Initialize variables #####
+@@ -214,7 +221,9 @@
+                 shifti = (1.0 - beta_mix) .* shiftip .+ beta_mix .* new_data[3]
+ 
+             else
+-                new_data = eliashberg_eqn(itemp, nsiw, wsi, ind_mat_freq, sparse_sampling_flag, lambdai, deltaip, muc_ME, wgCoulomb)
++                new_data = phonon_cache === nothing ?
++                    eliashberg_eqn(itemp, nsiw, wsi, ind_mat_freq, sparse_sampling_flag, lambdai, deltaip, muc_ME, wgCoulomb) :
++                    cached_scalar(phonon_cache, deltaip, muc_ME, wgCoulomb)
+             end
+ 
+             znormi = (1.0 - beta_mix) .* znormip .+ beta_mix .* new_data[1]
+--- a/src/realAxisSolver.jl
++++ b/src/realAxisSolver.jl
+@@ -31,6 +31,7 @@
+ `inp.returnTc` is set, and `nothing` otherwise.
+ """
+ function RealAxisSolver(inp::arguments)
++    inp.cache_scalar_phonons && throw(ArgumentError("Scalar phonon cache is supported only on the imaginary axis"))
+     # placeholders: keep the error handler usable even if the run dies before the
+     # log file exists
+     log_file = IOBuffer()
+--- /dev/null
++++ b/src/ScalarPhononCache.jl
+@@ -0,0 +1,50 @@
++# Qualification candidate for the uniform constant-DOS scalar branch only.
++# IsoME must already be loaded. Original sources remain unchanged.
++using LinearAlgebra
++
++struct ScalarPhononCache
++    temperature::Float64
++    frequencies::Vector{Float64}
++    minus::Matrix{Float64}
++    plus::Matrix{Float64}
++end
++
++function ScalarPhononCache(temperature::Float64, frequencies::Vector{Float64},
++                           coupling::Vector{Float64})
++    n = length(frequencies)
++    n > 0 || throw(ArgumentError("Empty frequency grid"))
++    expected = collect((2 .* (0:n-1) .+ 1) .* pi .* kb .* temperature)
++    isequal(frequencies, expected) || throw(ArgumentError("Expected uniform Matsubara grid"))
++    length(coupling) == 2n || throw(DimensionMismatch("Expected 2n coupling entries"))
++    indices = collect(1:n)
++    minus, plus = Matrix{Float64}(undef, n, n), Matrix{Float64}(undef, n, n)
++    for iw in indices
++        tmp1 = coupling[abs.(iw .- indices) .+ 1]
++        tmp2 = coupling[iw .+ indices]
++        minus[:, iw] = tmp1 .- tmp2
++        plus[:, iw] = tmp1 .+ tmp2
++    end
++    ScalarPhononCache(temperature, copy(frequencies), minus, plus)
++end
++
++function cached_scalar(cache::ScalarPhononCache, gap::Vector{Float64},
++                       muc::Float64, weight::Float64)
++    wsi = cache.frequencies
++    n = length(wsi)
++    length(gap) == n || throw(DimensionMismatch("Gap/grid size mismatch"))
++    deltai, znormi = zeros(n), zeros(n)
++    normzph = 1 ./ sqrt.(wsi .^ 2 .+ gap .^ 2)
++    ziwp = normzph .* wsi
++    deiwp = normzph .* gap
++    scratch = Vector{Float64}(undef, n)
++    for iw in 1:n
++        lambdam = view(cache.minus, :, iw)
++        lambdap = view(cache.plus, :, iw)
++        scratch .= lambdap .- 2 * weight * muc
++        znormi[iw] = znormi[iw] + dot(ziwp, lambdam)
++        deltai[iw] = deltai[iw] + dot(deiwp, scratch)
++    end
++    znormi = 1.0 .+ pi * kb * cache.temperature .* znormi .* inv.(wsi)
++    deltai = pi * kb * cache.temperature .* deltai .* inv.(znormi)
++    Vector{Vector{Float64}}([znormi, deltai])
++end
+--- a/test/runtests.jl
++++ b/test/runtests.jl
+@@ -275,3 +275,5 @@
+     =#
+ 
+ end
++
++include("scalar_cache.jl")
+--- /dev/null
++++ b/test/scalar_cache.jl
+@@ -0,0 +1,72 @@
++module ScalarCacheTests
++using IsoME, Test, LinearAlgebra
++bits(x) = reinterpret(UInt64,x)
++exact(a,b) = length(a)==length(b) && all(bits(a[i])==bits(b[i]) for i in eachindex(a))
++@testset "public keyword and domain" begin
++    inp = arguments(a2f_file="unused") # An old keyword-only call is still valid.
++    @test inp.cache_scalar_phonons === false
++    @test arguments(a2f_file="unused",cache_scalar_phonons=true).cache_scalar_phonons === true
++    @test_throws Exception arguments(a2f_file="unused",cache_scalar_phonons="yes")
++    @test_throws ArgumentError RealAxisSolver(arguments(a2f_file="unused",cache_scalar_phonons=true))
++    matval = ([1.,2.],[.1,.1],Float64[],Float64[],zeros(0,0),1.,1,0,1.)
++    for (dos,w,t,sparse) in ((0,0,10.,2.),(1,1,10.,2.),(1,0,1.,2.))
++        inp=arguments(a2f_file="unused",cache_scalar_phonons=true,cDOS_flag=dos,
++                      include_Weep=w,sparseSamplingTemp=sparse)
++        @test_throws ArgumentError IsoME.solve_eliashberg(t,inp,nothing,matval,devnull)
++    end
++end
++
++@testset "exact generated kernel vectors and ownership" begin
++    for t in (2.,10.,15.53125), n in (1,8,32)
++        w=collect((2 .* (0:n-1) .+ 1) .* pi .* IsoME.kb .* t)
++        coupling=[.8/(1+i^2/10) for i in 0:2n-1]
++        cache=IsoME.ScalarPhononCache(t,w,coupling)
++        @test sizeof(cache.minus)+sizeof(cache.plus)==16n^2
++        for shape in (zeros(n),fill(.1,n),.1 .* cos.(collect(1:n))), mu in (0.,.3), weight in (0.,.1,.5,1.)
++            gap=copy(shape)
++            for _ in 1:4
++                a=IsoME.eliashberg_eqn(t,n,w,collect(1:n),0,coupling,gap,mu,weight)
++                b=IsoME.cached_scalar(cache,gap,mu,weight)
++                @test exact(a,b)
++                gap=a[2]
++            end
++        end
++        saved=IsoME.cached_scalar(cache,fill(.1,n),.3,1.)
++        w[1]=-1.;coupling[1]=-1.
++        @test exact(saved,IsoME.cached_scalar(cache,fill(.1,n),.3,1.))
++        saved[1][1]=-99.
++        @test IsoME.cached_scalar(cache,fill(.1,n),.3,1.)[1][1]!=-99.
++        @test_throws DimensionMismatch IsoME.cached_scalar(cache,zeros(n+1),.3,1.)
++        @test_throws ArgumentError IsoME.ScalarPhononCache(t,w,coupling)
++    end
++end
++
++function native(t,cache,solver;hot=false)
++    inp=arguments(a2f_file="unused",cache_scalar_phonons=cache,omega_c=20.,muc_ME=.1,
++        minGap=hot ? 100. : .00001,conv_thr=1e-5,N_it=5000,min_it=15,
++        sparseSamplingTemp=2.,flag_figure=0,flag_writeSelfEnergy=0,flag_acon=false)
++    console=IsoME.Console()
++    # Use the native console schema and initializer, not a fabricated parting line.
++    console.cDOS=IsoME.TableSpec(["i_it","Z","gap","error"],[7,12,12,12],[0,4,4,5])
++    log=IOBuffer()
++    IsoME.printStartMessage(console,inp,log)
++    matval=(collect(1.:.5:10.),fill(.06,19),Float64[],Float64[],zeros(0,0),1.,1,0,1.)
++    data=solver(t,inp,console,matval,log)
++    trace=String(take!(log))
++    rows=join([m.match for m in eachmatch(r"(?m)^\s*\|\s*\d+\s*\|.*$",trace)],"\n")
++    @test !isempty(rows)
++    @test !occursin("Convergence not achieved",trace)
++    @test occursin("Convergence achieved",trace)||occursin("gap value already smaller",trace)
++    return data,rows
++end
++
++@testset "native integration exactness" begin
++    for (t,hot) in ((2.,false),(10.,false),(10.,true))
++        default=native(t,false,IsoME.solve_eliashberg;hot)
++        cached=native(t,true,IsoME.solve_eliashberg;hot)
++        @test bits(default[1])==bits(cached[1])
++        @test default[2]==cached[2]
++    end
++end
++
++end
