@@ -1,0 +1,111 @@
+{
+  "sha": "798d8bbab6d28467574d0c95398bc3d2c0dd0686",
+  "url": "https://api.github.com/repos/qnngroup/proj-KE-solver/git/trees/798d8bbab6d28467574d0c95398bc3d2c0dd0686",
+  "tree": [
+    {
+      "path": "LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dd03e5447050ec0509eb7fdd7eca8036d1c6057a",
+      "size": 1072,
+      "url": "https://api.github.com/repos/qnngroup/proj-KE-solver/git/blobs/dd03e5447050ec0509eb7fdd7eca8036d1c6057a"
+    },
+    {
+      "path": "QP_DOS.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "45ce001b3b55df3dbafe1311b540387e028b8fe6",
+      "size": 47503,
+      "url": "https://api.github.com/repos/qnngroup/proj-KE-solver/git/blobs/45ce001b3b55df3dbafe1311b540387e028b8fe6"
+    },
+    {
+      "path": "QP_DOS_E.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "77a24b733bf54ff75268985e0692451282fc220c",
+      "size": 23394,
+      "url": "https://api.github.com/repos/qnngroup/proj-KE-solver/git/blobs/77a24b733bf54ff75268985e0692451282fc220c"
+    },
+    {
+      "path": "R2.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7396b8d3fdacecdd9ddfcbda6f033900440c8328",
+      "size": 49605,
+      "url": "https://api.github.com/repos/qnngroup/proj-KE-solver/git/blobs/7396b8d3fdacecdd9ddfcbda6f033900440c8328"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4a536a20432bf72c114ea3ca43c00f1e104c2840",
+      "size": 134,
+      "url": "https://api.github.com/repos/qnngroup/proj-KE-solver/git/blobs/4a536a20432bf72c114ea3ca43c00f1e104c2840"
+    },
+    {
+      "path": "currents.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8b539f6c53d36832193d1bc1d55180d4e10ae584",
+      "size": 1921,
+      "url": "https://api.github.com/repos/qnngroup/proj-KE-solver/git/blobs/8b539f6c53d36832193d1bc1d55180d4e10ae584"
+    },
+    {
+      "path": "explicit_euler.m",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bc4ae59670d6b047a0307ccf7878a1dce208ac2a",
+      "size": 1440,
+      "url": "https://api.github.com/repos/qnngroup/proj-KE-solver/git/blobs/bc4ae59670d6b047a0307ccf7878a1dce208ac2a"
+    },
+    {
+      "path": "f.m",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ade9678faf7fafbaea297d3574793aafbaa653bb",
+      "size": 9706,
+      "url": "https://api.github.com/repos/qnngroup/proj-KE-solver/git/blobs/ade9678faf7fafbaea297d3574793aafbaa653bb"
+    },
+    {
+      "path": "g.m",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "43555492d9c2b0228a0fd6cb08d2384e7fa989f0",
+      "size": 11018,
+      "url": "https://api.github.com/repos/qnngroup/proj-KE-solver/git/blobs/43555492d9c2b0228a0fd6cb08d2384e7fa989f0"
+    },
+    {
+      "path": "nbn-a2f-ph.dat",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d479ac67a90d86ba704597ad8f8a11e673e5dd27",
+      "size": 575952,
+      "url": "https://api.github.com/repos/qnngroup/proj-KE-solver/git/blobs/d479ac67a90d86ba704597ad8f8a11e673e5dd27"
+    },
+    {
+      "path": "photon_absorption-50nm.ipynb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aff8d051c3d36bfd57a6f38ce503f04d8454960a",
+      "size": 307630,
+      "url": "https://api.github.com/repos/qnngroup/proj-KE-solver/git/blobs/aff8d051c3d36bfd57a6f38ce503f04d8454960a"
+    },
+    {
+      "path": "q_values.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "72a3a60bd9ff033563fe5db15e21da7393caceda",
+      "size": 580,
+      "url": "https://api.github.com/repos/qnngroup/proj-KE-solver/git/blobs/72a3a60bd9ff033563fe5db15e21da7393caceda"
+    },
+    {
+      "path": "solver.m",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "598b375e196a26d5da084cb7f404b8fb8f2671e7",
+      "size": 16613,
+      "url": "https://api.github.com/repos/qnngroup/proj-KE-solver/git/blobs/598b375e196a26d5da084cb7f404b8fb8f2671e7"
+    }
+  ],
+  "truncated": false
+}

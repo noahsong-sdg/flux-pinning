@@ -1,0 +1,84 @@
+[
+  {
+    "sha": "798d8bbab6d28467574d0c95398bc3d2c0dd0686",
+    "node_id": "C_kwDOOqxKetoAKDc5OGQ4YmJhYjZkMjg0Njc1NzRkMGM5NTM5OGJjM2QyYzBkZDA2ODY",
+    "commit": {
+      "author": {
+        "name": "alejan01s",
+        "email": "alejan01si@gmail.com",
+        "date": "2025-05-15T20:25:20Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2025-05-15T20:25:20Z"
+      },
+      "message": "Add files via upload",
+      "tree": {
+        "sha": "ab481d405185405e56d19538da4dc4226714e668",
+        "url": "https://api.github.com/repos/qnngroup/proj-KE-solver/git/trees/ab481d405185405e56d19538da4dc4226714e668"
+      },
+      "url": "https://api.github.com/repos/qnngroup/proj-KE-solver/git/commits/798d8bbab6d28467574d0c95398bc3d2c0dd0686",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJoJk2xCRC1aQ7uu5UhlAAAEeQQAFajkUoaPfMYjttbJkzEFQNu\nup2Bm9Xh+syVIjcqYVnzmcn0p9569Pu/UcqjmAWjDkoFwmLsl9hCkzhgSyCSeUZX\nOGg5IwK0Bu187PWis2T0rc9OFpp9oxa6zMYI6LWIoxVfqSd/tABFmu7dLxTfotd2\n90jI4XaOJpMZkg5zQoPVIImlZcb88IlgAFFifv4ED2mykYBDKkqVbavCsAuIwNfL\nXhTCKt4CM1CY9u8bIe88JlWRNtgqVUU3CBHgDfWKCTQ/vcIWJY25N4M9sm0Dz4CT\n8mBHibvw/iu/QaG1nG6RX6vBZAyrvLNZ+tMSuy9C10F5UogYJbCqOdmUparGiBaL\nnou2sCS+3yG2n6fonJJeqkxhx1Qll80Ch6o7aohh5rxVM4dgTzV1EjaEPhSQqWG6\n0l2F8DiPMLt6gct6hCmFwxRGoNiIZVzAqlFzMpQXhuPC8QV+z1n4LQaRTOeZnYVs\naODNh6OVpr+pHKBw7Vc6OXfvK6jwubXmi/5Ea5INON1oIrASkOY+QrsncS1sibhQ\nLZsbzCYM5Lh6FQr7LhMPrVKeiAjuoAW3lPT6OPP1bPuMx5IlhJzo8KXVrGycD2bf\n7DUn0RVUlP1dG6DkLbtKtSikTr91THSHg6+m0corGmitW5/jlyazO+pj2Akh/pJT\n40vlTuCxTznO/T+qjpNM\n=ODtR\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree ab481d405185405e56d19538da4dc4226714e668\nparent 45350ec1fbda6df27fb30099d49839ec6e2addd3\nauthor alejan01s <alejan01si@gmail.com> 1747340720 -0400\ncommitter GitHub <noreply@github.com> 1747340720 -0400\n\nAdd files via upload",
+        "verified_at": "2025-10-13T10:49:46Z"
+      }
+    },
+    "url": "https://api.github.com/repos/qnngroup/proj-KE-solver/commits/798d8bbab6d28467574d0c95398bc3d2c0dd0686",
+    "html_url": "https://github.com/qnngroup/proj-KE-solver/commit/798d8bbab6d28467574d0c95398bc3d2c0dd0686",
+    "comments_url": "https://api.github.com/repos/qnngroup/proj-KE-solver/commits/798d8bbab6d28467574d0c95398bc3d2c0dd0686/comments",
+    "author": {
+      "login": "alejan01s",
+      "id": 15705242,
+      "node_id": "MDQ6VXNlcjE1NzA1MjQy",
+      "avatar_url": "https://avatars.githubusercontent.com/u/15705242?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/alejan01s",
+      "html_url": "https://github.com/alejan01s",
+      "followers_url": "https://api.github.com/users/alejan01s/followers",
+      "following_url": "https://api.github.com/users/alejan01s/following{/other_user}",
+      "gists_url": "https://api.github.com/users/alejan01s/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/alejan01s/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/alejan01s/subscriptions",
+      "organizations_url": "https://api.github.com/users/alejan01s/orgs",
+      "repos_url": "https://api.github.com/users/alejan01s/repos",
+      "events_url": "https://api.github.com/users/alejan01s/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/alejan01s/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "45350ec1fbda6df27fb30099d49839ec6e2addd3",
+        "url": "https://api.github.com/repos/qnngroup/proj-KE-solver/commits/45350ec1fbda6df27fb30099d49839ec6e2addd3",
+        "html_url": "https://github.com/qnngroup/proj-KE-solver/commit/45350ec1fbda6df27fb30099d49839ec6e2addd3"
+      }
+    ]
+  }
+]

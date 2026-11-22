@@ -1,0 +1,42 @@
+maximum_two_cache_matrix_bytes = 6400
+coupling_setup_seconds = 1.1625e-5
+warmup_seconds = 4.084e-6
+material = "V3Si"
+mu_ME = 0.12991374533933858
+cache_setup_seconds = 4.25e-6
+cutoff_meV = 436.3113370620146
+gap_rule = ".05*w0*sin(.7*i)/(i+1)"
+mu_AD = 0.1
+grid_points = 200
+temperature_K = 41.80024076788514
+bitwise_equal = true
+n = 20
+
+[[repetitions]]
+native_seconds = 7.625e-6
+cache_seconds = 2.125e-6
+repetition = 1
+
+    [repetitions.vectors.cache]
+    sha256 = "69c386bb4df6844d0583fb54b7d2e9383b3c5a49c390ae9cf8f7266860fdf246"
+    bytes = 320
+    file = "cache-1.bin"
+
+    [repetitions.vectors.native]
+    sha256 = "69c386bb4df6844d0583fb54b7d2e9383b3c5a49c390ae9cf8f7266860fdf246"
+    bytes = 320
+    file = "native-1.bin"
+[[repetitions]]
+native_seconds = 3.625e-6
+cache_seconds = 1.0e-6
+repetition = 2
+
+    [repetitions.vectors.cache]
+    sha256 = "69c386bb4df6844d0583fb54b7d2e9383b3c5a49c390ae9cf8f7266860fdf246"
+    bytes = 320
+    file = "cache-2.bin"
+
+    [repetitions.vectors.native]
+    sha256 = "69c386bb4df6844d0583fb54b7d2e9383b3c5a49c390ae9cf8f7266860fdf246"
+    bytes = 320
+    file = "native-2.bin"

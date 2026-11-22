@@ -1,0 +1,29 @@
+# NbN independent-producer audit — 2026-11-21
+
+**Disposition: HOLD for use as a unit-verified new ME evaluation input. Bounded public-source trace completed; no solver run or outreach. The frozen four-material panel and manifest are unchanged.**
+
+## Verified public evidence
+
+- Repository [qnngroup/proj-KE-solver](https://github.com/qnngroup/proj-KE-solver) currently has one branch, `main`, at `5b6bd747f80016da5ccd51db73c110a8ecc6abf6`. The public releases and tags endpoints returned empty arrays. The complete commits response contains the visible public history; the path-specific APIs provide the decisive evidence below.
+- Both [`nbn-a2f-ph.dat`](https://github.com/qnngroup/proj-KE-solver/blob/5b6bd747f80016da5ccd51db73c110a8ecc6abf6/nbn-a2f-ph.dat) and [`solver.m`](https://github.com/qnngroup/proj-KE-solver/blob/5b6bd747f80016da5ccd51db73c110a8ecc6abf6/solver.m) have only one path-history entry: upload commit `798d8bbab6d28467574d0c95398bc3d2c0dd0686` on 2025-05-15. Their Git blob IDs are identical in the upload tree and current tree: `d479ac67a90d86ba704597ad8f8a11e673e5dd27` and `598b375e196a26d5da084cb7f404b8fb8f2671e7`, respectively.
+- The public path-history query for `nbn-a2f-ph_2.dat` returned **no entries**. That filename is absent from the initial and current trees. This is evidence about the checked public branch/history, not proof the authors never possessed such a file.
+- The fresh exact-commit raw download of `nbn-a2f-ph.dat` is 575,952 bytes, SHA256 `9aeea0948033d771deedae40da0cb4dc59fef80ac6ea41ac4d3a67b180efc610`, matching the older local copy. It is headerless, with 11,999 numeric rows and three columns. Column 1 ranges from 0 to 20, with four adjacent duplicate abscissae and no decreasing steps. Column 2 peaks at 2.219246 at abscissa 4.482241. These are raw-number observations, **not a unit assignment**.
+- Fresh `solver.m` is 16,613 bytes, SHA256 `ec46c0b82f091bbb21f8d0ebcfa36546f2d46672fcab0f9fe3195c266fe30b50`. Lines 93–97 read `nbn-a2f-ph_2.dat`, access a MATLAB table field named `x_E_THz_A_2F`, convert its frequency with `h` in eV·ps, retain `Var2` for α²F without amplitude conversion, and divide the named phonon DOS column by `h`. Lines 105–108 retain the first duplicate frequency using `unique(..., 'stable')`. This specifies the **missing named file's** intended parser convention, not a proven mapping for the downloaded headerless file.
+- The small accompanying `photon_absorption-50nm.ipynb` contains no α²F filename, THz conversion, or alternate spectrum-loading path resolving this discrepancy.
+- The authors' [v3 paper](https://arxiv.org/html/2501.13791v3), Eq. (2) and accompanying definition, uses `λ = 2 ∫ α²F(Ω)/Ω dΩ`. This supports dimensionless α²F in their model. The paper reports harmonic DFPT/EPW spectra for δ-NbN. The earlier [v2 Appendix](https://arxiv.org/html/2501.13791v2) explicitly reports the large electronic smearing used to avoid imaginary harmonic frequencies. Neither paper supplies a byte-level mapping from `_2.dat` to the released headerless file. Treat this as a calculated spectrum with modeling limitations, not measured experimental truth.
+
+## Inference versus missing evidence
+
+It is plausible that the release dropped a header and renamed the solver's intended file: the three-column structure and numerical scale are consistent with that interpretation. **This inference does not establish equality of the underlying spectra.** The `_2` version could instead encode interpolation, normalization, clipping, or another processing step. The four repeated abscissae and negative phonon-DOS tail reinforce the need to specify preprocessing; they do not prove which operation produced this release.
+
+Consequently, assigning THz and dimensionless column 2 is well-motivated but not sufficiently tied to the exact file to satisfy the requested verified-input contract. Matching a plotted peak, fitting Tc or rescaling to the hard-coded `p.lambda = 1.2` would not repair provenance. The latter is a separate model parameter in the kinetic solver and must not be used to normalize this spectrum post hoc.
+
+## Concrete barrier and stop condition
+
+Required missing evidence is **one public authoritative mapping** identifying `nbn-a2f-ph.dat` columns and any transformation relative to the `nbn-a2f-ph_2.dat` parser input: a documented file header, a source preprocessing script, an exact original payload with matching values, or an explicit author-released correction. No such mapping was found in the checked branch, file histories, releases, tags, notebook or paper. Stop this audit here; do not add NbN to the frozen panel or label it a verified heldout input.
+
+The payload can remain as a quarantined candidate. If a future study deliberately uses a conditional THz interpretation, it must be labeled a conditional numerical stress case and cannot count as satisfying the verified-real-input criterion. It was not previously used for our ME method to the evidence checked here, but provenance confidence and heldout status are separate requirements.
+
+## Retained evidence and budget
+
+This directory retains the exact raw payload, parser, notebook, current/upload trees, commits, three file-history responses, branches, tags and releases. Before this note, retained evidence totaled **691,506 bytes**; the downloaded spectral payload is 575,952 bytes. Together with the prior four spectra, spectral payload totals **634,132 bytes**, below the 5 MiB cap. No transformed spectrum, solver output or experimental-accuracy claim was produced. Source API URLs are mechanically reconstructible from the filenames and repository above; the key queries were `/commits?path=nbn-a2f-ph.dat&per_page=30`, `/commits?path=nbn-a2f-ph_2.dat&per_page=30`, `/commits?path=solver.m&per_page=30`, and `/git/trees/<commit>?recursive=1` at `https://api.github.com/repos/qnngroup/proj-KE-solver`.

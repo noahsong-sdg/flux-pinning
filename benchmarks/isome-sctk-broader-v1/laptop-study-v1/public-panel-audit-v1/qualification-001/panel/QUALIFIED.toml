@@ -1,0 +1,4 @@
+scope = "No material Tc searches; synthetic arithmetic and full physical grid vectors"
+materials = ["Al", "SOC-Pb", "Nb", "V3Si"]
+accepted = true
+whole_julia_seconds = 29.477194292

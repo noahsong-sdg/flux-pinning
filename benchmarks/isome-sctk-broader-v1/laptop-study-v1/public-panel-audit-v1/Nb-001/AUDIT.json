@@ -1,0 +1,166 @@
+{
+  "material": "Nb",
+  "attempted_cases": 12,
+  "expected_cases": 12,
+  "decisions": [
+    {
+      "policy_uses_ME": true,
+      "policy_label": "escalate",
+      "AD_call_seconds": 5.542e-06,
+      "all3ME_case_seconds": 0.05685121,
+      "counterfactual_policy_case_seconds": 0.05685121,
+      "mu_AD": 0.1,
+      "screen_K": 4.2,
+      "AD": "escalate",
+      "ME": "escalate",
+      "comparison": "agreement",
+      "reference_bracket_K": [
+        16.05790619312249,
+        16.195283717588367
+      ]
+    },
+    {
+      "policy_uses_ME": true,
+      "policy_label": "escalate",
+      "AD_call_seconds": 5.542e-06,
+      "all3ME_case_seconds": 0.05685121,
+      "counterfactual_policy_case_seconds": 0.05685121,
+      "mu_AD": 0.1,
+      "screen_K": 10.0,
+      "AD": "escalate",
+      "ME": "escalate",
+      "comparison": "agreement",
+      "reference_bracket_K": [
+        16.05790619312249,
+        16.195283717588367
+      ]
+    },
+    {
+      "policy_uses_ME": true,
+      "policy_label": "escalate",
+      "AD_call_seconds": 3.917e-06,
+      "all3ME_case_seconds": 0.005645624,
+      "counterfactual_policy_case_seconds": 0.005645624,
+      "mu_AD": 0.08,
+      "screen_K": 4.2,
+      "AD": "escalate",
+      "ME": "escalate",
+      "comparison": "agreement",
+      "reference_bracket_K": [
+        17.42672965942222,
+        17.574972161250955
+      ]
+    },
+    {
+      "policy_uses_ME": true,
+      "policy_label": "escalate",
+      "AD_call_seconds": 3.917e-06,
+      "all3ME_case_seconds": 0.005645624,
+      "counterfactual_policy_case_seconds": 0.005645624,
+      "mu_AD": 0.08,
+      "screen_K": 10.0,
+      "AD": "escalate",
+      "ME": "escalate",
+      "comparison": "agreement",
+      "reference_bracket_K": [
+        17.42672965942222,
+        17.574972161250955
+      ]
+    },
+    {
+      "policy_uses_ME": true,
+      "policy_label": "escalate",
+      "AD_call_seconds": 4.708e-06,
+      "all3ME_case_seconds": 0.005609542,
+      "counterfactual_policy_case_seconds": 0.005609542,
+      "mu_AD": 0.13,
+      "screen_K": 4.2,
+      "AD": "escalate",
+      "ME": "escalate",
+      "comparison": "agreement",
+      "reference_bracket_K": [
+        14.120499208456234,
+        14.242344359823546
+      ]
+    },
+    {
+      "policy_uses_ME": true,
+      "policy_label": "escalate",
+      "AD_call_seconds": 4.708e-06,
+      "all3ME_case_seconds": 0.005609542,
+      "counterfactual_policy_case_seconds": 0.005609542,
+      "mu_AD": 0.13,
+      "screen_K": 10.0,
+      "AD": "escalate",
+      "ME": "escalate",
+      "comparison": "agreement",
+      "reference_bracket_K": [
+        14.120499208456234,
+        14.242344359823546
+      ]
+    },
+    {
+      "policy_uses_ME": true,
+      "policy_label": "escalate",
+      "AD_call_seconds": 4.75e-06,
+      "all3ME_case_seconds": 0.0072672909999999995,
+      "counterfactual_policy_case_seconds": 0.0072672909999999995,
+      "mu_AD": 0.15,
+      "screen_K": 4.2,
+      "AD": "escalate",
+      "ME": "escalate",
+      "comparison": "agreement",
+      "reference_bracket_K": [
+        12.93385341005473,
+        13.045780987641741
+      ]
+    },
+    {
+      "policy_uses_ME": true,
+      "policy_label": "escalate",
+      "AD_call_seconds": 4.75e-06,
+      "all3ME_case_seconds": 0.0072672909999999995,
+      "counterfactual_policy_case_seconds": 0.0072672909999999995,
+      "mu_AD": 0.15,
+      "screen_K": 10.0,
+      "AD": "escalate",
+      "ME": "escalate",
+      "comparison": "agreement",
+      "reference_bracket_K": [
+        12.93385341005473,
+        13.045780987641741
+      ]
+    }
+  ],
+  "matrix_benchmark": {
+    "qualified": true,
+    "mean_seconds_saved": 7.1455000000000005e-06,
+    "break_even_calls": 3.387866489398922,
+    "caveat": "two alternating repetitions; setup-inclusive whole process reported separately"
+  },
+  "common_setup": {
+    "preprocessing_seconds": 0.010755333,
+    "raw_read_seconds": 0.00031475
+  },
+  "policy_cost_scope": "counterfactual from full evaluation; add measured common setup once; missing cases make cost lower-bound only",
+  "preprocessing": {
+    "primary": {
+      "omega_log_meV": 12.273132859832726,
+      "omega_2_meV": 15.548170128850042,
+      "lambda": 1.3109697559000724
+    },
+    "unclipped": {
+      "omega_log_meV": 12.273132859832726,
+      "omega_2_meV": 15.548170128850042,
+      "lambda": 1.3109697559000724
+    },
+    "legacy_left_clipped": {
+      "omega_log_meV": 12.271970780546287,
+      "omega_2_meV": 15.547915601036753,
+      "lambda": 1.3110153816018666
+    }
+  },
+  "label_scope": "conditional on successful PROCESS qualification/source/cleanup gates",
+  "experimental_ground_truth": false,
+  "heldout": false
+}

@@ -1,0 +1,22 @@
+HTTP/1.1 200 OK
+Server: nginx
+Date: Sun, 22 Nov 2026 00:15:10 GMT
+Content-Type: application/octet-stream
+Content-Length: 10170
+Connection: keep-alive
+Set-Cookie: oc_sessionPassphrase=D4ckVxAnE8qA6JgpI3A1olHSDEu34pLFpp1IJf0CHsFB2SQjUfdaFJ9fejD2z1WmKT5dOR8nXXjh9OksN5brW3o%2BgT6qvpI5bi5%2Bj6GFaoikkhdD2qh2DOC0%2FfL56McM; path=/nextcloud; secure; HttpOnly; SameSite=Lax
+Set-Cookie: nc_sameSiteCookielax=true; path=/nextcloud; httponly;secure; expires=Fri, 31-Dec-2100 23:59:59 GMT; SameSite=lax
+Set-Cookie: nc_sameSiteCookiestrict=true; path=/nextcloud; httponly;secure; expires=Fri, 31-Dec-2100 23:59:59 GMT; SameSite=strict
+Set-Cookie: oceuitmlacbt=t1rdo7ued3a59amucb95osv3ia; path=/nextcloud; secure; HttpOnly; SameSite=Lax
+Content-Security-Policy: default-src 'none';
+Last-Modified: Wed, 12 Feb 2025 05:14:25 GMT
+ETag: "4ce9edbbe1a4b088fcbacc9ecbc7cac1"
+OC-ETag: "4ce9edbbe1a4b088fcbacc9ecbc7cac1"
+X-Request-Id: hiECnJDBqVQ7ciVui7mM
+Content-Disposition: attachment; filename*=UTF-8''pwscf.a2F.dat; filename="pwscf.a2F.dat"
+Referrer-Policy: no-referrer
+X-Content-Type-Options: nosniff
+X-Frame-Options: SAMEORIGIN
+X-Permitted-Cross-Domain-Policies: none
+X-Robots-Tag: noindex, nofollow
+

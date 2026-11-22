@@ -1,0 +1,18 @@
+AD_seconds = 4.459e-6
+points = []
+cutoff_factor = 20.0
+failure = "Unresolved dense domain n=7050 exceeds 4096"
+mu_AD = 0.15
+grid_points = 200
+raw_omega_max_meV = 39.64034865612126
+material = "Al"
+status = "unresolved"
+mu_ME = 0.2724102075689986
+AD_K = 0.4154550663423586
+wall_seconds = 0.006336083
+cutoff_meV = 792.8069731224252
+
+[moments]
+omega_log_meV = 24.761256239698387
+omega_2_meV = 27.993459919611826
+lambda = 0.42120781424172143

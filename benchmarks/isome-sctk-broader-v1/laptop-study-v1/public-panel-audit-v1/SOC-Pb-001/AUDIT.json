@@ -1,0 +1,166 @@
+{
+  "material": "SOC-Pb",
+  "attempted_cases": 12,
+  "expected_cases": 12,
+  "decisions": [
+    {
+      "policy_uses_ME": true,
+      "policy_label": "escalate",
+      "AD_call_seconds": 4.791e-06,
+      "all3ME_case_seconds": 0.055061417,
+      "counterfactual_policy_case_seconds": 0.055061417,
+      "mu_AD": 0.1,
+      "screen_K": 4.2,
+      "AD": "escalate",
+      "ME": "escalate",
+      "comparison": "agreement",
+      "reference_bracket_K": [
+        7.063793776617784,
+        7.146734603740497
+      ]
+    },
+    {
+      "policy_uses_ME": false,
+      "policy_label": "exclude",
+      "AD_call_seconds": 4.791e-06,
+      "all3ME_case_seconds": 0.055061417,
+      "counterfactual_policy_case_seconds": 4.791e-06,
+      "mu_AD": 0.1,
+      "screen_K": 10.0,
+      "AD": "exclude",
+      "ME": "exclude",
+      "comparison": "agreement",
+      "reference_bracket_K": [
+        7.063793776617784,
+        7.146734603740497
+      ]
+    },
+    {
+      "policy_uses_ME": true,
+      "policy_label": "escalate",
+      "AD_call_seconds": 1.2875e-05,
+      "all3ME_case_seconds": 0.003135001,
+      "counterfactual_policy_case_seconds": 0.003135001,
+      "mu_AD": 0.08,
+      "screen_K": 4.2,
+      "AD": "escalate",
+      "ME": "escalate",
+      "comparison": "agreement",
+      "reference_bracket_K": [
+        7.551201470980786,
+        7.639865284730071
+      ]
+    },
+    {
+      "policy_uses_ME": false,
+      "policy_label": "exclude",
+      "AD_call_seconds": 1.2875e-05,
+      "all3ME_case_seconds": 0.003135001,
+      "counterfactual_policy_case_seconds": 1.2875e-05,
+      "mu_AD": 0.08,
+      "screen_K": 10.0,
+      "AD": "exclude",
+      "ME": "exclude",
+      "comparison": "agreement",
+      "reference_bracket_K": [
+        7.551201470980786,
+        7.639865284730071
+      ]
+    },
+    {
+      "policy_uses_ME": true,
+      "policy_label": "escalate",
+      "AD_call_seconds": 6.333e-06,
+      "all3ME_case_seconds": 0.0033732910000000005,
+      "counterfactual_policy_case_seconds": 0.0033732910000000005,
+      "mu_AD": 0.13,
+      "screen_K": 4.2,
+      "AD": "escalate",
+      "ME": "escalate",
+      "comparison": "agreement",
+      "reference_bracket_K": [
+        6.358468628105504,
+        6.433127750940402
+      ]
+    },
+    {
+      "policy_uses_ME": false,
+      "policy_label": "exclude",
+      "AD_call_seconds": 6.333e-06,
+      "all3ME_case_seconds": 0.0033732910000000005,
+      "counterfactual_policy_case_seconds": 6.333e-06,
+      "mu_AD": 0.13,
+      "screen_K": 10.0,
+      "AD": "exclude",
+      "ME": "exclude",
+      "comparison": "agreement",
+      "reference_bracket_K": [
+        6.358468628105504,
+        6.433127750940402
+      ]
+    },
+    {
+      "policy_uses_ME": true,
+      "policy_label": "escalate",
+      "AD_call_seconds": 4.333e-06,
+      "all3ME_case_seconds": 0.0038691669999999997,
+      "counterfactual_policy_case_seconds": 0.0038691669999999997,
+      "mu_AD": 0.15,
+      "screen_K": 4.2,
+      "AD": "escalate",
+      "ME": "escalate",
+      "comparison": "agreement",
+      "reference_bracket_K": [
+        5.9032942365042285,
+        5.972608845934808
+      ]
+    },
+    {
+      "policy_uses_ME": false,
+      "policy_label": "exclude",
+      "AD_call_seconds": 4.333e-06,
+      "all3ME_case_seconds": 0.0038691669999999997,
+      "counterfactual_policy_case_seconds": 4.333e-06,
+      "mu_AD": 0.15,
+      "screen_K": 10.0,
+      "AD": "exclude",
+      "ME": "exclude",
+      "comparison": "agreement",
+      "reference_bracket_K": [
+        5.9032942365042285,
+        5.972608845934808
+      ]
+    }
+  ],
+  "matrix_benchmark": {
+    "qualified": true,
+    "mean_seconds_saved": 3.5829999999999994e-06,
+    "break_even_calls": 5.27937482556517,
+    "caveat": "two alternating repetitions; setup-inclusive whole process reported separately"
+  },
+  "common_setup": {
+    "preprocessing_seconds": 0.01136475,
+    "raw_read_seconds": 0.000182583
+  },
+  "policy_cost_scope": "counterfactual from full evaluation; add measured common setup once; missing cases make cost lower-bound only",
+  "preprocessing": {
+    "primary": {
+      "omega_log_meV": 4.990561225557485,
+      "omega_2_meV": 5.323093707091296,
+      "lambda": 1.4615638233369521
+    },
+    "unclipped": {
+      "omega_log_meV": 4.990578001087438,
+      "omega_2_meV": 5.3231022467136935,
+      "lambda": 1.4615583236852603
+    },
+    "legacy_left_clipped": {
+      "omega_log_meV": 4.99054188924996,
+      "omega_2_meV": 5.323083702298719,
+      "lambda": 1.4615842740600207
+    }
+  },
+  "label_scope": "conditional on successful PROCESS qualification/source/cleanup gates",
+  "experimental_ground_truth": false,
+  "heldout": false
+}

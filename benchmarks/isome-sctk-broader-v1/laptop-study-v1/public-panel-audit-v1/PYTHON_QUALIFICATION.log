@@ -1,0 +1,27 @@
+test_cancel_stops_owned_worker (test_panel.Tests.test_cancel_stops_owned_worker) ... ok
+test_failed_worker_is_not_success (test_panel.Tests.test_failed_worker_is_not_success) ... ok
+test_frozen_indifference_and_control_failures (test_panel.Tests.test_frozen_indifference_and_control_failures) ... ok
+test_missing_stale_qualification_refused (test_panel.Tests.test_missing_stale_qualification_refused) ... ok
+test_raw_hashes_and_math_copy (test_panel.Tests.test_raw_hashes_and_math_copy) ... ok
+test_real_tiny_worker_exit_cleanup (test_panel.Tests.test_real_tiny_worker_exit_cleanup) ... ok
+test_stale_source_refused (test_panel.Tests.test_stale_source_refused) ... ERROR
+
+======================================================================
+ERROR: test_stale_source_refused (test_panel.Tests.test_stale_source_refused)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/public-panel-audit-v1/test_panel.py", line 45, in test_stale_source_refused
+    with self.assertRaises(ValueError):run.verify()
+                                       ~~~~~~~~~~^^
+  File "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/public-panel-audit-v1/run.py", line 23, in verify
+    if not all(reader.sha(path)==digest for path,digest in pins.items()):raise ValueError('Changed source/input/runtime pins')
+           ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/public-panel-audit-v1/run.py", line 23, in <genexpr>
+    if not all(reader.sha(path)==digest for path,digest in pins.items()):raise ValueError('Changed source/input/runtime pins')
+               ^^^^^^^^^^
+AttributeError: module 'public_saved_reader' has no attribute 'sha'
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.323s
+
+FAILED (errors=1)

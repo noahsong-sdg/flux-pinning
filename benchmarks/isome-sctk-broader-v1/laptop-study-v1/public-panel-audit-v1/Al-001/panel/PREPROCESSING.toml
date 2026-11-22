@@ -1,0 +1,14 @@
+[primary]
+omega_log_meV = 24.761256239698387
+omega_2_meV = 27.993459919611826
+lambda = 0.42120781424172143
+
+[unclipped]
+omega_log_meV = 24.761256239698387
+omega_2_meV = 27.993459919611826
+lambda = 0.42120781424172143
+
+[legacy_left_clipped]
+omega_log_meV = 24.76101135994754
+omega_2_meV = 27.99339463277747
+lambda = 0.4212105398388875

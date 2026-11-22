@@ -1,0 +1,42 @@
+maximum_two_cache_matrix_bytes = 3254416
+coupling_setup_seconds = 0.000225542
+warmup_seconds = 0.001686
+material = "Al"
+mu_ME = 0.12991374533933858
+cache_setup_seconds = 0.001262292
+cutoff_meV = 396.4034865612126
+gap_rule = ".05*w0*sin(.7*i)/(i+1)"
+mu_AD = 0.1
+grid_points = 200
+temperature_K = 1.6255639731554956
+bitwise_equal = true
+n = 451
+
+[[repetitions]]
+native_seconds = 0.001087125
+cache_seconds = 0.000172583
+repetition = 1
+
+    [repetitions.vectors.cache]
+    sha256 = "a8adeb96007dbdb3eb51a73d1f2b6cf4a130ebde2e8bbccd58cdffdafa510b45"
+    bytes = 7216
+    file = "cache-1.bin"
+
+    [repetitions.vectors.native]
+    sha256 = "a8adeb96007dbdb3eb51a73d1f2b6cf4a130ebde2e8bbccd58cdffdafa510b45"
+    bytes = 7216
+    file = "native-1.bin"
+[[repetitions]]
+native_seconds = 0.000772541
+cache_seconds = 0.000114458
+repetition = 2
+
+    [repetitions.vectors.cache]
+    sha256 = "a8adeb96007dbdb3eb51a73d1f2b6cf4a130ebde2e8bbccd58cdffdafa510b45"
+    bytes = 7216
+    file = "cache-2.bin"
+
+    [repetitions.vectors.native]
+    sha256 = "a8adeb96007dbdb3eb51a73d1f2b6cf4a130ebde2e8bbccd58cdffdafa510b45"
+    bytes = 7216
+    file = "native-2.bin"

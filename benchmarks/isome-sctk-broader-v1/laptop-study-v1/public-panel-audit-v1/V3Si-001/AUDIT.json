@@ -1,0 +1,142 @@
+{
+  "material": "V3Si",
+  "attempted_cases": 12,
+  "expected_cases": 12,
+  "decisions": [
+    {
+      "policy_uses_ME": true,
+      "policy_label": "unresolved",
+      "AD_call_seconds": 4.583e-06,
+      "all3ME_case_seconds": 0.060823791,
+      "counterfactual_policy_case_seconds": 0.060823791,
+      "mu_AD": 0.1,
+      "screen_K": 4.2,
+      "AD": "escalate",
+      "ME": "unresolved",
+      "comparison": "boundary_or_unresolved",
+      "reference_bracket_K": null
+    },
+    {
+      "policy_uses_ME": true,
+      "policy_label": "unresolved",
+      "AD_call_seconds": 4.583e-06,
+      "all3ME_case_seconds": 0.060823791,
+      "counterfactual_policy_case_seconds": 0.060823791,
+      "mu_AD": 0.1,
+      "screen_K": 10.0,
+      "AD": "escalate",
+      "ME": "unresolved",
+      "comparison": "boundary_or_unresolved",
+      "reference_bracket_K": null
+    },
+    {
+      "policy_uses_ME": true,
+      "policy_label": "unresolved",
+      "AD_call_seconds": 8.708e-06,
+      "all3ME_case_seconds": 0.012251917000000001,
+      "counterfactual_policy_case_seconds": 0.012251917000000001,
+      "mu_AD": 0.08,
+      "screen_K": 4.2,
+      "AD": "escalate",
+      "ME": "unresolved",
+      "comparison": "boundary_or_unresolved",
+      "reference_bracket_K": null
+    },
+    {
+      "policy_uses_ME": true,
+      "policy_label": "unresolved",
+      "AD_call_seconds": 8.708e-06,
+      "all3ME_case_seconds": 0.012251917000000001,
+      "counterfactual_policy_case_seconds": 0.012251917000000001,
+      "mu_AD": 0.08,
+      "screen_K": 10.0,
+      "AD": "escalate",
+      "ME": "unresolved",
+      "comparison": "boundary_or_unresolved",
+      "reference_bracket_K": null
+    },
+    {
+      "policy_uses_ME": true,
+      "policy_label": "unresolved",
+      "AD_call_seconds": 4.333e-06,
+      "all3ME_case_seconds": 0.009515415999999999,
+      "counterfactual_policy_case_seconds": 0.009515415999999999,
+      "mu_AD": 0.13,
+      "screen_K": 4.2,
+      "AD": "escalate",
+      "ME": "unresolved",
+      "comparison": "boundary_or_unresolved",
+      "reference_bracket_K": null
+    },
+    {
+      "policy_uses_ME": true,
+      "policy_label": "unresolved",
+      "AD_call_seconds": 4.333e-06,
+      "all3ME_case_seconds": 0.009515415999999999,
+      "counterfactual_policy_case_seconds": 0.009515415999999999,
+      "mu_AD": 0.13,
+      "screen_K": 10.0,
+      "AD": "escalate",
+      "ME": "unresolved",
+      "comparison": "boundary_or_unresolved",
+      "reference_bracket_K": null
+    },
+    {
+      "policy_uses_ME": true,
+      "policy_label": "unresolved",
+      "AD_call_seconds": 4.5e-06,
+      "all3ME_case_seconds": 0.006623376,
+      "counterfactual_policy_case_seconds": 0.006623376,
+      "mu_AD": 0.15,
+      "screen_K": 4.2,
+      "AD": "escalate",
+      "ME": "unresolved",
+      "comparison": "boundary_or_unresolved",
+      "reference_bracket_K": null
+    },
+    {
+      "policy_uses_ME": true,
+      "policy_label": "unresolved",
+      "AD_call_seconds": 4.5e-06,
+      "all3ME_case_seconds": 0.006623376,
+      "counterfactual_policy_case_seconds": 0.006623376,
+      "mu_AD": 0.15,
+      "screen_K": 10.0,
+      "AD": "escalate",
+      "ME": "unresolved",
+      "comparison": "boundary_or_unresolved",
+      "reference_bracket_K": null
+    }
+  ],
+  "matrix_benchmark": {
+    "qualified": true,
+    "mean_seconds_saved": 4.5205e-06,
+    "break_even_calls": 4.175423072668953,
+    "caveat": "two alternating repetitions; setup-inclusive whole process reported separately"
+  },
+  "common_setup": {
+    "preprocessing_seconds": 0.011280875,
+    "raw_read_seconds": 0.0003815
+  },
+  "policy_cost_scope": "counterfactual from full evaluation; add measured common setup once; missing cases make cost lower-bound only",
+  "preprocessing": {
+    "primary": {
+      "omega_log_meV": 13.083099687787696,
+      "omega_2_meV": 17.508148188529937,
+      "lambda": 3.437834206003954
+    },
+    "unclipped": {
+      "omega_log_meV": 13.083099687787696,
+      "omega_2_meV": 17.508148188529937,
+      "lambda": 3.437834206003954
+    },
+    "legacy_left_clipped": {
+      "omega_log_meV": 6.699161326965654,
+      "omega_2_meV": 16.621774161375388,
+      "lambda": 3.814272170646474
+    }
+  },
+  "label_scope": "conditional on successful PROCESS qualification/source/cleanup gates",
+  "experimental_ground_truth": false,
+  "heldout": false
+}

@@ -1,0 +1,636 @@
+[
+  {
+    "material": "Al",
+    "attempted_cases": 12,
+    "expected_cases": 12,
+    "decisions": [
+      {
+        "policy_uses_ME": false,
+        "policy_label": "exclude",
+        "AD_call_seconds": 4.333e-06,
+        "all3ME_case_seconds": 0.910852209,
+        "counterfactual_policy_case_seconds": 4.333e-06,
+        "mu_AD": 0.1,
+        "screen_K": 4.2,
+        "AD": "exclude",
+        "ME": "exclude",
+        "comparison": "agreement",
+        "reference_bracket_K": [
+          1.5366659433735546,
+          1.6128642546152183
+        ]
+      },
+      {
+        "policy_uses_ME": false,
+        "policy_label": "exclude",
+        "AD_call_seconds": 4.333e-06,
+        "all3ME_case_seconds": 0.910852209,
+        "counterfactual_policy_case_seconds": 4.333e-06,
+        "mu_AD": 0.1,
+        "screen_K": 10.0,
+        "AD": "exclude",
+        "ME": "exclude",
+        "comparison": "agreement",
+        "reference_bracket_K": [
+          1.5366659433735546,
+          1.6128642546152183
+        ]
+      },
+      {
+        "policy_uses_ME": false,
+        "policy_label": "exclude",
+        "AD_call_seconds": 5.041e-06,
+        "all3ME_case_seconds": 0.31522504100000004,
+        "counterfactual_policy_case_seconds": 5.041e-06,
+        "mu_AD": 0.08,
+        "screen_K": 4.2,
+        "AD": "exclude",
+        "ME": "exclude",
+        "comparison": "agreement",
+        "reference_bracket_K": [
+          2.311499624874208,
+          2.33988127554458
+        ]
+      },
+      {
+        "policy_uses_ME": false,
+        "policy_label": "exclude",
+        "AD_call_seconds": 5.041e-06,
+        "all3ME_case_seconds": 0.31522504100000004,
+        "counterfactual_policy_case_seconds": 5.041e-06,
+        "mu_AD": 0.08,
+        "screen_K": 10.0,
+        "AD": "exclude",
+        "ME": "exclude",
+        "comparison": "agreement",
+        "reference_bracket_K": [
+          2.311499624874208,
+          2.33988127554458
+        ]
+      },
+      {
+        "policy_uses_ME": false,
+        "policy_label": "exclude",
+        "AD_call_seconds": 4.125e-06,
+        "all3ME_case_seconds": 7.278816917,
+        "counterfactual_policy_case_seconds": 4.125e-06,
+        "mu_AD": 0.13,
+        "screen_K": 4.2,
+        "AD": "exclude",
+        "ME": "exclude",
+        "comparison": "agreement",
+        "reference_bracket_K": [
+          0.752398618769649,
+          0.8252113883280021
+        ]
+      },
+      {
+        "policy_uses_ME": false,
+        "policy_label": "exclude",
+        "AD_call_seconds": 4.125e-06,
+        "all3ME_case_seconds": 7.278816917,
+        "counterfactual_policy_case_seconds": 4.125e-06,
+        "mu_AD": 0.13,
+        "screen_K": 10.0,
+        "AD": "exclude",
+        "ME": "exclude",
+        "comparison": "agreement",
+        "reference_bracket_K": [
+          0.752398618769649,
+          0.8252113883280021
+        ]
+      },
+      {
+        "policy_uses_ME": false,
+        "policy_label": "exclude",
+        "AD_call_seconds": 4.417e-06,
+        "all3ME_case_seconds": 8.908517917000001,
+        "counterfactual_policy_case_seconds": 4.417e-06,
+        "mu_AD": 0.15,
+        "screen_K": 4.2,
+        "AD": "exclude",
+        "ME": "unresolved",
+        "comparison": "boundary_or_unresolved",
+        "reference_bracket_K": null
+      },
+      {
+        "policy_uses_ME": false,
+        "policy_label": "exclude",
+        "AD_call_seconds": 4.417e-06,
+        "all3ME_case_seconds": 8.908517917000001,
+        "counterfactual_policy_case_seconds": 4.417e-06,
+        "mu_AD": 0.15,
+        "screen_K": 10.0,
+        "AD": "exclude",
+        "ME": "unresolved",
+        "comparison": "boundary_or_unresolved",
+        "reference_bracket_K": null
+      }
+    ],
+    "matrix_benchmark": {
+      "qualified": true,
+      "mean_seconds_saved": 0.0009026875,
+      "break_even_calls": 1.3969862216990931,
+      "caveat": "two alternating repetitions; setup-inclusive whole process reported separately"
+    },
+    "common_setup": {
+      "preprocessing_seconds": 0.010287375,
+      "raw_read_seconds": 0.000156834
+    },
+    "policy_cost_scope": "counterfactual from full evaluation; add measured common setup once; missing cases make cost lower-bound only",
+    "preprocessing": {
+      "primary": {
+        "omega_log_meV": 24.761256239698387,
+        "omega_2_meV": 27.993459919611826,
+        "lambda": 0.42120781424172143
+      },
+      "unclipped": {
+        "omega_log_meV": 24.761256239698387,
+        "omega_2_meV": 27.993459919611826,
+        "lambda": 0.42120781424172143
+      },
+      "legacy_left_clipped": {
+        "omega_log_meV": 24.76101135994754,
+        "omega_2_meV": 27.99339463277747,
+        "lambda": 0.4212105398388875
+      }
+    },
+    "label_scope": "conditional on successful PROCESS qualification/source/cleanup gates",
+    "experimental_ground_truth": false,
+    "heldout": false
+  },
+  {
+    "material": "SOC-Pb",
+    "attempted_cases": 12,
+    "expected_cases": 12,
+    "decisions": [
+      {
+        "policy_uses_ME": true,
+        "policy_label": "escalate",
+        "AD_call_seconds": 4.791e-06,
+        "all3ME_case_seconds": 0.055061417,
+        "counterfactual_policy_case_seconds": 0.055061417,
+        "mu_AD": 0.1,
+        "screen_K": 4.2,
+        "AD": "escalate",
+        "ME": "escalate",
+        "comparison": "agreement",
+        "reference_bracket_K": [
+          7.063793776617784,
+          7.146734603740497
+        ]
+      },
+      {
+        "policy_uses_ME": false,
+        "policy_label": "exclude",
+        "AD_call_seconds": 4.791e-06,
+        "all3ME_case_seconds": 0.055061417,
+        "counterfactual_policy_case_seconds": 4.791e-06,
+        "mu_AD": 0.1,
+        "screen_K": 10.0,
+        "AD": "exclude",
+        "ME": "exclude",
+        "comparison": "agreement",
+        "reference_bracket_K": [
+          7.063793776617784,
+          7.146734603740497
+        ]
+      },
+      {
+        "policy_uses_ME": true,
+        "policy_label": "escalate",
+        "AD_call_seconds": 1.2875e-05,
+        "all3ME_case_seconds": 0.003135001,
+        "counterfactual_policy_case_seconds": 0.003135001,
+        "mu_AD": 0.08,
+        "screen_K": 4.2,
+        "AD": "escalate",
+        "ME": "escalate",
+        "comparison": "agreement",
+        "reference_bracket_K": [
+          7.551201470980786,
+          7.639865284730071
+        ]
+      },
+      {
+        "policy_uses_ME": false,
+        "policy_label": "exclude",
+        "AD_call_seconds": 1.2875e-05,
+        "all3ME_case_seconds": 0.003135001,
+        "counterfactual_policy_case_seconds": 1.2875e-05,
+        "mu_AD": 0.08,
+        "screen_K": 10.0,
+        "AD": "exclude",
+        "ME": "exclude",
+        "comparison": "agreement",
+        "reference_bracket_K": [
+          7.551201470980786,
+          7.639865284730071
+        ]
+      },
+      {
+        "policy_uses_ME": true,
+        "policy_label": "escalate",
+        "AD_call_seconds": 6.333e-06,
+        "all3ME_case_seconds": 0.0033732910000000005,
+        "counterfactual_policy_case_seconds": 0.0033732910000000005,
+        "mu_AD": 0.13,
+        "screen_K": 4.2,
+        "AD": "escalate",
+        "ME": "escalate",
+        "comparison": "agreement",
+        "reference_bracket_K": [
+          6.358468628105504,
+          6.433127750940402
+        ]
+      },
+      {
+        "policy_uses_ME": false,
+        "policy_label": "exclude",
+        "AD_call_seconds": 6.333e-06,
+        "all3ME_case_seconds": 0.0033732910000000005,
+        "counterfactual_policy_case_seconds": 6.333e-06,
+        "mu_AD": 0.13,
+        "screen_K": 10.0,
+        "AD": "exclude",
+        "ME": "exclude",
+        "comparison": "agreement",
+        "reference_bracket_K": [
+          6.358468628105504,
+          6.433127750940402
+        ]
+      },
+      {
+        "policy_uses_ME": true,
+        "policy_label": "escalate",
+        "AD_call_seconds": 4.333e-06,
+        "all3ME_case_seconds": 0.0038691669999999997,
+        "counterfactual_policy_case_seconds": 0.0038691669999999997,
+        "mu_AD": 0.15,
+        "screen_K": 4.2,
+        "AD": "escalate",
+        "ME": "escalate",
+        "comparison": "agreement",
+        "reference_bracket_K": [
+          5.9032942365042285,
+          5.972608845934808
+        ]
+      },
+      {
+        "policy_uses_ME": false,
+        "policy_label": "exclude",
+        "AD_call_seconds": 4.333e-06,
+        "all3ME_case_seconds": 0.0038691669999999997,
+        "counterfactual_policy_case_seconds": 4.333e-06,
+        "mu_AD": 0.15,
+        "screen_K": 10.0,
+        "AD": "exclude",
+        "ME": "exclude",
+        "comparison": "agreement",
+        "reference_bracket_K": [
+          5.9032942365042285,
+          5.972608845934808
+        ]
+      }
+    ],
+    "matrix_benchmark": {
+      "qualified": true,
+      "mean_seconds_saved": 3.5829999999999994e-06,
+      "break_even_calls": 5.27937482556517,
+      "caveat": "two alternating repetitions; setup-inclusive whole process reported separately"
+    },
+    "common_setup": {
+      "preprocessing_seconds": 0.01136475,
+      "raw_read_seconds": 0.000182583
+    },
+    "policy_cost_scope": "counterfactual from full evaluation; add measured common setup once; missing cases make cost lower-bound only",
+    "preprocessing": {
+      "primary": {
+        "omega_log_meV": 4.990561225557485,
+        "omega_2_meV": 5.323093707091296,
+        "lambda": 1.4615638233369521
+      },
+      "unclipped": {
+        "omega_log_meV": 4.990578001087438,
+        "omega_2_meV": 5.3231022467136935,
+        "lambda": 1.4615583236852603
+      },
+      "legacy_left_clipped": {
+        "omega_log_meV": 4.99054188924996,
+        "omega_2_meV": 5.323083702298719,
+        "lambda": 1.4615842740600207
+      }
+    },
+    "label_scope": "conditional on successful PROCESS qualification/source/cleanup gates",
+    "experimental_ground_truth": false,
+    "heldout": false
+  },
+  {
+    "material": "Nb",
+    "attempted_cases": 12,
+    "expected_cases": 12,
+    "decisions": [
+      {
+        "policy_uses_ME": true,
+        "policy_label": "escalate",
+        "AD_call_seconds": 5.542e-06,
+        "all3ME_case_seconds": 0.05685121,
+        "counterfactual_policy_case_seconds": 0.05685121,
+        "mu_AD": 0.1,
+        "screen_K": 4.2,
+        "AD": "escalate",
+        "ME": "escalate",
+        "comparison": "agreement",
+        "reference_bracket_K": [
+          16.05790619312249,
+          16.195283717588367
+        ]
+      },
+      {
+        "policy_uses_ME": true,
+        "policy_label": "escalate",
+        "AD_call_seconds": 5.542e-06,
+        "all3ME_case_seconds": 0.05685121,
+        "counterfactual_policy_case_seconds": 0.05685121,
+        "mu_AD": 0.1,
+        "screen_K": 10.0,
+        "AD": "escalate",
+        "ME": "escalate",
+        "comparison": "agreement",
+        "reference_bracket_K": [
+          16.05790619312249,
+          16.195283717588367
+        ]
+      },
+      {
+        "policy_uses_ME": true,
+        "policy_label": "escalate",
+        "AD_call_seconds": 3.917e-06,
+        "all3ME_case_seconds": 0.005645624,
+        "counterfactual_policy_case_seconds": 0.005645624,
+        "mu_AD": 0.08,
+        "screen_K": 4.2,
+        "AD": "escalate",
+        "ME": "escalate",
+        "comparison": "agreement",
+        "reference_bracket_K": [
+          17.42672965942222,
+          17.574972161250955
+        ]
+      },
+      {
+        "policy_uses_ME": true,
+        "policy_label": "escalate",
+        "AD_call_seconds": 3.917e-06,
+        "all3ME_case_seconds": 0.005645624,
+        "counterfactual_policy_case_seconds": 0.005645624,
+        "mu_AD": 0.08,
+        "screen_K": 10.0,
+        "AD": "escalate",
+        "ME": "escalate",
+        "comparison": "agreement",
+        "reference_bracket_K": [
+          17.42672965942222,
+          17.574972161250955
+        ]
+      },
+      {
+        "policy_uses_ME": true,
+        "policy_label": "escalate",
+        "AD_call_seconds": 4.708e-06,
+        "all3ME_case_seconds": 0.005609542,
+        "counterfactual_policy_case_seconds": 0.005609542,
+        "mu_AD": 0.13,
+        "screen_K": 4.2,
+        "AD": "escalate",
+        "ME": "escalate",
+        "comparison": "agreement",
+        "reference_bracket_K": [
+          14.120499208456234,
+          14.242344359823546
+        ]
+      },
+      {
+        "policy_uses_ME": true,
+        "policy_label": "escalate",
+        "AD_call_seconds": 4.708e-06,
+        "all3ME_case_seconds": 0.005609542,
+        "counterfactual_policy_case_seconds": 0.005609542,
+        "mu_AD": 0.13,
+        "screen_K": 10.0,
+        "AD": "escalate",
+        "ME": "escalate",
+        "comparison": "agreement",
+        "reference_bracket_K": [
+          14.120499208456234,
+          14.242344359823546
+        ]
+      },
+      {
+        "policy_uses_ME": true,
+        "policy_label": "escalate",
+        "AD_call_seconds": 4.75e-06,
+        "all3ME_case_seconds": 0.0072672909999999995,
+        "counterfactual_policy_case_seconds": 0.0072672909999999995,
+        "mu_AD": 0.15,
+        "screen_K": 4.2,
+        "AD": "escalate",
+        "ME": "escalate",
+        "comparison": "agreement",
+        "reference_bracket_K": [
+          12.93385341005473,
+          13.045780987641741
+        ]
+      },
+      {
+        "policy_uses_ME": true,
+        "policy_label": "escalate",
+        "AD_call_seconds": 4.75e-06,
+        "all3ME_case_seconds": 0.0072672909999999995,
+        "counterfactual_policy_case_seconds": 0.0072672909999999995,
+        "mu_AD": 0.15,
+        "screen_K": 10.0,
+        "AD": "escalate",
+        "ME": "escalate",
+        "comparison": "agreement",
+        "reference_bracket_K": [
+          12.93385341005473,
+          13.045780987641741
+        ]
+      }
+    ],
+    "matrix_benchmark": {
+      "qualified": true,
+      "mean_seconds_saved": 7.1455000000000005e-06,
+      "break_even_calls": 3.387866489398922,
+      "caveat": "two alternating repetitions; setup-inclusive whole process reported separately"
+    },
+    "common_setup": {
+      "preprocessing_seconds": 0.010755333,
+      "raw_read_seconds": 0.00031475
+    },
+    "policy_cost_scope": "counterfactual from full evaluation; add measured common setup once; missing cases make cost lower-bound only",
+    "preprocessing": {
+      "primary": {
+        "omega_log_meV": 12.273132859832726,
+        "omega_2_meV": 15.548170128850042,
+        "lambda": 1.3109697559000724
+      },
+      "unclipped": {
+        "omega_log_meV": 12.273132859832726,
+        "omega_2_meV": 15.548170128850042,
+        "lambda": 1.3109697559000724
+      },
+      "legacy_left_clipped": {
+        "omega_log_meV": 12.271970780546287,
+        "omega_2_meV": 15.547915601036753,
+        "lambda": 1.3110153816018666
+      }
+    },
+    "label_scope": "conditional on successful PROCESS qualification/source/cleanup gates",
+    "experimental_ground_truth": false,
+    "heldout": false
+  },
+  {
+    "material": "V3Si",
+    "attempted_cases": 12,
+    "expected_cases": 12,
+    "decisions": [
+      {
+        "policy_uses_ME": true,
+        "policy_label": "unresolved",
+        "AD_call_seconds": 4.583e-06,
+        "all3ME_case_seconds": 0.060823791,
+        "counterfactual_policy_case_seconds": 0.060823791,
+        "mu_AD": 0.1,
+        "screen_K": 4.2,
+        "AD": "escalate",
+        "ME": "unresolved",
+        "comparison": "boundary_or_unresolved",
+        "reference_bracket_K": null
+      },
+      {
+        "policy_uses_ME": true,
+        "policy_label": "unresolved",
+        "AD_call_seconds": 4.583e-06,
+        "all3ME_case_seconds": 0.060823791,
+        "counterfactual_policy_case_seconds": 0.060823791,
+        "mu_AD": 0.1,
+        "screen_K": 10.0,
+        "AD": "escalate",
+        "ME": "unresolved",
+        "comparison": "boundary_or_unresolved",
+        "reference_bracket_K": null
+      },
+      {
+        "policy_uses_ME": true,
+        "policy_label": "unresolved",
+        "AD_call_seconds": 8.708e-06,
+        "all3ME_case_seconds": 0.012251917000000001,
+        "counterfactual_policy_case_seconds": 0.012251917000000001,
+        "mu_AD": 0.08,
+        "screen_K": 4.2,
+        "AD": "escalate",
+        "ME": "unresolved",
+        "comparison": "boundary_or_unresolved",
+        "reference_bracket_K": null
+      },
+      {
+        "policy_uses_ME": true,
+        "policy_label": "unresolved",
+        "AD_call_seconds": 8.708e-06,
+        "all3ME_case_seconds": 0.012251917000000001,
+        "counterfactual_policy_case_seconds": 0.012251917000000001,
+        "mu_AD": 0.08,
+        "screen_K": 10.0,
+        "AD": "escalate",
+        "ME": "unresolved",
+        "comparison": "boundary_or_unresolved",
+        "reference_bracket_K": null
+      },
+      {
+        "policy_uses_ME": true,
+        "policy_label": "unresolved",
+        "AD_call_seconds": 4.333e-06,
+        "all3ME_case_seconds": 0.009515415999999999,
+        "counterfactual_policy_case_seconds": 0.009515415999999999,
+        "mu_AD": 0.13,
+        "screen_K": 4.2,
+        "AD": "escalate",
+        "ME": "unresolved",
+        "comparison": "boundary_or_unresolved",
+        "reference_bracket_K": null
+      },
+      {
+        "policy_uses_ME": true,
+        "policy_label": "unresolved",
+        "AD_call_seconds": 4.333e-06,
+        "all3ME_case_seconds": 0.009515415999999999,
+        "counterfactual_policy_case_seconds": 0.009515415999999999,
+        "mu_AD": 0.13,
+        "screen_K": 10.0,
+        "AD": "escalate",
+        "ME": "unresolved",
+        "comparison": "boundary_or_unresolved",
+        "reference_bracket_K": null
+      },
+      {
+        "policy_uses_ME": true,
+        "policy_label": "unresolved",
+        "AD_call_seconds": 4.5e-06,
+        "all3ME_case_seconds": 0.006623376,
+        "counterfactual_policy_case_seconds": 0.006623376,
+        "mu_AD": 0.15,
+        "screen_K": 4.2,
+        "AD": "escalate",
+        "ME": "unresolved",
+        "comparison": "boundary_or_unresolved",
+        "reference_bracket_K": null
+      },
+      {
+        "policy_uses_ME": true,
+        "policy_label": "unresolved",
+        "AD_call_seconds": 4.5e-06,
+        "all3ME_case_seconds": 0.006623376,
+        "counterfactual_policy_case_seconds": 0.006623376,
+        "mu_AD": 0.15,
+        "screen_K": 10.0,
+        "AD": "escalate",
+        "ME": "unresolved",
+        "comparison": "boundary_or_unresolved",
+        "reference_bracket_K": null
+      }
+    ],
+    "matrix_benchmark": {
+      "qualified": true,
+      "mean_seconds_saved": 4.5205e-06,
+      "break_even_calls": 4.175423072668953,
+      "caveat": "two alternating repetitions; setup-inclusive whole process reported separately"
+    },
+    "common_setup": {
+      "preprocessing_seconds": 0.011280875,
+      "raw_read_seconds": 0.0003815
+    },
+    "policy_cost_scope": "counterfactual from full evaluation; add measured common setup once; missing cases make cost lower-bound only",
+    "preprocessing": {
+      "primary": {
+        "omega_log_meV": 13.083099687787696,
+        "omega_2_meV": 17.508148188529937,
+        "lambda": 3.437834206003954
+      },
+      "unclipped": {
+        "omega_log_meV": 13.083099687787696,
+        "omega_2_meV": 17.508148188529937,
+        "lambda": 3.437834206003954
+      },
+      "legacy_left_clipped": {
+        "omega_log_meV": 6.699161326965654,
+        "omega_2_meV": 16.621774161375388,
+        "lambda": 3.814272170646474
+      }
+    },
+    "label_scope": "conditional on successful PROCESS qualification/source/cleanup gates",
+    "experimental_ground_truth": false,
+    "heldout": false
+  }
+]

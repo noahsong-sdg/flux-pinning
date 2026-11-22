@@ -1,0 +1,66 @@
+AD_seconds = 1.1791e-5
+cutoff_factor = 10.0
+mu_AD = 0.15
+grid_points = 400
+raw_omega_max_meV = 39.64034865612126
+material = "Al"
+status = "resolved_numerical_candidate"
+mu_ME = 0.22914328779570534
+AD_K = 0.4154346167430555
+bracket_K = [0.4413992802894965, 0.48034627560915794]
+wall_seconds = 4.278813792
+cutoff_meV = 396.4034865612126
+
+[[points]]
+last_frequency_meV = 396.50271242819224
+temperature_K = 0.20771730837152774
+eigenvalue = 1.1148158749374744
+normal_Z_min = 1.0206663762120063
+eigenpair_residual = 5.893023605281001e-15
+wall_seconds = 2.959806541
+n = 3526
+[[points]]
+last_frequency_meV = 396.5589459712965
+temperature_K = 0.830869233486111
+eigenvalue = 0.9110480926326904
+normal_Z_min = 1.020753148836994
+eigenpair_residual = 2.8734913143996838e-15
+wall_seconds = 0.044291792
+n = 882
+[[points]]
+last_frequency_meV = 396.5870627428487
+temperature_K = 0.5192932709288194
+eigenvalue = 0.9805111290809833
+normal_Z_min = 1.020707050485018
+eigenpair_residual = 3.0445098416228224e-15
+wall_seconds = 0.172141375
+n = 1411
+[[points]]
+last_frequency_meV = 396.4886540424162
+temperature_K = 0.3635052896501736
+eigenvalue = 1.032936247330373
+normal_Z_min = 1.0206894279607672
+eigenpair_residual = 3.2494484622853027e-15
+wall_seconds = 0.521937583
+n = 2015
+[[points]]
+last_frequency_meV = 396.6081503215128
+temperature_K = 0.4413992802894965
+eigenvalue = 1.004441150446964
+normal_Z_min = 1.0206948486824234
+eigenpair_residual = 2.724107234847787e-15
+wall_seconds = 0.271166125
+n = 1660
+[[points]]
+last_frequency_meV = 396.4921686388603
+temperature_K = 0.48034627560915794
+eigenvalue = 0.9919715485756581
+normal_Z_min = 1.0207060390469735
+eigenpair_residual = 2.6989121172236896e-15
+wall_seconds = 0.308275292
+n = 1525
+
+[moments]
+omega_log_meV = 24.76084582173005
+omega_2_meV = 27.993474050031196
+lambda = 0.4212062109921263

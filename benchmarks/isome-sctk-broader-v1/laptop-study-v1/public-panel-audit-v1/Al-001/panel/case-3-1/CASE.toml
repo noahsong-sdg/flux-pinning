@@ -1,0 +1,74 @@
+AD_seconds = 4.125e-6
+cutoff_factor = 10.0
+mu_AD = 0.13
+grid_points = 200
+raw_omega_max_meV = 39.64034865612126
+material = "Al"
+status = "resolved_numerical_candidate"
+mu_ME = 0.1855383058355072
+AD_K = 0.7766695419557668
+bracket_K = [0.7888050035488255, 0.8252113883280021]
+wall_seconds = 0.658351667
+cutoff_meV = 396.4034865612126
+
+[[points]]
+last_frequency_meV = 396.44739861764566
+temperature_K = 0.3883347709778834
+eigenvalue = 1.1204672862240528
+normal_Z_min = 1.0206951551762153
+eigenpair_residual = 2.7910281228806036e-15
+wall_seconds = 0.379656
+n = 1886
+[[points]]
+last_frequency_meV = 396.5525291927232
+temperature_K = 1.5533390839115335
+eigenvalue = 0.8850432673595473
+normal_Z_min = 1.0208573757219945
+eigenpair_residual = 1.0883166126863413e-15
+wall_seconds = 0.008224875
+n = 472
+[[points]]
+last_frequency_meV = 396.605094480262
+temperature_K = 0.9708369274447084
+eigenvalue = 0.9649837936753064
+normal_Z_min = 1.0207711827982822
+eigenpair_residual = 1.6923936968966902e-15
+wall_seconds = 0.030388584
+n = 755
+[[points]]
+last_frequency_meV = 396.4736812614149
+temperature_K = 0.6795858492112958
+eigenvalue = 1.0255445815975774
+normal_Z_min = 1.0207357182855183
+eigenpair_residual = 2.7778252017028534e-15
+wall_seconds = 0.075698792
+n = 1078
+[[points]]
+last_frequency_meV = 396.53938787083854
+temperature_K = 0.8252113883280021
+eigenvalue = 0.9925853632225398
+normal_Z_min = 1.0207534535064164
+eigenpair_residual = 1.8453952471516813e-15
+wall_seconds = 0.044472292
+n = 888
+[[points]]
+last_frequency_meV = 396.5853824974349
+temperature_K = 0.752398618769649
+eigenvalue = 1.0082821587891118
+normal_Z_min = 1.020740772782127
+eigenpair_residual = 1.887673370666348e-15
+wall_seconds = 0.059012167
+n = 974
+[[points]]
+last_frequency_meV = 396.5558145231944
+temperature_K = 0.7888050035488255
+eigenvalue = 1.0002520508348411
+normal_Z_min = 1.0207474306703677
+eigenpair_residual = 2.1915606153772246e-15
+wall_seconds = 0.054540292
+n = 929
+
+[moments]
+omega_log_meV = 24.761256239698387
+omega_2_meV = 27.993459919611826
+lambda = 0.42120781424172143

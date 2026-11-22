@@ -1,0 +1,8 @@
+{
+  "status": "python_offline_passed_Julia_not_run",
+  "tests": 7,
+  "python_syntax": 3,
+  "log_sha256": "51cf43d3f1353e01ce7c21bad9517eadf0d6bc6f0bd34ea59c2004e73dad46fb",
+  "sources_sha256": "634026666d8c2b53d527ff1edefffcd27dfc7e71b5bd0b703cd68d927efc74f4",
+  "scope": "tiny temporary workers/saved metadata only; noJulia"
+}

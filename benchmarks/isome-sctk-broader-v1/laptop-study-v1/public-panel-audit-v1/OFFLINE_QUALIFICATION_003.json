@@ -1,0 +1,8 @@
+{
+  "status": "python_offline_passed_Julia_not_run",
+  "tests": 8,
+  "python_syntax": 3,
+  "log_sha256": "0d66d41c1186d07985beaa1e26e86f6c03dcd3a4cf40a056a3ba247d839b28ef",
+  "sources_sha256": "3e607adae684069de63611dc53e5d3e2ac43277069322874645dc49b80b9e538",
+  "scope": "tiny temporary workers/saved metadata and fixedAD arithmetic smoke; noJulia/noMEsolve"
+}

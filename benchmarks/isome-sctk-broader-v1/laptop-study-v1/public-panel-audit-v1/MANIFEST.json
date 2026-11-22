@@ -1,0 +1,19 @@
+{
+  "status": "public_raw_inputs_acquired_no_solver_run",
+  "date": "2026-11-21",
+  "payload_bytes": 58180,
+  "maximum_authorized_payload_bytes": 5242880,
+  "columns": {"energy": 1, "alpha2F": 2},
+  "energy_unit": "Ry",
+  "alpha2F_convention": "dimensionless; lambda = 2 integral alpha2F(Omega)/Omega dOmega; amplitude scaling 1",
+  "transformation_performed": false,
+  "data_page": "https://mkawamura.ynu.ac.jp/data/",
+  "paper": "https://arxiv.org/abs/2603.05123",
+  "heldout_status": "all four materials previously exposed in scalar panel; not unseen holdouts",
+  "files": [
+    {"material":"Al","path":"raw/Al.a2F.dat","bytes":10170,"rows":100,"negative_alpha2F_count":0,"sha256":"370c36e5d9eb9524e41227b2124d13008c76d0cc2cc4b3629ed4f611d6f36f59","url":"https://arim.mdx.jp/nextcloud/public.php/dav/files/zqS4RXS8zaD26p5/nso/Al1-150692/pwscf.a2F.dat"},
+    {"material":"SOC-Pb","path":"raw/SOC-Pb.a2F.dat","bytes":10170,"rows":100,"negative_alpha2F_count":1,"sha256":"2a6d09be356624abcda01ccf723f00863b21a9a218723bb41b03cf5f7e00f9df","url":"https://arim.mdx.jp/nextcloud/public.php/dav/files/zqS4RXS8zaD26p5/so/Pb1_Fm-3m_105588/pwscf.a2F.dat"},
+    {"material":"Nb","path":"raw/Nb.a2F.dat","bytes":10170,"rows":100,"negative_alpha2F_count":0,"sha256":"073acfb3f21156e043baadcab0e11c250ffb2a20af94579e0976da287746693a","url":"https://arim.mdx.jp/nextcloud/public.php/dav/files/zqS4RXS8zaD26p5/nso/Nb1-151406/pwscf.a2F.dat"},
+    {"material":"V3Si","path":"raw/V3Si.a2F.dat","bytes":27670,"rows":100,"negative_alpha2F_count":0,"sha256":"1f49106cafa7ce89d2be416bea1280879d2df59bd1a6a7a2745c012369a52a30","url":"https://arim.mdx.jp/nextcloud/public.php/dav/files/zqS4RXS8zaD26p5/nso/Si2V6-186003/pwscf.a2F.dat"}
+  ]
+}

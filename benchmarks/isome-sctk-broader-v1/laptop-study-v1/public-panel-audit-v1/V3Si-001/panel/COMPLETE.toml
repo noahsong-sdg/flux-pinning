@@ -1,0 +1,5 @@
+case_count = 12
+decision_labels_qualified = false
+material = "V3Si"
+all_cases_attempted = true
+whole_julia_seconds = 34.993054125

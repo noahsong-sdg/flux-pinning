@@ -1,0 +1,42 @@
+maximum_two_cache_matrix_bytes = 7744
+coupling_setup_seconds = 1.2583e-5
+warmup_seconds = 7.583e-6
+material = "SOC-Pb"
+mu_ME = 0.12991374533933858
+cache_setup_seconds = 5.042e-6
+cutoff_meV = 78.5881002682771
+gap_rule = ".05*w0*sin(.7*i)/(i+1)"
+mu_AD = 0.1
+grid_points = 200
+temperature_K = 7.077617247804904
+bitwise_equal = true
+n = 22
+
+[[repetitions]]
+native_seconds = 7.667e-6
+cache_seconds = 1.917e-6
+repetition = 1
+
+    [repetitions.vectors.cache]
+    sha256 = "fe4a567e68732fef0a52cfd118273e980bb0bfcb488c5c50606850089d4068c3"
+    bytes = 352
+    file = "cache-1.bin"
+
+    [repetitions.vectors.native]
+    sha256 = "fe4a567e68732fef0a52cfd118273e980bb0bfcb488c5c50606850089d4068c3"
+    bytes = 352
+    file = "native-1.bin"
+[[repetitions]]
+native_seconds = 4.041e-6
+cache_seconds = 8.33e-7
+repetition = 2
+
+    [repetitions.vectors.cache]
+    sha256 = "fe4a567e68732fef0a52cfd118273e980bb0bfcb488c5c50606850089d4068c3"
+    bytes = 352
+    file = "cache-2.bin"
+
+    [repetitions.vectors.native]
+    sha256 = "fe4a567e68732fef0a52cfd118273e980bb0bfcb488c5c50606850089d4068c3"
+    bytes = 352
+    file = "native-2.bin"

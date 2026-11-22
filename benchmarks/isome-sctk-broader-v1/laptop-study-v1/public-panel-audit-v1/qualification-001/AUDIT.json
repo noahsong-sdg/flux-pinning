@@ -1,0 +1,10 @@
+{
+  "accepted": true,
+  "materials": [
+    "Al",
+    "SOC-Pb",
+    "Nb",
+    "V3Si"
+  ],
+  "scope": "synthetic arithmetic and all4physical-grid full-vector equivalence"
+}
