@@ -1,0 +1,5 @@
+julia_threads = 1
+julia = "1.10.10"
+module_sha256 = "1b8e787fa686b382607a7935bdb6dd5b284b2da31708f32fc8b1071b40bbb38f"
+blas_threads = 1
+driver_sha256 = "99f232d54dd2c1912404cd3c569e9fd2b52c9f8518270e8232e79b7786d538c6"

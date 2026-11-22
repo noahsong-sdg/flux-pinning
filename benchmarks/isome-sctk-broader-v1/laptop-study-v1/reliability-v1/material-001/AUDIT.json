@@ -1,0 +1,101 @@
+{
+  "accepted_saved_records": true,
+  "cases": [
+    {
+      "case": "baseline",
+      "bracket_K": [
+        15.5234375,
+        15.54296875
+      ],
+      "mu_bare": 0.3,
+      "mu_ME": 0.2908080928150608,
+      "mu_AD": 0.10782968357558782,
+      "cutoff_meV": 9000.0,
+      "spectrum_points": 100,
+      "Allen_Dynes_K": 15.160952587009684
+    },
+    {
+      "case": "cutoff-2250",
+      "bracket_K": [
+        15.5234375,
+        15.54296875
+      ],
+      "mu_bare": 0.3,
+      "mu_ME": 0.20725439243653287,
+      "mu_AD": 0.10782968357558782,
+      "cutoff_meV": 2250.0,
+      "spectrum_points": 100,
+      "Allen_Dynes_K": 15.160952587009684
+    },
+    {
+      "case": "cutoff-4500",
+      "bracket_K": [
+        15.5234375,
+        15.54296875
+      ],
+      "mu_bare": 0.3,
+      "mu_ME": 0.2420228641053605,
+      "mu_AD": 0.10782968357558782,
+      "cutoff_meV": 4500.0,
+      "spectrum_points": 100,
+      "Allen_Dynes_K": 15.160952587009684
+    },
+    {
+      "case": "quadrature-200",
+      "bracket_K": [
+        15.5234375,
+        15.54296875
+      ],
+      "mu_bare": 0.3,
+      "mu_ME": 0.2908080928150608,
+      "mu_AD": 0.10782968357558782,
+      "cutoff_meV": 9000.0,
+      "spectrum_points": 200,
+      "Allen_Dynes_K": 15.155558182657998
+    },
+    {
+      "case": "quadrature-400",
+      "bracket_K": [
+        15.5234375,
+        15.54296875
+      ],
+      "mu_bare": 0.3,
+      "mu_ME": 0.2908080928150608,
+      "mu_AD": 0.10782968357558782,
+      "cutoff_meV": 9000.0,
+      "spectrum_points": 400,
+      "Allen_Dynes_K": 15.15470745817672
+    },
+    {
+      "case": "bare-mu-0.2",
+      "bracket_K": [
+        16.63671875,
+        16.65625
+      ],
+      "mu_bare": 0.2,
+      "mu_ME": 0.19587255335505918,
+      "mu_AD": 0.09140307569263409,
+      "cutoff_meV": 9000.0,
+      "spectrum_points": 100,
+      "Allen_Dynes_K": 16.156776755910002
+    },
+    {
+      "case": "bare-mu-0.4",
+      "bracket_K": [
+        14.8203125,
+        14.83984375
+      ],
+      "mu_bare": 0.4,
+      "mu_ME": 0.3838240404696969,
+      "mu_AD": 0.11847567942912565,
+      "cutoff_meV": 9000.0,
+      "spectrum_points": 100,
+      "Allen_Dynes_K": 14.531865303142139
+    }
+  ],
+  "nonlinear_interval_overlap": true,
+  "cutoff_midpoint_change_K": 0.0,
+  "quadrature_midpoint_change_K": 0.0,
+  "numerical_control_gate": true,
+  "scope": "continuous scalar-model instability; sampled monotonicity only"
+}

@@ -1,0 +1,131 @@
+scope = "finite-dimensional native-map derivative, not material validation"
+accepted = true
+
+[[derivative_cases]]
+derivative_errors = [1.441798707039094e-5, 1.441839556960579e-7, 1.4418397627240152e-9]
+shape = 1
+temperature_K = 10.0
+mu_ME = 0.0
+eigenvalue = 1.8492810945974192
+residual = 5.116233683984727e-16
+n = 8
+[[derivative_cases]]
+derivative_errors = [5.604827840327509e-5, 5.605239399873989e-7, 5.605243587656597e-9]
+shape = 2
+temperature_K = 10.0
+mu_ME = 0.0
+eigenvalue = 1.8492810945974192
+residual = 5.116233683984727e-16
+n = 8
+[[derivative_cases]]
+derivative_errors = [1.3302675711940823e-5, 1.330305335139266e-7, 1.3303057144195425e-9]
+shape = 1
+temperature_K = 10.0
+mu_ME = 0.3
+eigenvalue = 1.2885147948423679
+residual = 5.976891121877732e-16
+n = 8
+[[derivative_cases]]
+derivative_errors = [5.5380370564218615e-5, 5.538442092431569e-7, 5.538445985451827e-9]
+shape = 2
+temperature_K = 10.0
+mu_ME = 0.3
+eigenvalue = 1.2885147948423679
+residual = 5.976891121877732e-16
+n = 8
+[[derivative_cases]]
+derivative_errors = [1.3173441275898903e-5, 1.3173808889937997e-7, 1.3173810033710943e-9]
+shape = 1
+temperature_K = 16.0
+mu_ME = 0.0
+eigenvalue = 1.4761246798016796
+residual = 4.533239664135599e-16
+n = 8
+[[derivative_cases]]
+derivative_errors = [5.412842060872741e-5, 5.413231573981075e-7, 5.4132355022715455e-9]
+shape = 2
+temperature_K = 16.0
+mu_ME = 0.0
+eigenvalue = 1.4761246798016796
+residual = 4.533239664135599e-16
+n = 8
+[[derivative_cases]]
+derivative_errors = [1.170776786948959e-5, 1.1708097411659238e-7, 1.1708100046110294e-9]
+shape = 1
+temperature_K = 16.0
+mu_ME = 0.3
+eigenvalue = 1.0084277714458796
+residual = 2.251345523665489e-16
+n = 8
+[[derivative_cases]]
+derivative_errors = [5.30854285788442e-5, 5.308922980316288e-7, 5.308926927917617e-9]
+shape = 2
+temperature_K = 16.0
+mu_ME = 0.3
+eigenvalue = 1.0084277714458796
+residual = 2.251345523665489e-16
+n = 8
+[[derivative_cases]]
+derivative_errors = [1.3912427859270494e-5, 1.3912816973346436e-7, 1.3912823984684043e-9]
+shape = 1
+temperature_K = 10.0
+mu_ME = 0.0
+eigenvalue = 1.680549212759138
+residual = 4.760396340265768e-16
+n = 32
+[[derivative_cases]]
+derivative_errors = [5.6112092332267694e-5, 5.611622207611364e-7, 5.611626334103789e-9]
+shape = 2
+temperature_K = 10.0
+mu_ME = 0.0
+eigenvalue = 1.680549212759138
+residual = 4.760396340265768e-16
+n = 32
+[[derivative_cases]]
+derivative_errors = [1.450022013245553e-5, 1.4500628203894066e-7, 1.4500633917277616e-9]
+shape = 1
+temperature_K = 10.0
+mu_ME = 0.3
+eigenvalue = 1.228702287151178
+residual = 3.146301502417141e-16
+n = 32
+[[derivative_cases]]
+derivative_errors = [5.685620277486152e-5, 5.686042347994597e-7, 5.686046757289144e-9]
+shape = 2
+temperature_K = 10.0
+mu_ME = 0.3
+eigenvalue = 1.228702287151178
+residual = 3.146301502417141e-16
+n = 32
+[[derivative_cases]]
+derivative_errors = [1.2810920357484952e-5, 1.2811273214622024e-7, 1.281128038643133e-9]
+shape = 1
+temperature_K = 16.0
+mu_ME = 0.0
+eigenvalue = 1.4150072253406194
+residual = 6.462946106895077e-16
+n = 32
+[[derivative_cases]]
+derivative_errors = [5.420155684968566e-5, 5.420546474579665e-7, 5.4205504318692515e-9]
+shape = 2
+temperature_K = 16.0
+mu_ME = 0.0
+eigenvalue = 1.4150072253406194
+residual = 6.462946106895077e-16
+n = 32
+[[derivative_cases]]
+derivative_errors = [1.4411277262425789e-5, 1.4411682643110218e-7, 1.4411688983903466e-9]
+shape = 1
+temperature_K = 16.0
+mu_ME = 0.3
+eigenvalue = 1.0514950211151828
+residual = 3.720438538600058e-16
+n = 32
+[[derivative_cases]]
+derivative_errors = [5.672657173456277e-5, 5.673077935474217e-7, 5.673082230596711e-9]
+shape = 2
+temperature_K = 16.0
+mu_ME = 0.3
+eigenvalue = 1.0514950211151828
+residual = 3.720438538600058e-16
+n = 32

@@ -1,0 +1,37 @@
+{
+  "accepted": true,
+  "phase": "qualify",
+  "sources": {
+    "PLAN.md": "9613c13577fc0e0d1bea85c47b25ba474d7e672506064f25650a67c043b584bc",
+    "PROGRAMME.md": "8f3cce02a7fd7c7845f2e6af8fd9a6b2e167c2e6232982c7cd74b6f53f516142",
+    "study.jl": "99f232d54dd2c1912404cd3c569e9fd2b52c9f8518270e8232e79b7786d538c6",
+    "run.py": "da472e23a9be408bdf5cf6c1ecbcb3fedac53383034ab518ea62a3c853118168",
+    "read_results.py": "d3dd4a992c11b4fe62573372166109d40ea77450860ad4b530188b6dc52b1832",
+    "test_controls.py": "91fd7833053f10dab749e6224715d143526814c5e539353aaf294e7864cafe45"
+  },
+  "limits": {
+    "seconds": 180,
+    "output_bytes": 67108864,
+    "free_disk_bytes": 1073741824,
+    "memory_enforced": false
+  },
+  "command": [
+    "/Users/noahs/.local/share/flux-pinning/native-runtime-v1/runtime/julia-1.10.10/bin/julia",
+    "--startup-file=no",
+    "--history-file=no",
+    "--compiled-modules=no",
+    "--project=/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/current-scalar-v1/env",
+    "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/reliability-v1/study.jl",
+    "qualify",
+    "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/reliability-v1/qualification-001"
+  ],
+  "pid": 29778,
+  "cleanup": "permission_denied_but_no_live_group_members",
+  "returncode": 0,
+  "wall_seconds": 34.287393083330244,
+  "advisory_memory": {
+    "samples": 127,
+    "peak_sampled_descendant_rss_bytes": 1309442048,
+    "errors": []
+  }
+}
