@@ -168,3 +168,17 @@ It passed 48 grouped assertions plus runtime checks at 2 K and 3 K in 31.10 seco
 Production source is unchanged. Both new batches ran once with no parameter adjustment.
 Use the [seven-file patch](cache-patch-v1/cold-confirmation-v1/scalar-cache-with-cold.patch)
 for the next review. Integrated Nb, full applicable suite and second-host gates remain open.
+
+The integrated native Nb pair now passes the public whole-study saved-data check.
+Both arms call the same native solver, with the cache flag off and on.
+All nine scalar-bit, iteration-count and printed-row records match the known reference.
+The operational bracket remains 15.4375–15.53125 K.
+The uncached arm took 425.41 seconds; cached took 101.09 seconds.
+This is one fixed-order comparison, not a general speed claim.
+Peak sampled arm memory was 2.12 and 2.39 GiB. All limits stayed unchanged.
+The lossless archive preserves all 102 raw evidence files in about 0.95 MiB.
+See [the integrated result](integrated-nb-v1/RESULTS.md).
+Independent final review passed. The full applicable upstream suite and fresh
+second host remain open. Public file metadata is available for the suite; payload
+validation and a bounded capacity plan must precede more numerical work.
+Keep the six-material native campaign paused. No publication or outreach is authorized.

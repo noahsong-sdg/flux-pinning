@@ -1,0 +1,7 @@
+{
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "cpu": "Apple M5",
+  "memory_bytes": 34359738368,
+  "power_observation": "Now drawing from 'AC Power'\n -InternalBattery-0 (id=22282339)\t100%; charged; 0:00 remaining present: true\n",
+  "scope": "Before paired run; no applications stopped; normal activity not controlled."
+}

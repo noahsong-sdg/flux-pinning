@@ -1,0 +1,11 @@
+{
+  "reader_regressions": {
+    "command": "python3 -E -B -S -m unittest discover -v",
+    "passed": 8
+  },
+  "syntax_checks": 4,
+  "source_pins": 37,
+  "public_reader": "passed exact historical audit",
+  "archive_member_comparisons": 102,
+  "raw_results_preserved": true
+}

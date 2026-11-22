@@ -1,0 +1,7 @@
+{
+  "tests": 8,
+  "syntax": 4,
+  "source_pins": 37,
+  "candidate_vendor_bytes_equal": true,
+  "Julia_run": false
+}

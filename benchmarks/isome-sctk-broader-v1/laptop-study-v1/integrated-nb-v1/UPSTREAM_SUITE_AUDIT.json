@@ -1,0 +1,34 @@
+{
+  "commit": "9a203166ac1f65973545c58b10f42a86d5cd46ad",
+  "method": "GitHub connector directory metadata; payloads not downloaded in this audit",
+  "files": [
+    {
+      "path": "test/Nb/Nb.a2f",
+      "git_blob": "7f5ce4aff3b27ede5240adb2f60a1977be14b9b8",
+      "bytes": 1094531,
+      "url": "https://github.com/cheil/IsoME.jl/blob/9a203166ac1f65973545c58b10f42a86d5cd46ad/test/Nb/Nb.a2f"
+    },
+    {
+      "path": "test/Nb/Nb.dos",
+      "git_blob": "6639df71df90bfd3f7547b1445d8838cde857619",
+      "bytes": 59030,
+      "url": "https://github.com/cheil/IsoME.jl/blob/9a203166ac1f65973545c58b10f42a86d5cd46ad/test/Nb/Nb.dos"
+    },
+    {
+      "path": "test/Nb/Weep.dat",
+      "git_blob": "2f42f24681eaf04ddc9cda2aba002e4253d56157",
+      "bytes": 6342785,
+      "url": "https://github.com/cheil/IsoME.jl/blob/9a203166ac1f65973545c58b10f42a86d5cd46ad/test/Nb/Weep.dat"
+    },
+    {
+      "path": "test/Nb/examples.jl",
+      "git_blob": "5056eba2864e08f80a4491e4d1fff4f504909ed4",
+      "bytes": 4357,
+      "url": "https://github.com/cheil/IsoME.jl/blob/9a203166ac1f65973545c58b10f42a86d5cd46ad/test/Nb/examples.jl"
+    }
+  ],
+  "physical_input_bytes": 7496346,
+  "suite_run": false,
+  "new_data_request": false,
+  "limits": "Metadata establishes public availability and sizes, not runtime, normalization, redistribution rights or scientific accuracy."
+}
