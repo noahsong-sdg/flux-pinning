@@ -105,3 +105,22 @@ See [the interface study](decision-contract-v1/RESULTS.md).
 The known challenge tests refusal requirements; it does not demonstrate agent benefit.
 Held-out cases and a same-agent official-tool baseline remain necessary.
 The broader interaction benchmark and six-material native study are not complete.
+
+The independent scalar derivative qualification now passes 16 cases.
+Seven Nb linearized searches passed saved-data review and finite numerical controls.
+The baseline instability bracket overlaps the old operational nonlinear bracket.
+Assumed Coulomb sensitivity remains separate from numerical resolution.
+See [the reliability study](reliability-v1/RESULTS.md).
+The next bounded panel compares Allen–Dynes and linearized ME on public spectral inputs.
+Those four inputs were previously exposed; they are not scientific holdouts.
+
+The bounded critique-response study is complete and independently reviewed at the study level.
+The four-material panel made 48 case attempts and retained all unresolved outcomes.
+Its fixed screens showed no added ME decision value on the 22 qualified comparable rows.
+A separate V3Si higher-cutoff follow-up passed; original failed controls remain unchanged.
+The format-based input checker admits five public files without a material whitelist.
+This checks declared semantics, not physical normalization or transition accuracy.
+See [the critique-response report](critique-response-v1/RESULTS.md).
+The next scientific gate is a prospectively selected decision task near a method disagreement.
+A same-task official-tool comparison and a clean second host remain required before release.
+Do not resume the broad native programme merely to increase the material count.

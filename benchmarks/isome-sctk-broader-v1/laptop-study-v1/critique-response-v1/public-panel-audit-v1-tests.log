@@ -1,0 +1,13 @@
+test_cancel_stops_owned_worker (test_panel.Tests.test_cancel_stops_owned_worker) ... ok
+test_failed_worker_is_not_success (test_panel.Tests.test_failed_worker_is_not_success) ... ok
+test_foreign_panel_qualification_pid_or_command_refused (test_panel.Tests.test_foreign_panel_qualification_pid_or_command_refused) ... ok
+test_frozen_indifference_and_control_failures (test_panel.Tests.test_frozen_indifference_and_control_failures) ... ok
+test_missing_stale_qualification_refused (test_panel.Tests.test_missing_stale_qualification_refused) ... ok
+test_raw_hashes_and_math_copy (test_panel.Tests.test_raw_hashes_and_math_copy) ... ok
+test_real_tiny_worker_exit_cleanup (test_panel.Tests.test_real_tiny_worker_exit_cleanup) ... ok
+test_stale_source_refused (test_panel.Tests.test_stale_source_refused) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.322s
+
+OK

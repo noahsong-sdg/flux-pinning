@@ -1,0 +1,10 @@
+test_cancel_cleans_owned_worker (test_controls.Controls.test_cancel_cleans_owned_worker) ... ok
+test_failed_worker_is_not_accepted (test_controls.Controls.test_failed_worker_is_not_accepted) ... ok
+test_incomplete_derivative_evidence_refused (test_controls.Controls.test_incomplete_derivative_evidence_refused) ... ok
+test_stale_qualification_refused_before_material_launch (test_controls.Controls.test_stale_qualification_refused_before_material_launch) ... ok
+test_zero_exit_without_numerical_evidence_is_not_accepted (test_controls.Controls.test_zero_exit_without_numerical_evidence_is_not_accepted) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.905s
+
+OK

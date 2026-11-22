@@ -1,0 +1,99 @@
+[
+  {
+    "check": "reliability-v1",
+    "command": [
+      "python3",
+      "-m",
+      "unittest",
+      "discover",
+      "-v"
+    ],
+    "cwd": "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/reliability-v1",
+    "returncode": 0
+  },
+  {
+    "check": "input-semantics-v1",
+    "command": [
+      "python3",
+      "-m",
+      "unittest",
+      "discover",
+      "-v"
+    ],
+    "cwd": "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/input-semantics-v1",
+    "returncode": 0
+  },
+  {
+    "check": "public-panel-audit-v1",
+    "command": [
+      "python3",
+      "-m",
+      "unittest",
+      "discover",
+      "-v"
+    ],
+    "cwd": "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/public-panel-audit-v1",
+    "returncode": 0
+  },
+  {
+    "check": "decision-contract-v1",
+    "command": [
+      "python3",
+      "-m",
+      "unittest",
+      "discover",
+      "-v"
+    ],
+    "cwd": "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/decision-contract-v1",
+    "returncode": 0
+  },
+  {
+    "check": "current-scalar-v1",
+    "command": [
+      "python3",
+      "-m",
+      "unittest",
+      "discover",
+      "-v"
+    ],
+    "cwd": "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/current-scalar-v1",
+    "returncode": 0
+  },
+  {
+    "check": "build",
+    "command": [
+      "/Users/noahs/Developer/flux-pinning/scratch/laptop-final-check-env/bin/python",
+      "-m",
+      "build",
+      "--no-isolation",
+      "--outdir",
+      "/Users/noahs/Developer/flux-pinning/scratch/critique-package-o0ph4tyg/dist"
+    ],
+    "returncode": 0,
+    "scope": "tracked HEAD package; unrelated dirty edits preserved"
+  },
+  {
+    "check": "typecheck",
+    "command": [
+      "/Users/noahs/Developer/flux-pinning/scratch/laptop-final-check-env/bin/python",
+      "-m",
+      "mypy",
+      "src"
+    ],
+    "returncode": 1,
+    "scope": "tracked HEAD package; unrelated dirty edits preserved"
+  },
+  {
+    "check": "v3-cutoff-v1",
+    "command": [
+      "python3",
+      "-m",
+      "unittest",
+      "discover",
+      "-v"
+    ],
+    "cwd": "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/v3-cutoff-v1",
+    "returncode": 0,
+    "tests": 5
+  }
+]
