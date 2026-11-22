@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "tests": 15,
+  "python_syntax": 4,
+  "Julia_syntax": "not executed; independent preflight before real <=60s console smoke",
+  "command": [
+    "/opt/homebrew/Caskroom/miniconda/base/bin/python3.13",
+    "-E",
+    "-B",
+    "-S",
+    "-m",
+    "unittest",
+    "-v",
+    "test_native"
+  ],
+  "returncode": 0,
+  "whole_elapsed_seconds": 0.056524834129959345,
+  "source_manifest_sha256": "ed2d01ef2cbf24d90c6a535b658ee3e29ecba67ddf14fb1610f5953db5a6aa54",
+  "source_files": 83,
+  "log_sha256": "9501bf9bb31d83671e829b55f1183652fc4fb006a8af9df129f9c22c02f67ef2",
+  "scope": "offline Python fixtures only; no Julia/native/install",
+  "non_test_lines": 309
+}

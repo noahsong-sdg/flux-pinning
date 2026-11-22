@@ -1,0 +1,20 @@
+test_accepted_synthetic_smoke_without_real_marker_refused (test_native.Tests.test_accepted_synthetic_smoke_without_real_marker_refused) ... ok
+test_both_temperatures_can_be_hot_or_cold_and_disagreement_is_retained (test_native.Tests.test_both_temperatures_can_be_hot_or_cold_and_disagreement_is_retained) ... ok
+test_complete_point_reserve_boundary (test_native.Tests.test_complete_point_reserve_boundary) ... ok
+test_console_smoke_is_no_solve_both_headings_and_shared_initializer (test_native.Tests.test_console_smoke_is_no_solve_both_headings_and_shared_initializer) ... ok
+test_duplicate_native_termination_is_refused (test_native.Tests.test_duplicate_native_termination_is_refused) ... ok
+test_exact_cold_hot_classification (test_native.Tests.test_exact_cold_hot_classification) ... ok
+test_linear_gate_and_input_mutation (test_native.Tests.test_linear_gate_and_input_mutation) ... ok
+test_nan_alone_or_wrong_trace_rejected (test_native.Tests.test_nan_alone_or_wrong_trace_rejected) ... ok
+test_native_source_is_direct_not_cached_or_parser (test_native.Tests.test_native_source_is_direct_not_cached_or_parser) ... ok
+test_original_v1_source_pins_remain_unchanged (test_native.Tests.test_original_v1_source_pins_remain_unchanged) ... ok
+test_primary_unresolved_control_refuses_even_with_successful_process (test_native.Tests.test_primary_unresolved_control_refuses_even_with_successful_process) ... ok
+test_primary_unreviewed_and_unresolved_refused (test_native.Tests.test_primary_unreviewed_and_unresolved_refused) ... ok
+test_saved_bundle_full_join_and_corrupt_array_context_linear_rejections (test_native.Tests.test_saved_bundle_full_join_and_corrupt_array_context_linear_rejections) ... ok
+test_stale_proof_refused_without_mutation (test_native.Tests.test_stale_proof_refused_without_mutation) ... ok
+test_warning_nonfinite_or_foreign_settings (test_native.Tests.test_warning_nonfinite_or_foreign_settings) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.007s
+
+OK
