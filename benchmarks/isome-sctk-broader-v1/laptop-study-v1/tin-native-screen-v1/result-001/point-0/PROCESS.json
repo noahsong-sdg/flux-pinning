@@ -1,0 +1,23 @@
+{
+  "temperature_K": 4.2,
+  "accepted": false,
+  "command": [
+    "/Users/noahs/.local/share/flux-pinning/native-runtime-v1/runtime/julia-1.10.10/bin/julia",
+    "--startup-file=no",
+    "--history-file=no",
+    "--compiled-modules=no",
+    "--project=/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/current-scalar-v1/env",
+    "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/tin-native-screen-v1/driver.jl",
+    "4.2",
+    "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/tin-native-screen-v1/result-001/point-0"
+  ],
+  "pid": 68211,
+  "cleanup": "permission_denied_but_no_live_group_members",
+  "returncode": 1,
+  "execution_wall_seconds": 32.126768541522324,
+  "advisory_memory": {
+    "samples": 119,
+    "peak_sampled_descendant_rss_bytes": 1794555904,
+    "errors": []
+  }
+}

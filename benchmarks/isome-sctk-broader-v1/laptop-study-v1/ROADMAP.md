@@ -124,3 +124,14 @@ See [the critique-response report](critique-response-v1/RESULTS.md).
 The next scientific gate is a prospectively selected decision task near a method disagreement.
 A same-task official-tool comparison and a clean second host remain required before release.
 Do not resume the broad native programme merely to increase the material count.
+
+A separate prospective TiN test now covers a second public producer.
+All 12 searches passed finite controls; all 8 comparisons at the fixed screens agree with AD.
+The physical temperature interpretation remains HOLD: the paper's approximate 9 K
+parameter does not match the assumed-Coulomb ME envelope. No tuning was done.
+Two pinned native nonlinear calls agree with the matched linearized sides, not a full Tc bracket.
+Our native adapter's omitted console initializer caused the first attempt to fail.
+The failed version is retained; real console regression and the separately registered retry passed.
+See [the new-input result](tin-screen-v1/RESULTS.md) and [native diagnostic](tin-native-screen-v2/RESULTS.md).
+Stop adding TiN cases. The next contribution gate is portable use of an already qualified case
+and a same-task official-tool workflow comparison. Do not claim physical discovery or agent benefit.

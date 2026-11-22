@@ -1,0 +1,35 @@
+{
+  "ceiling_seconds": 900,
+  "failed_v1_seconds": 32.15692308265716,
+  "console_regression_seconds": 27.96747516700998,
+  "v2_retry_seconds": 62.648347708862275,
+  "total_recorded_seconds": 122.77274595852941,
+  "further_retry_registered": false,
+  "physical_validation": "HOLD",
+  "arrays_preserved_across_adapter_fix": [
+    {
+      "point": "point-0",
+      "file": "omega.bin",
+      "byte_identical_to_failed_v1": true,
+      "sha256": "6c8784b6448b8ded10284b4637011edc588c3a82c8864ba6fa3382df70202520"
+    },
+    {
+      "point": "point-1",
+      "file": "omega.bin",
+      "byte_identical_to_failed_v1": true,
+      "sha256": "6c8784b6448b8ded10284b4637011edc588c3a82c8864ba6fa3382df70202520"
+    },
+    {
+      "point": "point-0",
+      "file": "spectrum.bin",
+      "byte_identical_to_failed_v1": true,
+      "sha256": "81cbd3b2381145b280019e0e96bc3972739f452037f0dccafd2e020aa26dcf8b"
+    },
+    {
+      "point": "point-1",
+      "file": "spectrum.bin",
+      "byte_identical_to_failed_v1": true,
+      "sha256": "81cbd3b2381145b280019e0e96bc3972739f452037f0dccafd2e020aa26dcf8b"
+    }
+  ]
+}

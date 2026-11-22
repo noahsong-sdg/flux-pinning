@@ -1,0 +1,10 @@
+positive_rows = 999
+raw_omega_max_meV = 82.7133107707198
+raw_sha256 = "291bcc13a45249c856a24d161c35ed0f1557e163d016b872ce958564c21eaebd"
+raw_rows = 1000
+THz_to_meV = 4.13566553853599
+amplitude_scale = 1.0
+zero_row_omitted = true
+first_positive_meV = 0.08279602408149053
+outside_support = "zero"
+raw_bytes = 49049

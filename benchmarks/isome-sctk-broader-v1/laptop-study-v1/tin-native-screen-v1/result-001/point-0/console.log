@@ -1,0 +1,29 @@
+ERROR: LoadError: ArgumentError: can't repeat a string -8 times
+Stacktrace:
+  [1] repeat(s::String, r::Int64)
+    @ Base ./strings/substring.jl:263
+  [2] repeat
+    @ ./strings/substring.jl:260 [inlined]
+  [3] ^
+    @ ./strings/basic.jl:765 [inlined]
+  [4] printTextCentered(text::String, hline::String; file::IOStream, bold::Bool, blanks::Int64, delimiter::String, newline::String, consoleFlag::Bool)
+    @ IsoME ~/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/current-scalar-v1/vendor/IsoME/src/WriteOutput.jl:272
+  [5] printTextCentered
+    @ ~/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/current-scalar-v1/vendor/IsoME/src/WriteOutput.jl:267 [inlined]
+  [6] solve_eliashberg(itemp::Float64, inp::arguments, console::IsoME.Console, matval::Tuple{Vector{Float64}, Vector{Float64}, Vector{Float64}, Vector{Float64}, Matrix{Float64}, Float64, Int64, Int64, Float64}, log_file::IOStream)
+    @ IsoME ~/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/current-scalar-v1/vendor/IsoME/src/TcSearch.jl:55
+  [7] (::var"#46#48"{IOStream})()
+    @ Main ~/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/tin-native-screen-v1/driver.jl:24
+  [8] with_logstate(f::Function, logstate::Any)
+    @ Base.CoreLogging ./logging.jl:517
+  [9] with_logger
+    @ ./logging.jl:630 [inlined]
+ [10] (::var"#45#47")(log::IOStream)
+    @ Main ~/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/tin-native-screen-v1/driver.jl:23
+ [11] open(::var"#45#47", ::String, ::Vararg{String}; kwargs::@Kwargs{})
+    @ Base ./io.jl:396
+ [12] open(::Function, ::String, ::String)
+    @ Base ./io.jl:393
+ [13] top-level scope
+    @ ~/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/tin-native-screen-v1/driver.jl:22
+in expression starting at /Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/tin-native-screen-v1/driver.jl:22

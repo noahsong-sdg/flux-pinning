@@ -1,0 +1,9 @@
+panel_sha256 = "878766113a108d0de59a0430224f926e20e974c88b3085a56e8bac396c147405"
+julia = "1.10.10"
+pid = 46461
+threads = 1
+material = "TiN-fixed-screen"
+entrypoint = "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/tin-screen-v1/search.jl"
+module_sha256 = "1b8e787fa686b382607a7935bdb6dd5b284b2da31708f32fc8b1071b40bbb38f"
+blas_threads = 1
+driver_sha256 = "d253bc176f2df73b9a60cd1f04908a6a8c998ba0baaa6aecb04b6f2258cb5833"

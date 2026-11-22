@@ -1,0 +1,12 @@
+test_actual_header_hash_units_positive_domain (test_tin.Tests.test_actual_header_hash_units_positive_domain) ... ok
+test_fixed_settings_guarded_counter_and_python_syntax (test_tin.Tests.test_fixed_settings_guarded_counter_and_python_syntax) ... ok
+test_foreign_case_refused (test_tin.Tests.test_foreign_case_refused) ... ok
+test_input_descriptor_stale_conversion_rejected (test_tin.Tests.test_input_descriptor_stale_conversion_rejected) ... ok
+test_missing_control_or_gap_is_unresolved (test_tin.Tests.test_missing_control_or_gap_is_unresolved) ... ok
+test_stale_source_refused (test_tin.Tests.test_stale_source_refused) ... ok
+test_stale_swapped_units_zero_policy_rejected (test_tin.Tests.test_stale_swapped_units_zero_policy_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.006s
+
+OK

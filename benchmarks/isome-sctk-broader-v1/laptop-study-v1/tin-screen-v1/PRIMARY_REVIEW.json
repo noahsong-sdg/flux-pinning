@@ -1,0 +1,33 @@
+{
+  "schema": "TiN-primary-independent-review-v1",
+  "status": "review_passed",
+  "process": {
+    "path": "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/tin-screen-v1/result-001/PROCESS.json",
+    "sha256": "2783b38729d58eeb6a6cdad28f4b87579c4bd30601af04c722047eb2807fd7f0"
+  },
+  "audit": {
+    "path": "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/tin-screen-v1/result-001/AUDIT.json",
+    "sha256": "7146820633e14fc119417f2a05aed8f45593a716789929e3561aeab595592266"
+  },
+  "review": {
+    "path": "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/tin-screen-v1/RESULT_REVIEW.md",
+    "sha256": "4101e994171fa5acb3abcad4778e0280c0f6948253f3c2ed2d5f74c327090723"
+  },
+  "sources": {
+    "path": "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/tin-screen-v1/SOURCES.json",
+    "sha256": "6ddfee3fb870e89205cd2e1acbf72d1a5ee1ec807eb8880221355ba3b02c4d85"
+  },
+  "checks": {
+    "twelve_roots_and_144_saved_point_joins": true,
+    "all_66_current_pins": true,
+    "owned_cleanup_and_pid_absent": true,
+    "exact_input_descriptor_and_units": true,
+    "eight_fixed_screen_comparisons": true,
+    "primary_finite_controls_pass": true
+  },
+  "primary_control_bracket_K": [
+    24.395818601216014,
+    24.50567385094667
+  ],
+  "scope": "numerical same-model gate only; physical normalization/experimental TiN validation remains HOLD; not native nonlinear launch approval"
+}

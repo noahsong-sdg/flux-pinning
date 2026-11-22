@@ -1,0 +1,15 @@
+{
+  "status": "review_passed",
+  "preflight": {
+    "path": "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/tin-native-screen-v1/PREFLIGHT.json",
+    "sha256": "599c79e43789dee759b056e8a0ebeb77d77200186a49e9405b8eb578269ebdca"
+  },
+  "checks": {
+    "all_72_actual_source_pins": true,
+    "actual_primary_gate_nonmutating": true,
+    "primary_process_review_and_native_review_refs": true,
+    "actual_julia_binary_sha": true,
+    "canonical_depot": true
+  },
+  "scope": "exactly4.2Kthen10Kdiagnostic;420sperchild900swholeexternalrootowned;physical_validation_HOLD;noJuliaexecutedbyreviewer"
+}

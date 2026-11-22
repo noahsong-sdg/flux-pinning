@@ -1,0 +1,14 @@
+{
+  "registration_commit": "1bd51813d4fcd5fbada14c60656a746dbb04f30c",
+  "commit_time": "2026-11-21T16:53:56-08:00",
+  "computational_sources_equal_committed_bytes": {
+    "PLAN.md": "47706cc7ccac712e8bac28aacdb89ce6b4047baffcb3e6265c5302e55b9b1054",
+    "search.jl": "d253bc176f2df73b9a60cd1f04908a6a8c998ba0baaa6aecb04b6f2258cb5833",
+    "run.py": "e07aa4f9b9e0f4bb28b15b5b9b770519db99f9e0cc6982fcf161f9fdec270bbf",
+    "read_results.py": "7a4a92ca8ed31d703cd2bada0815f0931d7f46c15a61e7a86688be2b7fb4fee0",
+    "test_tin.py": "24398e548a26869da290244bec264f8f2a87804c9eb032d6b7ea3d99b122523e",
+    "SOURCES.json": "6ddfee3fb870e89205cd2e1acbf72d1a5ee1ec807eb8880221355ba3b02c4d85"
+  },
+  "ordering_evidence": "Root tool call awaited git commit before executing run.py in sequence. Execution log birth is one second after commit time. Corrected scientific-scope prose is outside this computational registration claim.",
+  "execution_log_birth_local": "2026-11-21T16:53:57-0800"
+}

@@ -1,0 +1,65 @@
+[
+  {
+    "check": "tin-screen-v1",
+    "command": [
+      "python3",
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-v"
+    ],
+    "cwd": "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/tin-screen-v1",
+    "returncode": 0
+  },
+  {
+    "check": "tin-native-screen-v1",
+    "command": [
+      "python3",
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-v"
+    ],
+    "cwd": "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/tin-native-screen-v1",
+    "returncode": 0
+  },
+  {
+    "check": "tin-native-screen-v2",
+    "command": [
+      "python3",
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-v"
+    ],
+    "cwd": "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/tin-native-screen-v2",
+    "returncode": 0
+  },
+  {
+    "check": "build",
+    "command": [
+      "/Users/noahs/Developer/flux-pinning/scratch/laptop-final-check-env/bin/python",
+      "-m",
+      "build",
+      "--no-isolation",
+      "--outdir",
+      "/Users/noahs/Developer/flux-pinning/scratch/tin-package-921ud36u/dist"
+    ],
+    "returncode": 0,
+    "scope": "Tracked HEAD package in temporary checkout; dirty user edits preserved. Standalone benchmark scripts tested separately."
+  },
+  {
+    "check": "typecheck",
+    "command": [
+      "/Users/noahs/Developer/flux-pinning/scratch/laptop-final-check-env/bin/python",
+      "-m",
+      "mypy",
+      "src"
+    ],
+    "returncode": 1,
+    "scope": "Tracked HEAD package in temporary checkout; dirty user edits preserved. Standalone benchmark scripts tested separately."
+  }
+]

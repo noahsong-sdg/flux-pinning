@@ -1,0 +1,64 @@
+{
+  "status": "independent_saved_native_diagnostic_passed",
+  "scope": "Two fixed-temperature native API finite-equation diagnostics; physical validation HOLD; no Tc bracket or full nonlinear-vector residual",
+  "sources_verified": 83,
+  "points": [
+    {
+      "side": "cold",
+      "temperature_K": 4.2,
+      "nonlinear_Z0": 1.8849873817881817,
+      "native_linear_agreement": true,
+      "gap_meV": 4.046632377167259,
+      "linear": {
+        "last_frequency_meV": 828.8951153203353,
+        "temperature_K": 4.2,
+        "eigenvalue": 1.7004560834504094,
+        "normal_Z_min": 1.0313072116578452,
+        "eigenpair_residual": 1.4670793120487636e-15,
+        "wall_seconds": 0.009157667,
+        "n": 365
+      }
+    },
+    {
+      "side": "cold",
+      "temperature_K": 10.0,
+      "nonlinear_Z0": 1.8840966577277776,
+      "native_linear_agreement": true,
+      "gap_meV": 3.98495171549918,
+      "linear": {
+        "last_frequency_meV": 831.115031691629,
+        "temperature_K": 10.0,
+        "eigenvalue": 1.354014229047645,
+        "normal_Z_min": 1.0320896550333984,
+        "eigenpair_residual": 1.1286107501530432e-15,
+        "wall_seconds": 0.000818167,
+        "n": 154
+      }
+    }
+  ],
+  "evidence_sha256": {
+    "tin-native-screen-v2/result-001/PROCESS.json": "118c46e6f7c247cc4a08e1e27fef022e5ec3b4e099a73b2c2e1f8fad1b637af9",
+    "tin-native-screen-v2/SOURCES.json": "ed2d01ef2cbf24d90c6a535b658ee3e29ecba67ddf14fb1610f5953db5a6aa54",
+    "tin-native-screen-v2/smoke-001/PROCESS.json": "fe659f5d36aee50ec496204ed19a449ea1cef2725c480f090497cff3d7fda262",
+    "tin-native-screen-v1/result-001/PROCESS.json": "cfb99b469c43775ba1366a3bc851ac776e39abcd2938a01a780dad5843af5508",
+    "tin-native-screen-v2/result-001/point-1/warnings.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tin-native-screen-v2/result-001/point-1/omega.bin": "6c8784b6448b8ded10284b4637011edc588c3a82c8864ba6fa3382df70202520",
+    "tin-native-screen-v2/result-001/point-1/POINT.toml": "0e61eef668e8ca80d61bba68f28cf3c431bb7f70abd182847ed13874a498d499",
+    "tin-native-screen-v2/result-001/point-1/trace.log": "4775c83c9e752ece0ce3415201ade58651261cd5b7d5ef8ba36a5b568c4d6699",
+    "tin-native-screen-v2/result-001/point-1/LINEAR.toml": "e843e7e9596bff670dd06bbbfcaacf581bffa7c4f55a8f574340e2d0d9b8be0c",
+    "tin-native-screen-v2/result-001/point-1/console.log": "4775c83c9e752ece0ce3415201ade58651261cd5b7d5ef8ba36a5b568c4d6699",
+    "tin-native-screen-v2/result-001/point-1/PROCESS.json": "64811f5156c8ca978e4ff602c93e09b70a60d389d0eea55a981b89fee5180e21",
+    "tin-native-screen-v2/result-001/point-1/spectrum.bin": "81cbd3b2381145b280019e0e96bc3972739f452037f0dccafd2e020aa26dcf8b",
+    "tin-native-screen-v2/result-001/point-0/warnings.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tin-native-screen-v2/result-001/point-0/omega.bin": "6c8784b6448b8ded10284b4637011edc588c3a82c8864ba6fa3382df70202520",
+    "tin-native-screen-v2/result-001/point-0/POINT.toml": "d6b8052d61e754d437f0462c60c944dcb35c82c75386002a0430308d11968bff",
+    "tin-native-screen-v2/result-001/point-0/trace.log": "d09237e071331c91b0bd42e0fdffacaa1c27aa388d36f2789de24583349f2e9b",
+    "tin-native-screen-v2/result-001/point-0/LINEAR.toml": "cf91e29ecbba1d252f9a06e5444637b20ffd00fc0e6fcf5244898d89dfceaab5",
+    "tin-native-screen-v2/result-001/point-0/console.log": "d09237e071331c91b0bd42e0fdffacaa1c27aa388d36f2789de24583349f2e9b",
+    "tin-native-screen-v2/result-001/point-0/PROCESS.json": "3ab28bb21dbbdde32ef836c990ea2253f78d6b7e74ded42392771ee15bd67bde",
+    "tin-native-screen-v2/result-001/point-0/spectrum.bin": "81cbd3b2381145b280019e0e96bc3972739f452037f0dccafd2e020aa26dcf8b"
+  },
+  "total_failure_smoke_retry_seconds": 122.77274595852941,
+  "owned_point_pids_absent": true,
+  "no_further_retry": true
+}

@@ -1,0 +1,39 @@
+{
+  "temperature_K": 4.2,
+  "accepted": true,
+  "command": [
+    "/Users/noahs/.local/share/flux-pinning/native-runtime-v1/runtime/julia-1.10.10/bin/julia",
+    "--startup-file=no",
+    "--history-file=no",
+    "--compiled-modules=no",
+    "--project=/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/current-scalar-v1/env",
+    "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/tin-native-screen-v2/driver.jl",
+    "4.2",
+    "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/tin-native-screen-v2/result-001/point-0"
+  ],
+  "pid": 94616,
+  "cleanup": "permission_denied_but_no_live_group_members",
+  "returncode": 0,
+  "execution_wall_seconds": 30.935488374903798,
+  "advisory_memory": {
+    "samples": 114,
+    "peak_sampled_descendant_rss_bytes": 1894662144,
+    "errors": []
+  },
+  "audit": {
+    "side": "cold",
+    "temperature_K": 4.2,
+    "nonlinear_Z0": 1.8849873817881817,
+    "native_linear_agreement": true,
+    "gap_meV": 4.046632377167259,
+    "linear": {
+      "last_frequency_meV": 828.8951153203353,
+      "temperature_K": 4.2,
+      "eigenvalue": 1.7004560834504094,
+      "normal_Z_min": 1.0313072116578452,
+      "eigenpair_residual": 1.4670793120487636e-15,
+      "wall_seconds": 0.009157667,
+      "n": 365
+    }
+  }
+}

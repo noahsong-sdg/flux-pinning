@@ -1,0 +1,4 @@
+attempted_cases = 12
+nonlinear_solves = 0
+whole_julia_seconds = 30.654920084
+expected_cases = 12
