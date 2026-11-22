@@ -182,3 +182,11 @@ Independent final review passed. The full applicable upstream suite and fresh
 second host remain open. Public file metadata is available for the suite; payload
 validation and a bounded capacity plan must precede more numerical work.
 Keep the six-material native campaign paused. No publication or outreach is authorized.
+
+The next released-suite gate is prepared with independent source review.
+It keeps the byte-exact six active tests and all three pinned public Nb files.
+Eight reader tests, three syntax checks and 60 pins passed.
+No suite calculation ran: host free disk is below the unchanged 1 GiB floor.
+The existing process tests must pass after real space recovery before launch.
+See [the suite preparation status](upstream-suite-v1/STATUS.md).
+Keep baseline-first ordering and independent saved review before the patched default.

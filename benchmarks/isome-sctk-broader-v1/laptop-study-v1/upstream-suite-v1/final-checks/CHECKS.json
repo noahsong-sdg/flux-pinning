@@ -1,0 +1,28 @@
+[
+  {
+    "check": "build",
+    "command": [
+      "/Users/noahs/Developer/flux-pinning/scratch/laptop-final-check-env/bin/python",
+      "-m",
+      "build",
+      "--no-isolation",
+      "--outdir",
+      "/Users/noahs/Developer/flux-pinning/scratch/portable-package-q3qwke3p/dist"
+    ],
+    "cwd": "/Users/noahs/Developer/flux-pinning/scratch/portable-package-q3qwke3p",
+    "returncode": 0,
+    "scope": "Tracked package source verified against HEAD; user dirty source files preserved"
+  },
+  {
+    "check": "typecheck",
+    "command": [
+      "/Users/noahs/Developer/flux-pinning/scratch/laptop-final-check-env/bin/python",
+      "-m",
+      "mypy",
+      "src"
+    ],
+    "cwd": "/Users/noahs/Developer/flux-pinning/scratch/portable-package-q3qwke3p",
+    "returncode": 1,
+    "scope": "Tracked package source verified against HEAD; user dirty source files preserved"
+  }
+]

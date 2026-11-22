@@ -1,0 +1,10 @@
+{
+  "command": "python3 -E -B -S -m unittest test_supervise -v",
+  "cwd": "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/portable-nb-v1",
+  "passed": 2,
+  "failed": 2,
+  "errors": 1,
+  "reason": "Actual host free disk below1GiB; supervisor refused before launching child processes.",
+  "guard_changed": false,
+  "rerun_required": true
+}

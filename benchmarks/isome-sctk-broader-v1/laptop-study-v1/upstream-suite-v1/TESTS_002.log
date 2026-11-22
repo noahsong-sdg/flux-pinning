@@ -1,0 +1,13 @@
+test_cache_default_must_be_false (test_reader.ReaderTests.test_cache_default_must_be_false) ... ok
+test_complete_pair (test_reader.ReaderTests.test_complete_pair) ... ok
+test_failed_parent_and_stale_pid (test_reader.ReaderTests.test_failed_parent_and_stale_pid) ... ok
+test_missing_completion (test_reader.ReaderTests.test_missing_completion) ... ok
+test_native_failure_is_not_numerical_health (test_reader.ReaderTests.test_native_failure_is_not_numerical_health) ... ok
+test_rows_must_match (test_reader.ReaderTests.test_rows_must_match) ... ok
+test_source_change (test_reader.ReaderTests.test_source_change) ... ok
+test_stale_runtime (test_reader.ReaderTests.test_stale_runtime) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.034s
+
+OK

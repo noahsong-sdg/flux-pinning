@@ -1,0 +1,12 @@
+{
+  "numerical_runs": 0,
+  "source_review": "PASS",
+  "launch": "HOLD",
+  "free_disk_bytes": 183046144,
+  "required_free_bytes": 1073741824,
+  "memory_policy": "advisory; unchanged",
+  "physical_criteria": "unchanged",
+  "supervisor_tests": "must rerun after real disk admission",
+  "codex_maintenance": "report only; no state changed",
+  "runtime_requires_fresh_admission": true
+}

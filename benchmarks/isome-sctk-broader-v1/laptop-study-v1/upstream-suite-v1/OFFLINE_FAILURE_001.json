@@ -1,0 +1,7 @@
+{
+  "stage": "synthetic reader fixture",
+  "failed_tests": 2,
+  "reason": "Fixture used unresolved /var temporary path, but driver correctly emits realpath /private/var; reader expects resolved module path.",
+  "fix": "Resolve fixture module path; no reader or production relaxation.",
+  "physics_runs": 0
+}

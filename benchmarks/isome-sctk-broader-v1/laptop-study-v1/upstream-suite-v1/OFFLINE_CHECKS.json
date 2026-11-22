@@ -1,0 +1,8 @@
+{
+  "reader_tests": 8,
+  "python_syntax": 3,
+  "source_pins": 60,
+  "Julia_runs": 0,
+  "released_tests_byte_exact": true,
+  "baseline_git_blob_identities_verified": true
+}
