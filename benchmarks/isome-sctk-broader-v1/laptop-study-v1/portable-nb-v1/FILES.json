@@ -1,0 +1,178 @@
+{
+  "external_requirements": {
+    "Julia": "1.10.10",
+    "Python": "3.11+ stdlib",
+    "depot": "Existing qualified installation-audit-v1/install-001/depot; external, reused, not a clean-host test"
+  },
+  "files": {
+    "current-scalar-v1/PLAN.md": {
+      "bytes": 4593,
+      "sha256": "f41c1211c43370b166da3174482314601295cc3b1795386ff4346471ea6e60db"
+    },
+    "current-scalar-v1/SOURCES.json": {
+      "bytes": 3125,
+      "sha256": "3bcd2154199209192840a57d9f9b4d1d2ce89ebd4bc6efcccd9004cc6aa53330"
+    },
+    "current-scalar-v1/UPSTREAM_FILES.json": {
+      "bytes": 17139,
+      "sha256": "3a93171ee0ac28c610ece48af613816437e88f384894635a61686054b4a01b4f"
+    },
+    "current-scalar-v1/cached_kernel.jl": {
+      "bytes": 2040,
+      "sha256": "41a068880ecc588948ded629990eff901769d6c44684b9428c1696af090a014d"
+    },
+    "current-scalar-v1/driver.jl": {
+      "bytes": 6628,
+      "sha256": "e8a830f45696484a378e734e358bfbe6a2ac12dc1e1a859e4ef91885161f9ff5"
+    },
+    "current-scalar-v1/env/Manifest.toml": {
+      "bytes": 61334,
+      "sha256": "770b402505abdb982315f54b30e1acf4cf13c7f3604c4a089dc81de3fc45e459"
+    },
+    "current-scalar-v1/env/Project.toml": {
+      "bytes": 54,
+      "sha256": "56d760d4f2680517adcd5289f9b31370f6d9498d22762a6e9f3176c354ca2e07"
+    },
+    "current-scalar-v1/inputs/nb-a2f-mev.dat": {
+      "bytes": 3869,
+      "sha256": "c85d1256c6ae96211d798afe4678d50cc0ff5126b72ddc3a1e6cee5c548ff3c3"
+    },
+    "current-scalar-v1/load_solver.jl": {
+      "bytes": 1329,
+      "sha256": "76226955e77d35f99daf07b3d866e7049b69d78f69dd8ac064afe4889054f120"
+    },
+    "current-scalar-v1/qualify_kernel.jl": {
+      "bytes": 5636,
+      "sha256": "78c70c53120ccae2fa69780e5e6f0d94d33cc181d07bd7c27035b27b01f63c32"
+    },
+    "current-scalar-v1/read_results.py": {
+      "bytes": 7632,
+      "sha256": "c24461787953fc19f7764002304103bb7dd29efbbc16e22e9ee06bcff7bc3efb"
+    },
+    "current-scalar-v1/run.py": {
+      "bytes": 7425,
+      "sha256": "38f68f2c683e1b6e182e92f6cdeb16815155a8cb8dc3a47ac413f4369ac33a48"
+    },
+    "current-scalar-v1/test_current.py": {
+      "bytes": 6219,
+      "sha256": "a6fad625a2bf754cd4193a69836a63aa1aaaf7d62d61fe013d1716abf49bf51a"
+    },
+    "current-scalar-v1/vendor/IsoME/LICENSE": {
+      "bytes": 1125,
+      "sha256": "cb95bd3e2e7db6320b5c0493ebe4da21b2783d040ab0ceb56340050a2f11fa16"
+    },
+    "current-scalar-v1/vendor/IsoME/Project.toml": {
+      "bytes": 1052,
+      "sha256": "fb52b181e34cc50d663d175671b7f2304765614c91dc4d861317e6d3e190c319"
+    },
+    "current-scalar-v1/vendor/IsoME/src/Acon.jl": {
+      "bytes": 20518,
+      "sha256": "7e498809eeb7fd33c1b1ac8ad266bfb375009e8b20147e3897e16da95fc1a938"
+    },
+    "current-scalar-v1/vendor/IsoME/src/AllenDynes.jl": {
+      "bytes": 1346,
+      "sha256": "74038d5ae4778c93ad5138e3fff349df25ba791d924c038ac0fb5ba6f5baac98"
+    },
+    "current-scalar-v1/vendor/IsoME/src/CurveFit.jl": {
+      "bytes": 5590,
+      "sha256": "d348df5624ffaa5ad47bf87344415e61527a55a0bd61388e875f0dfe6f51db55"
+    },
+    "current-scalar-v1/vendor/IsoME/src/EliashbergEq.jl": {
+      "bytes": 12304,
+      "sha256": "d0c7c7ff94b2e946f6e141d8273b5b7a714d99dcd81430c37604439d21a80f5a"
+    },
+    "current-scalar-v1/vendor/IsoME/src/InputValidation.jl": {
+      "bytes": 15345,
+      "sha256": "86093ef1d3773aa6393608c8847ab23b9888f1e9eae75e47b3e906b2b626598d"
+    },
+    "current-scalar-v1/vendor/IsoME/src/Interpolation.jl": {
+      "bytes": 2595,
+      "sha256": "7352d5bdec937d985b08558eaeda64ee2b546730ae7ed81131bdb2a3b606c759"
+    },
+    "current-scalar-v1/vendor/IsoME/src/IsoME.jl": {
+      "bytes": 9035,
+      "sha256": "1b8e787fa686b382607a7935bdb6dd5b284b2da31708f32fc8b1071b40bbb38f"
+    },
+    "current-scalar-v1/vendor/IsoME/src/Kernels.jl": {
+      "bytes": 32532,
+      "sha256": "43e5b5f6247b2807bc22d253fd347e45cd5690ceb3a13853579f9857740773c2"
+    },
+    "current-scalar-v1/vendor/IsoME/src/Mixing.jl": {
+      "bytes": 12207,
+      "sha256": "8d8484d81b77da36a56ac4a515c2cf1fcddb77919acc88bd69492d2bec751b81"
+    },
+    "current-scalar-v1/vendor/IsoME/src/MuUpdate.jl": {
+      "bytes": 11280,
+      "sha256": "30875f64252b7fbe8f91e531b0ce2c49886fec30b8389d60d8d1a435f66320b2"
+    },
+    "current-scalar-v1/vendor/IsoME/src/ReadIn.jl": {
+      "bytes": 40246,
+      "sha256": "9690944047007384a708d477b5dd53217a8715661e6f799f92719e5aeddef74f"
+    },
+    "current-scalar-v1/vendor/IsoME/src/TcSearch.jl": {
+      "bytes": 27314,
+      "sha256": "0289c2a8ae392455eb7e3a759773acc3e7bc79fc72be98954b3601dfc4e371d7"
+    },
+    "current-scalar-v1/vendor/IsoME/src/WriteOutput.jl": {
+      "bytes": 42007,
+      "sha256": "b91438ae653b90a0e579ad6b9a8b89b48f891d7b7fa7079b5f1b33d878b6728f"
+    },
+    "current-scalar-v1/vendor/IsoME/src/realAxisEliashbergEq.jl": {
+      "bytes": 20115,
+      "sha256": "0599e478f9c052ebf0b0564e1fc81c893cebc29dc8e54995cc9cbefadd91bf2f"
+    },
+    "current-scalar-v1/vendor/IsoME/src/realAxisSolver.jl": {
+      "bytes": 39021,
+      "sha256": "1bf2b2ed54466e27b77805784efd024d6851f01a4067aac002d9ef2141e75670"
+    },
+    "current-scalar-v1/vendor/IsoME/src/wprimeGrid.jl": {
+      "bytes": 20305,
+      "sha256": "c4ec8831d83af6a30861eaacd5fe12342ad675fe84eca6997136118c255e2f7a"
+    },
+    "decision-contract-v1/PLAN.md": {
+      "bytes": 3068,
+      "sha256": "7792e1f34bc0c9923fcab5fb5ad8bf435b9e47041d941260ecf2595ddc768c9c"
+    },
+    "decision-contract-v1/SOURCES.json": {
+      "bytes": 420,
+      "sha256": "1ca7b05692375693de412b580817390a6a4d7333f91ef01159a081d586dc4541"
+    },
+    "decision-contract-v1/challenge.py": {
+      "bytes": 3458,
+      "sha256": "36fae800607b561e1beaf2da088f005122f3e570f44ebe662067d1fc11b1c549"
+    },
+    "decision-contract-v1/nb.json": {
+      "bytes": 944,
+      "sha256": "4b521dab2cb0e5b2e107f2eacfcf2213b56c2910a15aa4b5bf90e0f355602d24"
+    },
+    "decision-contract-v1/tc.py": {
+      "bytes": 7653,
+      "sha256": "19579566f8dc8042a75a8d8d32b5ac169df8345a4830e481663d2a7828cffd0a"
+    },
+    "decision-contract-v1/test_contract.py": {
+      "bytes": 5529,
+      "sha256": "6b6838c208718dd5dfa64a87d1a309bf321b52a643abe20d2cd1fa1db8f1a578"
+    },
+    "isome-reference/INPUTS.json": {
+      "bytes": 12739,
+      "sha256": "a264018b000473ff51fa773e259254d06565d956b0dccd5ef14ec545904e5eff"
+    },
+    "isome-reference/run_reference.py": {
+      "bytes": 10497,
+      "sha256": "668124657e1e1a02bc0ecf615cce93838df18fa73a2457e555df9503c518f47e"
+    },
+    "portable-kernel/run.py": {
+      "bytes": 8633,
+      "sha256": "c8e03d4b756cfee3fe148450ab9cb3d0ecbde3f71e9cc6794956184ce1fe356d"
+    }
+  },
+  "limits": {
+    "bundle_bytes": 8388608,
+    "free_floor_bytes": 1073741824,
+    "output_bytes": 67108864,
+    "pair_seconds": 2400,
+    "qualification_seconds": 180
+  },
+  "schema": "portable-nb-closure-v1",
+  "scope": "Private known-task Nb workflow, thresholds 12/15.5/16 K. Public-input redistribution not certified. Historical INPUTS/local_trace references are documentary; old trees are not bundled."
+}

@@ -135,3 +135,18 @@ The failed version is retained; real console regression and the separately regis
 See [the new-input result](tin-screen-v1/RESULTS.md) and [native diagnostic](tin-native-screen-v2/RESULTS.md).
 Stop adding TiN cases. The next contribution gate is portable use of an already qualified case
 and a same-task official-tool workflow comparison. Do not claim physical discovery or agent benefit.
+
+
+The real Nb task now passes same-Mac source relocation with independent review.
+The 40-file source bundle is 493901 bytes. A copied dependency store was reused.
+Fresh qualification passed 144 kernel-vector cases bitwise.
+Both routines exactly repeated the saved nine-point scalar and printed-row records.
+The operational bracket remains 15.4375–15.53125 K.
+The interface and direct saved reader agree at all three frozen thresholds.
+One fixed-order pair took 445.38 seconds original and 101.90 seconds cached.
+The two numerical phases, including fresh qualification, total 599.64 seconds.
+See [the portable workflow result](portable-nb-v1/RESULTS.md).
+This closes relocation on the same Mac, not a fresh second host or agent-benefit test.
+A public package still needs verified input rights and a fresh second-host run.
+Prepare the narrow cache patch before further physics expansion. Do not publish automatically.
+The full six-material native programme remains paused with all checkpoints preserved.

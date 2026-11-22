@@ -1,0 +1,12 @@
+{
+  "accepted": true,
+  "source": "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/installation-audit-v1/install-001/depot",
+  "target": "/Users/noahs/omega/nb-portable-check-v1-depot",
+  "scope": "Same-host copy-on-write dependency reuse; not a clean installation.",
+  "inventory": {
+    "tree_sha256": "a48e8b02be1ac37493e0fdb7cdc3fcac20feb4b23d15a6b9b7f5047f4eda1099",
+    "logical_bytes": 491836716,
+    "files": 20601
+  },
+  "wall_seconds": 10.241292542312294
+}

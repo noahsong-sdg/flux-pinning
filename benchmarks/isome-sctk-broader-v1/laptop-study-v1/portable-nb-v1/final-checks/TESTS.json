@@ -1,0 +1,50 @@
+[
+  {
+    "check": "portable-nb-v1",
+    "command": [
+      "/opt/homebrew/Caskroom/miniconda/base/bin/python3",
+      "-E",
+      "-B",
+      "-S",
+      "-m",
+      "unittest",
+      "discover",
+      "-v"
+    ],
+    "cwd": "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/portable-nb-v1",
+    "returncode": 0,
+    "wall_seconds": 2.399864667095244
+  },
+  {
+    "check": "current-scalar-v1",
+    "command": [
+      "/opt/homebrew/Caskroom/miniconda/base/bin/python3",
+      "-E",
+      "-B",
+      "-S",
+      "-m",
+      "unittest",
+      "discover",
+      "-v"
+    ],
+    "cwd": "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/current-scalar-v1",
+    "returncode": 0,
+    "wall_seconds": 0.6667452501133084
+  },
+  {
+    "check": "decision-contract-v1",
+    "command": [
+      "/opt/homebrew/Caskroom/miniconda/base/bin/python3",
+      "-E",
+      "-B",
+      "-S",
+      "-m",
+      "unittest",
+      "discover",
+      "-v"
+    ],
+    "cwd": "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/decision-contract-v1",
+    "returncode": 0,
+    "wall_seconds": 0.5002308748662472
+  }
+]

@@ -1,0 +1,54 @@
+{
+  "accepted": true,
+  "old_reference": "decision-contract-v1/fresh-pair-001/AUDIT.json",
+  "historical_audit_exact_equal": true,
+  "run_and_assess_exact_equal": true,
+  "direct_reader_decisions": [
+    {
+      "threshold_K": 12.0,
+      "status": "above"
+    },
+    {
+      "threshold_K": 15.5,
+      "status": "unresolved"
+    },
+    {
+      "threshold_K": 16.0,
+      "status": "below"
+    }
+  ],
+  "cli_decisions_equal": true,
+  "bracket_K": [
+    15.4375,
+    15.53125
+  ],
+  "retained_point_records": 9,
+  "arms": 2,
+  "numerical_phase_seconds": 599.6445063748397,
+  "limits_unchanged": true,
+  "manual_intervention_after_launch": false,
+  "retries": 0,
+  "assessment_command": [
+    "/opt/homebrew/Caskroom/miniconda/base/bin/python3",
+    "-E",
+    "-B",
+    "-S",
+    "/Users/noahs/omega/nb-portable-check-v1/decision-contract-v1/tc.py",
+    "assess",
+    "--output",
+    "/Users/noahs/omega/nb-portable-results-v1/benchmark-001",
+    "--qualification",
+    "/Users/noahs/omega/nb-portable-results-v1/qualification-001/qualify",
+    "--threshold",
+    "12",
+    "--threshold",
+    "15.5",
+    "--threshold",
+    "16"
+  ],
+  "hardware": {
+    "cpu": "Apple M5",
+    "physical_memory_bytes": 34359738368,
+    "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O"
+  }
+}

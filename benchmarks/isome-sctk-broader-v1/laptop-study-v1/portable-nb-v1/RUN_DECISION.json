@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "status": "checked-operational-bracket",
+  "material": "Nb",
+  "model": "isotropic-constant-DOS-scalar-Coulomb",
+  "input_sha256": "c85d1256c6ae96211d798afe4678d50cc0ff5126b72ddc3a1e6cee5c548ff3c3",
+  "coulomb": {
+    "convention": "bare-mu-native-Morel-Anderson-conversion",
+    "mu": 0.3,
+    "electronic_scale_meV": 10000.0,
+    "cutoff_meV": 9000.0
+  },
+  "solver_commit": "9a203166ac1f65973545c58b10f42a86d5cd46ad",
+  "bracket_K": [
+    15.4375,
+    15.53125
+  ],
+  "decisions": [
+    {
+      "threshold_K": 12.0,
+      "status": "above"
+    },
+    {
+      "threshold_K": 15.5,
+      "status": "unresolved"
+    },
+    {
+      "threshold_K": 16.0,
+      "status": "below"
+    }
+  ],
+  "cost": [
+    {
+      "arm": "original",
+      "wall_seconds": 445.3781507918611,
+      "memory_observation": {
+        "samples": 1649,
+        "peak_sampled_descendant_rss_bytes": 2216083456,
+        "errors": []
+      }
+    },
+    {
+      "arm": "cached",
+      "wall_seconds": 101.89541791658849,
+      "memory_observation": {
+        "samples": 377,
+        "peak_sampled_descendant_rss_bytes": 2560278528,
+        "errors": []
+      }
+    }
+  ],
+  "evidence": {
+    "result": "/Users/noahs/omega/nb-portable-results-v1/benchmark-001",
+    "qualification": "/Users/noahs/omega/nb-portable-results-v1/qualification-001/qualify"
+  },
+  "limits": [
+    "Not an experimental uncertainty interval",
+    "No independent physical accuracy validation",
+    "Full nonlinear vectors were not saved",
+    "One qualified input; not a generic materials predictor",
+    "Input identity does not independently certify author normalization"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "command": [
+    "/opt/homebrew/Caskroom/miniconda/base/bin/python3.13",
+    "-E",
+    "-B",
+    "-S",
+    "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/portable-nb-v1/test_bundle.py"
+  ],
+  "returncode": 0,
+  "elapsed_seconds": 0.11297950008884072,
+  "tests": 7,
+  "syntax": 2,
+  "source_pins": {
+    "bundle.py": "e08c41ecfa58107d86c7425bf7583e6ce96a0acc541b739292f9e636f109caea",
+    "test_bundle.py": "610f2a9684f1507bf6c65059a8976396806d0426e3ad21f8dd660f74f32df26d",
+    "FILES.json": "610e5f94518cd00669f6f552c84fdcc1032e139c8a5e6463c625e08a26d4290d",
+    "PLAN.md": "d57b10bdb390bf95558785dc6ad210dc38a78d2cb5b78df95872e71005bd3604"
+  },
+  "log_sha256": "d742cface778845b7cf7c11aad728b59daa23f895fba980d876a62c405868861",
+  "Julia_run": false,
+  "prior_draft_failure": "Transcript-retained initial test run: macOS /var temporary root alias rejected as noncanonical; fixture now resolves its root. Production code unchanged."
+}
