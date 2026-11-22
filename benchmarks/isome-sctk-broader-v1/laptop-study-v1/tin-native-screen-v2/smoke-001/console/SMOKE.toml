@@ -1,0 +1,18 @@
+pid = 86011
+nonlinear_solves = 0
+status = "passed"
+old_failure_reproduced = true
+arguments_unchanged = true
+native_initialization_passed = true
+arrays_unchanged = true
+
+[runtime]
+panel_sha256 = "878766113a108d0de59a0430224f926e20e974c88b3085a56e8bac396c147405"
+julia = "1.10.10"
+pid = 86011
+threads = 1
+material = "TiN-native-console-smoke"
+entrypoint = "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/tin-native-screen-v2/smoke.jl"
+module_sha256 = "1b8e787fa686b382607a7935bdb6dd5b284b2da31708f32fc8b1071b40bbb38f"
+blas_threads = 1
+driver_sha256 = "5b49703e51a3932fa948509eee3cd915a06569b2ff177dc4ca86c917e4b9f81b"
