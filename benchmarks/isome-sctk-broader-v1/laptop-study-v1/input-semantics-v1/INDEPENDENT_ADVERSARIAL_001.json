@@ -1,0 +1,42 @@
+{
+  "status": "review_findings_require_narrow_fix",
+  "findings": {
+    "THz-swapped": {
+      "status": "structure-and-declared-units-admitted",
+      "rows": 2,
+      "sha256": "172752b27133ec78a3c75e8cfb1f36de8c3e65bd94e61bf18764d0e5727a3905",
+      "energy_range_meV": [
+        0.0,
+        4.13566553853599
+      ],
+      "axis_conversion_factor": 4.13566553853599,
+      "amplitude_conversion_factor": 1,
+      "negative_ordinates_clipped": 0,
+      "source_url": "https://raw.githubusercontent.com/qnngroup/proj-KE-solver/5b6bd747f80016da5ccd51db73c110a8ecc6abf6/TiN-prim-a2f-phdos.dat",
+      "limits": [
+        "Upstream normalization is declared, not independently certified",
+        "No physical validity, Tc prediction, or experimental accuracy established"
+      ]
+    },
+    "QE-prefixed": {
+      "status": "structure-and-declared-units-admitted",
+      "rows": 2,
+      "sha256": "10554763e7e74face6715ce0d66d0c54ed54ca60d51938ebcdc04a7cbd321277",
+      "energy_range_meV": [
+        0.0,
+        13605.662285137
+      ],
+      "axis_conversion_factor": 13605.662285137,
+      "amplitude_conversion_factor": 1,
+      "negative_ordinates_clipped": 0,
+      "source_url": "https://raw.githubusercontent.com/qnngroup/proj-KE-solver/5b6bd747f80016da5ccd51db73c110a8ecc6abf6/TiN-prim-a2f-phdos.dat",
+      "limits": [
+        "Upstream normalization is declared, not independently certified",
+        "No physical validity, Tc prediction, or experimental accuracy established"
+      ]
+    },
+    "actual_Pb_without_clip": "Negative alpha2F without clipping permission"
+  },
+  "elapsed_seconds": 0.0017465408891439438,
+  "source_sha256": "7641ccab8180e5d3e9f33c84809ebe513644d565fd2e4a82812af09e96428836"
+}

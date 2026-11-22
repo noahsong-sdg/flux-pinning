@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "source_url": "https://raw.githubusercontent.com/qnngroup/proj-KE-solver/5b6bd747f80016da5ccd51db73c110a8ecc6abf6/TiN-prim-a2f-phdos.dat",
+  "normalization": "lambda=2 integral alpha2F(Omega)/Omega dOmega; amplitude unchanged",
+  "negative_policy": "reject",
+  "format": "ke-thz",
+  "energy_unit": "THz",
+  "spectrum": "../public-panel-audit-v1/nbn-followup-v1/TiN-prim-a2f-phdos.dat",
+  "sha256": "291bcc13a45249c856a24d161c35ed0f1557e163d016b872ce958564c21eaebd"
+}

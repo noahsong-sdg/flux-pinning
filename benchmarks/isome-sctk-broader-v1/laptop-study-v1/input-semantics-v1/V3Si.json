@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "source_url": "https://arim.mdx.jp/nextcloud/public.php/dav/files/zqS4RXS8zaD26p5/nso/Si2V6-186003/pwscf.a2F.dat",
+  "normalization": "lambda=2 integral alpha2F(Omega)/Omega dOmega; amplitude unchanged",
+  "negative_policy": "reject",
+  "format": "qe-ry",
+  "energy_unit": "Ry",
+  "spectrum": "../public-panel-audit-v1/raw/V3Si.a2F.dat",
+  "sha256": "1f49106cafa7ce89d2be416bea1280879d2df59bd1a6a7a2745c012369a52a30"
+}

@@ -1,0 +1,11 @@
+test_column_order_is_required (test_admit.AdmissionTests.test_column_order_is_required) ... ok
+test_declared_contract_refusals (test_admit.AdmissionTests.test_declared_contract_refusals) ... ok
+test_known_public_inputs_and_new_producer (test_admit.AdmissionTests.test_known_public_inputs_and_new_producer) ... ok
+test_not_material_whitelisted (test_admit.AdmissionTests.test_not_material_whitelisted) ... ok
+test_numeric_refusals (test_admit.AdmissionTests.test_numeric_refusals) ... ok
+test_unused_columns_do_not_change_selected_spectrum (test_admit.AdmissionTests.test_unused_columns_do_not_change_selected_spectrum) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.011s
+
+OK

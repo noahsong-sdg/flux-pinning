@@ -1,0 +1,9 @@
+test_declared_contract_refusals (test_admit.AdmissionTests.test_declared_contract_refusals) ... ok
+test_known_public_inputs_and_new_producer (test_admit.AdmissionTests.test_known_public_inputs_and_new_producer) ... ok
+test_not_material_whitelisted (test_admit.AdmissionTests.test_not_material_whitelisted) ... ok
+test_numeric_refusals (test_admit.AdmissionTests.test_numeric_refusals) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.008s
+
+OK

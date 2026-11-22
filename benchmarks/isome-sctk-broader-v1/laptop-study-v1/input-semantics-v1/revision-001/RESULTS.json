@@ -1,0 +1,93 @@
+{
+  "scope": "file-format and declared-unit admission, no Tc or physical validity claim",
+  "cases": {
+    "Al": {
+      "status": "structure-and-declared-units-admitted",
+      "rows": 100,
+      "sha256": "370c36e5d9eb9524e41227b2124d13008c76d0cc2cc4b3629ed4f611d6f36f59",
+      "energy_range_meV": [
+        0.3964034865612126,
+        39.64034865612126
+      ],
+      "axis_conversion_factor": 13605.662285137,
+      "amplitude_conversion_factor": 1,
+      "negative_ordinates_clipped": 0,
+      "source_url": "https://arim.mdx.jp/nextcloud/public.php/dav/files/zqS4RXS8zaD26p5/nso/Al1-150692/pwscf.a2F.dat",
+      "limits": [
+        "Upstream normalization is declared, not independently certified",
+        "No physical validity, Tc prediction, or experimental accuracy established"
+      ]
+    },
+    "SOC-Pb": {
+      "status": "structure-and-declared-units-admitted",
+      "rows": 100,
+      "sha256": "2a6d09be356624abcda01ccf723f00863b21a9a218723bb41b03cf5f7e00f9df",
+      "energy_range_meV": [
+        0.0785881002682771,
+        7.858810026827711
+      ],
+      "axis_conversion_factor": 13605.662285137,
+      "amplitude_conversion_factor": 1,
+      "negative_ordinates_clipped": 1,
+      "source_url": "https://arim.mdx.jp/nextcloud/public.php/dav/files/zqS4RXS8zaD26p5/so/Pb1_Fm-3m_105588/pwscf.a2F.dat",
+      "limits": [
+        "Upstream normalization is declared, not independently certified",
+        "No physical validity, Tc prediction, or experimental accuracy established"
+      ]
+    },
+    "Nb": {
+      "status": "structure-and-declared-units-admitted",
+      "rows": 100,
+      "sha256": "073acfb3f21156e043baadcab0e11c250ffb2a20af94579e0976da287746693a",
+      "energy_range_meV": [
+        0.26305801236791837,
+        26.305801236791837
+      ],
+      "axis_conversion_factor": 13605.662285137,
+      "amplitude_conversion_factor": 1,
+      "negative_ordinates_clipped": 0,
+      "source_url": "https://arim.mdx.jp/nextcloud/public.php/dav/files/zqS4RXS8zaD26p5/nso/Nb1-151406/pwscf.a2F.dat",
+      "limits": [
+        "Upstream normalization is declared, not independently certified",
+        "No physical validity, Tc prediction, or experimental accuracy established"
+      ]
+    },
+    "V3Si": {
+      "status": "structure-and-declared-units-admitted",
+      "rows": 100,
+      "sha256": "1f49106cafa7ce89d2be416bea1280879d2df59bd1a6a7a2745c012369a52a30",
+      "energy_range_meV": [
+        0.4363113370620159,
+        43.63113370620146
+      ],
+      "axis_conversion_factor": 13605.662285137,
+      "amplitude_conversion_factor": 1,
+      "negative_ordinates_clipped": 0,
+      "source_url": "https://arim.mdx.jp/nextcloud/public.php/dav/files/zqS4RXS8zaD26p5/nso/Si2V6-186003/pwscf.a2F.dat",
+      "limits": [
+        "Upstream normalization is declared, not independently certified",
+        "No physical validity, Tc prediction, or experimental accuracy established"
+      ]
+    },
+    "TiN": {
+      "status": "structure-and-declared-units-admitted",
+      "rows": 1000,
+      "sha256": "291bcc13a45249c856a24d161c35ed0f1557e163d016b872ce958564c21eaebd",
+      "energy_range_meV": [
+        0.0,
+        82.7133107707198
+      ],
+      "axis_conversion_factor": 4.13566553853599,
+      "amplitude_conversion_factor": 1,
+      "negative_ordinates_clipped": 0,
+      "source_url": "https://raw.githubusercontent.com/qnngroup/proj-KE-solver/5b6bd747f80016da5ccd51db73c110a8ecc6abf6/TiN-prim-a2f-phdos.dat",
+      "limits": [
+        "Upstream normalization is declared, not independently certified",
+        "No physical validity, Tc prediction, or experimental accuracy established"
+      ]
+    }
+  },
+  "Pb_without_clipping_refused": true,
+  "Pb_refusal_reason": "Negative alpha2F without clipping permission",
+  "wall_seconds": 0.0034354161471128464
+}

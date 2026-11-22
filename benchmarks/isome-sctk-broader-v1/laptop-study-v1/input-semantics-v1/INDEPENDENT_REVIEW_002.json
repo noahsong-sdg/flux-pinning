@@ -1,0 +1,46 @@
+{
+  "status": "independent_review_passed",
+  "tests": 6,
+  "syntax": 3,
+  "command": [
+    "/opt/homebrew/Caskroom/miniconda/base/bin/python3.13",
+    "-E",
+    "-B",
+    "-S",
+    "-m",
+    "unittest",
+    "-v",
+    "test_admit"
+  ],
+  "evaluation_command": [
+    "/opt/homebrew/Caskroom/miniconda/base/bin/python3.13",
+    "-E",
+    "-B",
+    "-S",
+    "evaluate.py"
+  ],
+  "whole_elapsed_seconds": 0.05386245809495449,
+  "source_sha256": {
+    "PLAN.md": "e745e4bbfe368be25b12cd343a104e58d6e00ee11d8327dd1172239903cade61",
+    "admit.py": "d6960363c1becdba5fdb555e7532e62c2a7caaaaab72a5781993573b869314f1",
+    "test_admit.py": "f54cce115ee955a036e760108475ecb65f9338347449baf62fec0c3a9f10b6d8",
+    "EVALUATION_INPUTS.json": "db42995350f99d8ce22cf6db239eaf30d515c19c06a89ecd61ae3021727e875c",
+    "Al.json": "b413adcd25853a927a44a8d66f59ae66314611d682f6b614c452c412d8f00e3e",
+    "SOC-Pb.json": "b7ec645a00b73ef9d26dcb32e3c3739cdbf3e24ec325fa5e4ad4f85367082b95",
+    "Nb.json": "6ac53b97bdc439e3387c790f2d9fb96e7747fa14279d841a0b523467639beca8",
+    "V3Si.json": "36cf5e30786a2a5f1e3e92fd3ca3a0c7a774baa4935d2eec037aaf7f96514407",
+    "TiN.json": "b5a07fdefbb0e8559877e89bd2b4a551023c21fc8550e2b1c9ff1b6423111caf",
+    "evaluate.py": "8d02ad93c6d29d9a7988c2704ec5bd3020add1a90f96b605e4ca39939291124e"
+  },
+  "raw_pre_post_sha256": {
+    "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/public-panel-audit-v1/raw/Al.a2F.dat": "370c36e5d9eb9524e41227b2124d13008c76d0cc2cc4b3629ed4f611d6f36f59",
+    "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/public-panel-audit-v1/raw/SOC-Pb.a2F.dat": "2a6d09be356624abcda01ccf723f00863b21a9a218723bb41b03cf5f7e00f9df",
+    "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/public-panel-audit-v1/raw/Nb.a2F.dat": "073acfb3f21156e043baadcab0e11c250ffb2a20af94579e0976da287746693a",
+    "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/public-panel-audit-v1/raw/V3Si.a2F.dat": "1f49106cafa7ce89d2be416bea1280879d2df59bd1a6a7a2745c012369a52a30",
+    "/Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/laptop-study-v1/public-panel-audit-v1/nbn-followup-v1/TiN-prim-a2f-phdos.dat": "291bcc13a45249c856a24d161c35ed0f1557e163d016b872ce958564c21eaebd"
+  },
+  "saved_results_equal_excluding_elapsed": true,
+  "test_log_sha256": "7c9dacbaabaf3800bb51e7355a284f5908d84f58e7dfca8c99aa12589fb7f621",
+  "evaluation_sha256": "80d49aad5a85334e61c9f244505a2689fb1261a7eaa91e33e2c65de0d16adbac",
+  "scope": "structure/declared-unit admission only; no physics/native/solver/network/raw-data writes"
+}
