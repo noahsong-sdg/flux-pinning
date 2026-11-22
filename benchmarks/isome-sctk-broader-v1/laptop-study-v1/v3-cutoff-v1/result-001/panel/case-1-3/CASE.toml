@@ -1,0 +1,117 @@
+AD_seconds = 4.708e-6
+cutoff_factor = 40.0
+mu_AD = 0.1
+grid_points = 200
+raw_omega_max_meV = 43.63113370620146
+material = "V3Si"
+status = "resolved_numerical_candidate"
+mu_ME = 0.1584504673503432
+AD_K = 41.80024076788514
+bracket_K = [45.45367978031261, 45.48429519103128]
+wall_seconds = 0.005785958
+cutoff_meV = 1745.2453482480585
+
+[[points]]
+last_frequency_meV = 1748.3566457703976
+temperature_K = 20.90012038394257
+eigenvalue = 1.4112785364925817
+normal_Z_min = 1.0296659795344412
+eigenpair_residual = 1.36003905039351e-15
+wall_seconds = 0.000706708
+n = 155
+[[points]]
+last_frequency_meV = 1787.9634306260377
+temperature_K = 83.60048153577029
+eigenvalue = 0.8239215186070548
+normal_Z_min = 1.0524582314210176
+eigenpair_residual = 6.295816032328716e-16
+wall_seconds = 6.9375e-5
+n = 40
+[[points]]
+last_frequency_meV = 1768.160038198218
+temperature_K = 52.25030095985643
+eigenvalue = 0.9474054863311042
+normal_Z_min = 1.0399976565646525
+eigenpair_residual = 6.413635187509867e-16
+wall_seconds = 0.00013875
+n = 63
+[[points]]
+last_frequency_meV = 1752.6002298620735
+temperature_K = 36.5752106718995
+eigenvalue = 1.0970619276222753
+normal_Z_min = 1.0346130509389748
+eigenpair_residual = 5.409868098407028e-16
+wall_seconds = 0.000223667
+n = 89
+[[points]]
+last_frequency_meV = 1767.4527741829384
+temperature_K = 44.412755815877965
+eigenvalue = 1.009725921222677
+normal_Z_min = 1.0370837403740027
+eigenpair_residual = 5.809174860154073e-16
+wall_seconds = 0.000170459
+n = 74
+[[points]]
+last_frequency_meV = 1766.3918781600196
+temperature_K = 48.331528387867195
+eigenvalue = 0.9760169761411684
+normal_Z_min = 1.0385513855626003
+eigenpair_residual = 2.736945408111225e-16
+wall_seconds = 0.000140959
+n = 68
+[[points]]
+last_frequency_meV = 1770.1050142402357
+temperature_K = 46.37214210187258
+eigenvalue = 0.992188067056766
+normal_Z_min = 1.0377446022285206
+eigenpair_residual = 5.140271981415215e-16
+wall_seconds = 0.000149416
+n = 71
+[[points]]
+last_frequency_meV = 1757.2858539632991
+temperature_K = 45.39244895887528
+eigenvalue = 1.0007171690340673
+normal_Z_min = 1.03765612485443
+eigenpair_residual = 1.0659494280517561e-15
+wall_seconds = 0.000145959
+n = 72
+[[points]]
+last_frequency_meV = 1751.4067218362898
+temperature_K = 45.88229553037393
+eigenvalue = 0.9963476068972134
+normal_Z_min = 1.037962923123336
+eigenpair_residual = 3.590558106444179e-16
+wall_seconds = 0.000143709
+n = 71
+[[points]]
+last_frequency_meV = 1766.7676121681368
+temperature_K = 45.6373722446246
+eigenvalue = 0.9985820539268578
+normal_Z_min = 1.0375451624033207
+eigenpair_residual = 5.577532763814809e-16
+wall_seconds = 0.000139625
+n = 72
+[[points]]
+last_frequency_meV = 1762.0267330657177
+temperature_K = 45.51491060174994
+eigenvalue = 0.9996468099513397
+normal_Z_min = 1.0376004755562656
+eigenpair_residual = 4.1217070254588254e-16
+wall_seconds = 0.0001395
+n = 72
+[[points]]
+last_frequency_meV = 1759.6562935145087
+temperature_K = 45.45367978031261
+eigenvalue = 1.0001812869171947
+normal_Z_min = 1.037628258015137
+eigenpair_residual = 9.414566597325057e-16
+wall_seconds = 0.000138417
+n = 72
+[[points]]
+last_frequency_meV = 1760.8415132901134
+temperature_K = 45.48429519103128
+eigenvalue = 0.9999138730651821
+normal_Z_min = 1.0376143562597266
+eigenpair_residual = 6.932418369243741e-16
+wall_seconds = 0.000141333
+n = 72

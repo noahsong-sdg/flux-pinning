@@ -1,0 +1,7 @@
+{
+  "status": "offline_metadata_tests_passed_noJulia",
+  "tests": 5,
+  "python_syntax": 3,
+  "sources_sha256": "bab85a7c5d6ae285ac53b43963f60400eac1f3fa8c9f41b273f684e708593b04",
+  "log_sha256": "39b38ceac3121199302211361d274ce88a196c5ea8a8202dbd58d30da769f16e"
+}

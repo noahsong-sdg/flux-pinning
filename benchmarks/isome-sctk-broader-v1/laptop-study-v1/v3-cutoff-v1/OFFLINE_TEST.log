@@ -1,0 +1,10 @@
+test_cutoff_grid_union_missing_gates (test_followup.Tests.test_cutoff_grid_union_missing_gates) ... ok
+test_fixed_settings_and_original_sources_preserved (test_followup.Tests.test_fixed_settings_and_original_sources_preserved) ... ok
+test_foreign_case_rejected_before_numerics (test_followup.Tests.test_foreign_case_rejected_before_numerics) ... ok
+test_high_cutoff_pass_old20_diagnostic (test_followup.Tests.test_high_cutoff_pass_old20_diagnostic) ... ok
+test_stale_source_refused (test_followup.Tests.test_stale_source_refused) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.002s
+
+OK
