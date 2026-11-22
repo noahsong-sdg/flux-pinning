@@ -1,0 +1,14 @@
+test_both_temperatures_can_be_hot_or_cold_and_disagreement_is_retained (test_native.Tests.test_both_temperatures_can_be_hot_or_cold_and_disagreement_is_retained) ... ok
+test_complete_point_reserve_boundary (test_native.Tests.test_complete_point_reserve_boundary) ... ok
+test_exact_cold_hot_classification (test_native.Tests.test_exact_cold_hot_classification) ... ok
+test_linear_gate_and_input_mutation (test_native.Tests.test_linear_gate_and_input_mutation) ... ok
+test_nan_alone_or_wrong_trace_rejected (test_native.Tests.test_nan_alone_or_wrong_trace_rejected) ... ok
+test_native_source_is_direct_not_cached_or_parser (test_native.Tests.test_native_source_is_direct_not_cached_or_parser) ... ok
+test_primary_unreviewed_and_unresolved_refused (test_native.Tests.test_primary_unreviewed_and_unresolved_refused) ... ok
+test_stale_proof_refused_without_mutation (test_native.Tests.test_stale_proof_refused_without_mutation) ... ok
+test_warning_nonfinite_or_foreign_settings (test_native.Tests.test_warning_nonfinite_or_foreign_settings) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.001s
+
+OK

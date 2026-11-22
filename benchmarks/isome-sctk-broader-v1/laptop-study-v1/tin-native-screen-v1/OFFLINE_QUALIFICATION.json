@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "tests": 12,
+  "python_syntax": 3,
+  "Julia_syntax": "not executed; independent preflight required",
+  "command": [
+    "/opt/homebrew/Caskroom/miniconda/base/bin/python3.13",
+    "-E",
+    "-B",
+    "-S",
+    "-m",
+    "unittest",
+    "-v",
+    "test_native"
+  ],
+  "returncode": 0,
+  "whole_elapsed_seconds": 0.053408749867230654,
+  "source_manifest_sha256": "0d0e0e1c1d73bae2423e5557684e13e8378c0c6d7c049b43a0ecef3e409561c3",
+  "source_files": 72,
+  "log_sha256": "98c18abf07744041eee0f8914a7470f5bf89bc3e06a21e2b9b76fcd29ab15414",
+  "scope": "offline Python fixtures only; no Julia/native/primary-result reads",
+  "documentation_amendment": "PLAN stale unknown-primary sentence corrected only; all executable/test hashes unchanged and remain tested."
+}
