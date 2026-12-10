@@ -1,0 +1,13 @@
+{
+  "numerical_runs": 0,
+  "source_review": "PASS",
+  "launch": "READY_FOR_FRESH_RUNTIME_ADMISSION",
+  "free_disk_bytes": 1855270912,
+  "required_free_bytes": 1073741824,
+  "memory_policy": "advisory; unchanged",
+  "physical_criteria": "unchanged",
+  "supervisor_tests": "5 passed in2.250seconds after actual cache cleanup",
+  "codex_maintenance": "report only; no state changed",
+  "runtime_requires_fresh_admission": true,
+  "cleanup_receipt": "/Users/noahs/omega/isome-panel-native-v1/cleanup-20261116/package-cache-cleanup-20261121-001/RESULT.json"
+}

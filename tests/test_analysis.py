@@ -53,12 +53,25 @@ def test_paper_depairing_formula_and_cross_section():
     u = tdgl.ureg
     d = SimpleNamespace(london_lambda=.4*u.um, coherence_length=.1*u.um,
         thickness=.01*u.um, Bc2=32.91059784754534*u.mT,
-        V0=lambda: 6547.355410299463*u.uV, tau0=lambda: .2010619298031361*u.ps)
+        tau0=lambda: .2010619298031361*u.ps)
+    d.V0 = lambda: u('Phi_0') / (2*np.pi*d.tau0())
+    d.K0 = u('Phi_0')*d.thickness / (
+        2*np.pi*u('mu_0')*d.london_lambda**2*d.coherence_length)
     s = scales(c, d)
     expected = h / (6*np.sqrt(3)*np.pi*e*mu_0*(.4e-6)**2*.1e-6)
     assert s['Jdp_A_per_m2'] == pytest.approx(expected, rel=1e-8)
     assert s['Idp_uA'] == pytest.approx(expected*1.6e-6*.01e-6*1e6, rel=1e-8)
     assert s['Idp_uA'] == pytest.approx(100.8031309, rel=1e-7)
+
+    # Reject both the original backend and a cosmetic voltage-only correction.
+    d.K0 *= 4
+    with pytest.raises(RuntimeError, match='normalization'):
+        scales(c, d)
+    d.K0 /= 4
+    natural_voltage = d.V0()
+    d.V0 = lambda: 4*natural_voltage
+    with pytest.raises(RuntimeError, match='normalization'):
+        scales(c, d)
 
 
 def test_mesh_units_and_probe_placement():

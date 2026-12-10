@@ -51,6 +51,32 @@ def test_stale_saved_result_rejected(tmp_path):
     with pytest.raises(RuntimeError, match='stale'): env.step(0)
 
 
+def test_previous_voltage_protocol_rejected(tmp_path):
+    stale = fake(None, None)
+    stale['protocol'] = 'paper-jdp-v1-independent-start'
+    env = FluxPinningEnv(Config(), tmp_path, evaluator=lambda c, p: stale)
+    env.reset()
+    with pytest.raises(RuntimeError, match='stale'):
+        env.step(0)
+    assert not env.occupied.any()
+
+
+def test_bad_backend_units_fail_before_solving(tmp_path, monkeypatch):
+    import json
+    import tdgl
+    from flux_pinning.sweep import run
+    original = tdgl.Device.V0
+    monkeypatch.setattr(tdgl.Device, 'V0', lambda self: 4*original(self))
+    def unexpected_solve(*args, **kwargs):
+        pytest.fail('A backend with inconsistent units must not run a solve')
+    monkeypatch.setattr(tdgl, 'solve', unexpected_solve)
+    out = tmp_path / 'invalid-units'
+    with pytest.raises(RuntimeError, match='normalization'):
+        run(Config(length_xi=8, width_xi=4, mesh_edge_xi=1), out)
+    assert json.loads((out / 'failure.json').read_text())['completed_points'] == 0
+    assert not (out / 'summary.json').exists()
+
+
 def test_unsettled_crossing_rejected(tmp_path):
     result = fake(None, None)
     result['crossing_block_consistent'] = False

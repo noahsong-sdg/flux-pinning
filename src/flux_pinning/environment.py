@@ -6,7 +6,7 @@ It is not the paper's continuous add/remove/move action space.
 """
 from dataclasses import replace
 from pathlib import Path
-from typing import Callable
+from typing import Any, Callable
 import gymnasium as gym
 import numpy as np
 from .physics import Config
@@ -14,7 +14,7 @@ from .sweep import run, PROTOCOL
 
 
 class FluxPinningEnv(gym.Env):
-    metadata = {'render_modes': []}
+    metadata: dict[str, Any] = {'render_modes': []}
 
     def __init__(self, config: Config, output_root: Path, horizon: int = 4,
                  evaluator: Callable = run):

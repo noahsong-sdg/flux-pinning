@@ -25,6 +25,8 @@ class Config:
     defects_xi: list[list[float]] = field(default_factory=list)
 
     def __post_init__(self):
+        if type(self.max_wall_seconds) is not int or self.max_wall_seconds <= 0:
+            raise ValueError('max_wall_seconds must be a positive integer.')
         positive = (self.xi_um, self.lambda_over_xi, self.thickness_over_xi,
                     self.conductivity_S_per_um, self.length_xi, self.width_xi,
                     self.mesh_edge_xi, self.solve_time, self.dt_max,
@@ -63,8 +65,20 @@ def make_device(c: Config):
 
 
 def scales(c: Config, device):
-    # Paper's explicit normalization; do not assume another code's J0 convention.
+    # The covariant time derivative fixes V0*tau0 = Phi0/(2*pi).
+    # Stock pyTDGL 0.9.0 violates this identity by four; fail before solving.
     u = tdgl.ureg
+    phase_scale = u('Phi_0') / (2 * np.pi)
+    voltage_ratio = (device.V0() * device.tau0() / phase_scale).to('').magnitude
+    natural_K0 = phase_scale * device.thickness / (
+        u('mu_0') * device.london_lambda**2 * device.coherence_length)
+    current_ratio = (device.K0 / natural_K0).to('').magnitude
+    if not np.allclose([voltage_ratio, current_ratio], 1., rtol=1e-10, atol=0):
+        raise RuntimeError(
+            'Inconsistent pyTDGL current/voltage normalization. Apply the reviewed '
+            'benchmarks/physics-validation/apply_solver_patch.py in the isolated '
+            'environment before running; do not rescale saved scores silently.')
+    # Paper's explicit normalization; do not assume another code's J0 convention.
     jdp = u('Phi_0') / (3 * np.sqrt(3) * np.pi * u('mu_0')
                         * device.london_lambda**2 * device.coherence_length)
     idp = jdp * (c.width_xi * c.xi_um * tdgl.ureg.um) * device.thickness

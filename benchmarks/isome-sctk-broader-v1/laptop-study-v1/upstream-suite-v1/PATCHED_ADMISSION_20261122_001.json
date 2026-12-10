@@ -1,0 +1,8 @@
+{
+  "source_pins": 60,
+  "free_bytes": 7715917824,
+  "baseline_review_sha256": "5f5c193097e5340c3e38236d2aa57fa1dd1aec9cee1e1ae3a6e00d23c4de4fc0",
+  "runtime_admission": "RUNTIME_ADMISSION_20261122_001.json",
+  "post_baseline_depot_inventory": "unchanged; full inventory rechecked",
+  "timestamp": 1795371031.099505
+}

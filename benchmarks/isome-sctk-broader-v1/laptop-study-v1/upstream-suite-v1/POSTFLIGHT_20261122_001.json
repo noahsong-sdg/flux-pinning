@@ -1,0 +1,11 @@
+{
+  "source_pins_passed": 60,
+  "owned_julia_processes_remaining": 0,
+  "independent_review": "PASS",
+  "files": {
+    "PAIR_READBACK_20261122_001.json": "56941f3bfe5a2c95d3d083781faa5648c4f0dd83775f412bd59a8743d103688b",
+    "RESULTS_20261122.md": "745bba182b76eb83556136168ab9523706403b2ad9d4c7bfaa4ca39ba3e1d2df",
+    "INDEPENDENT_PAIR_REVIEW_20261122_001.md": "476eea1b55b1f93ca3b8a443f7ad3afef52989812aafe09b686104981f019468"
+  },
+  "status": "PASS"
+}

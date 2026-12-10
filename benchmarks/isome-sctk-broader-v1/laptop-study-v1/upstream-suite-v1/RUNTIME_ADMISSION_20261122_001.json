@@ -1,0 +1,25 @@
+{
+  "status": "READY",
+  "julia": "/Users/noahs/.local/share/flux-pinning/native-runtime-v1/runtime/julia-1.10.10/bin/julia",
+  "julia_sha256": "ca7733adb133d4c1bf9472162fec67d8ddd21c184c5391f507ece44ac7952d8f",
+  "depot": "/Users/noahs/omega/nb-portable-check-v1-depot",
+  "depot_inventory": {
+    "tree_sha256": "a48e8b02be1ac37493e0fdb7cdc3fcac20feb4b23d15a6b9b7f5047f4eda1099",
+    "logical_bytes": 491836716,
+    "files": 20601
+  },
+  "original_inventory": {
+    "tree_sha256": "a48e8b02be1ac37493e0fdb7cdc3fcac20feb4b23d15a6b9b7f5047f4eda1099",
+    "logical_bytes": 491836716,
+    "files": 20601
+  },
+  "source_pins_passed": 60,
+  "free_disk_bytes": 7714418688,
+  "reader_tests": "8 passed",
+  "supervisor_tests": "5 passed",
+  "seconds_cap": 1800,
+  "study_bytes_cap": 67108864,
+  "memory": "advisory unchanged",
+  "physics": "unchanged",
+  "timestamp": 1795370555.4587379
+}

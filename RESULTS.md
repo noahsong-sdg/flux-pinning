@@ -1,5 +1,18 @@
 # First experiment — 2026-10-19
 
+**Correction dated 2026-10-29:** this page and its saved data describe the
+historical, unpatched run. Its dimensional voltage metadata used pyTDGL 0.9.0's
+incorrect scale, four times the consistent value. Raw dimensionless traces,
+imposed currents and the sampled crossing below are preserved, not relabeled as
+freshly validated results. The numeric 0.02 threshold now corresponds to about
+32.7 µV, rather than 131 µV, for these parameters. New sweeps use a different
+protocol and reject these old summaries as environment scores.
+
+See the [fresh normal-state and quickstart validation](benchmarks/physics-validation/README.md).
+It resolves normalization and current reconstruction; it does not rerun or certify
+the full superconducting sweep below. Reloading old HDF5 with a patched backend
+can change derived dimensional quantities, so retain the original backend provenance.
+
 Connecting lines are visual guides, not fitted transitions.
 
 The plot demonstrates a current-dependent dissipative response of one idealized

@@ -1,12 +1,17 @@
 {
-  "numerical_runs": 0,
+  "numerical_runs": 2,
   "source_review": "PASS",
-  "launch": "HOLD",
-  "free_disk_bytes": 183046144,
-  "required_free_bytes": 1073741824,
+  "launch": "COMPLETE_INDEPENDENTLY_REVIEWED",
+  "suite_compatibility": true,
+  "numerical_health_passed": true,
+  "source_pins_passed": 60,
+  "iteration_rows_equal": 3470,
+  "supervised_seconds": 786.1682042917237,
   "memory_policy": "advisory; unchanged",
   "physical_criteria": "unchanged",
-  "supervisor_tests": "must rerun after real disk admission",
-  "codex_maintenance": "report only; no state changed",
-  "runtime_requires_fresh_admission": true
+  "free_disk_bytes": 7725817856,
+  "report": "RESULTS_20261122.md",
+  "timestamp": 1795371477.034091,
+  "independent_pair_review": "PASS",
+  "review_sha256": "476eea1b55b1f93ca3b8a443f7ad3afef52989812aafe09b686104981f019468"
 }
