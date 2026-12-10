@@ -1,5 +1,8 @@
 # Flux pinning, one physics experiment at a time
 
+> **Scope:** This repository hosts (1) the `flux_pinning` pyTDGL simulation package (`src/`, `configs/`, `results/`, `lessons/`, `tests/`) and (2) the IsoME vs. native SCTK superconductivity benchmark campaign (`benchmarks/isome-sctk-broader-v1/`).
+> Active microscopic SRF/Meissner/Born stability research lives in the sibling [`sc-dft-exp`](../sc-dft-exp/README.md) repository.
+
 ## Current work: 25 November 2026
 
 The active project compares IsoME and native SCTK calculations. Start with
@@ -7,11 +10,11 @@ The active project compares IsoME and native SCTK calculations. Start with
 The six-material study is incomplete. A passing operator action is not an
 accepted transition-temperature bracket.
 
-For current receipt status, run this read-only command from any folder:
+For current receipt status, run this read-only command from the repository root:
 
 ```sh
-python3 -B /Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/code-fixes-v1/status-v6/status.py \
-  /Users/noahs/Developer/flux-pinning/benchmarks/isome-sctk-broader-v1/code-fixes-v1/status-v6/captured-transition-001.json
+python3 -B benchmarks/isome-sctk-broader-v1/code-fixes-v1/status-v6/status.py \
+  benchmarks/isome-sctk-broader-v1/code-fixes-v1/status-v6/captured-transition-001.json
 ```
 
 The command starts no solver. The explicit manifest includes the verified

@@ -1,8 +1,8 @@
 # Learn superconductivity through the experiment
 
 Open [01-kramer-scaling.ipynb](01-kramer-scaling.ipynb) in Cursor or Jupyter and
-select `/Users/noahs/Developer/flux-pinning/.venv/bin/python` as the kernel
-(or your checkout's `.venv/bin/python`). Saved outputs also render on GitHub.
+select `.venv/bin/python` (your checkout's virtual environment) as the kernel.
+Saved outputs also render on GitHub.
 
 The lesson follows **predict → run → explain**:
 

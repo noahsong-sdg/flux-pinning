@@ -21,8 +21,8 @@ The ultimate goal is now an IsoME benchmark against Kawamura et al., PRL 137,
 Start with the [new scope and asset gate](benchmarks/isome-sctk-v1/README.md).
 This supersedes further isolation studies as the main objective; it does not
 change any historical criteria or establish that the two methods have matched inputs.
-Initial public metadata evidence is retained in
-`/Users/noahs/Developer/flux-pinning/scratch/isome-sctk-asset-audit-v2/`.
+Initial public metadata evidence was originally recorded under
+`scratch/isome-sctk-asset-audit-v2/` (local untracked scratch export, retired in workspace cleanup).
 The [release audit](benchmarks/isome-sctk-v1/RELEASE_AUDIT.md) now recovers the
 exact SCTK revision and verifies the saved Nb Tc bracket and shared spectrum.
 The [six-arm pilot is closed](benchmarks/isome-sctk-v1/continuation-v1/REPORT.md):
@@ -34,8 +34,8 @@ passed. There were 48 total physics calls including historical failures/recovery
 no further simulation or sweep is running. Original design and computational
 amendments remain retained; acceptance tolerances were unchanged.
 The qualified runner requires an awake, actively supervised batch;
-actual Mac sleep/resume remains unvalidated. Full design snapshot:
-`/Users/noahs/Developer/flux-pinning/scratch/isome-sctk-preregistered-v1/`.
+actual Mac sleep/resume remains unvalidated. Original design snapshot lived under
+`scratch/isome-sctk-preregistered-v1/` (local untracked scratch export, retired in workspace cleanup).
 
 The user has stopped pursuing missing calibration data through author requests.
 The next paper must have a reproducible central result from public inputs/code,

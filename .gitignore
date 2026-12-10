@@ -9,4 +9,23 @@ dist/
 results/**/*.h5
 results/**/*.h5.*
 
+# Local scratch, native build trees, and binary intermediates
 scratch/
+native-macos-v1/
+artifacts/
+portable-reproduction/
+cleanup-*/
+CLEANUP_*
+**/depot/
+**/data/raw/*.zip
+*.h5
+*.bin
+*.old
+*.vel*
+*.x
+*.dylib
+*.o
+*.mod
+
+# Untracked legacy benchmark workspaces (already-tracked files under benchmarks/ remain tracked)
+benchmarks/
